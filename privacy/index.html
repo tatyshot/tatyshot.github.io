@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТаТиШот privacy policy</title>
+<meta name="description" content="What TaTyShot keeps on your PC, what leaves it, and only when you ask.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://tatyshot.github.io/privacy/">
+<link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/">
+<link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/privacy/">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/"><img src="/img/mark.svg" width="32" height="32" alt="">TaTyShot</a>
+  <nav class="nav" aria-label="Site">
+    <a href="/help/">Help</a>
+    <a href="/licenses/">Licences</a>
+    <a href="/privacy/" aria-current="page">Privacy</a>
+    <a href="/uk/privacy/" hreflang="uk" lang="uk">Українською</a>
+  </nav>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Get it free</a>
+</header>
+<main class="wrap policy privacy">
+<h1>ТаТиШот privacy policy</h1>
+<p>ТаТиШот (TaTyShot) takes screenshots and screen recordings on your PC and keeps them there. It has no account, no telemetry, no analytics and no ads. It sends your screenshots nowhere on its own, and the only connections it makes by itself are the ones under Updates.</p>
+<h2>What stays on your PC</h2>
+<ul>
+  <li>Screenshots exist only in memory until you act on them: Copy puts the image on the Windows clipboard, Save writes a file to the folder you chose, and Pin shows it in a window on your screen.</li>
+  <li>A recording is a video file written to the folder you chose, as it is made. It has no sound and shows only the area you selected.</li>
+  <li>A step-by-step guide is written to the folder you chose when you save it: a picture of the window you clicked at each click, and a line naming what was clicked. Until you save it or discard it, its steps wait in the app's temporary folder. While a guide records, the app watches mouse clicks and which keys are pressed, to make its steps. It keeps no typed characters, only shortcuts such as Ctrl+S, and stops watching when the guide stops. The pictures show the screen as it was, anything typed included; private data is hidden in them unless you turn that off in Settings. An AI agent you connected can record a guide the same way, with a red frame round what it records.</li>
+  <li>Your settings (hotkey, save folder, file format and the like) are kept in the app's own settings file and in its window's local storage.</li>
+  <li>A log of timings and errors, such as how long a capture took or why a hotkey could not be registered. It never records what is on your screen.</li>
+  <li>Reading text (Copy text, Hide private data) happens on your PC, with models that come with the app. Hide private data also looks for faces on your PC.</li>
+  <li>The history, off until you turn it on in Settings, keeps your last 200 screenshots and the text read from them in the app's own folder. Clear removes them.</li>
+  <li>The command line and the MCP server for AI agents run on your PC and answer only the program that started them.</li>
+</ul>
+<h2>What leaves your PC, and only when you ask</h2>
+<ul>
+  <li><strong>Email</strong> opens your own mail program with the screenshot attached. Nothing is sent until you send it from there. If no mail program is set up, the Windows Share sheet opens instead, and the app you pick receives the screenshot. The attachment waits in a temporary folder and is deleted after a day.</li>
+</ul>
+<h2>Updates</h2>
+<ul>
+  <li>The copy from the Microsoft Store makes no connections. The Store updates it. Rate ТаТиШот, in its tray menu and Settings, opens the Microsoft Store's own rating page, and after 15 copies and saves it offers the Store's rating dialog once, when you open Settings or Help. A rating or review you send there goes to Microsoft; ТаТиШот sends nothing.</li>
+  <li>The copy from GitHub checks <a href="https://github.com/Lexx2140/tatyshot-releases">github.com/Lexx2140/tatyshot-releases</a> for a newer version when it starts and at most once a day after that. A version found when it starts is downloaded and installed then; one found later waits until you choose to install it. GitHub sees those requests as it sees any visit to a web page.</li>
+  <li>The copy from GitHub also moves itself to the Microsoft Store, without asking. When it starts, and at most once a day after that, it uses Windows' <code>winget</code> tool to install the Store copy, which accepts the Microsoft Store's terms on your behalf and contacts Microsoft as any Store install does, sending your PC's two-letter region. It then uninstalls itself and starts the Store copy, which keeps your settings. If the install can't finish, nothing changes.</li>
+</ul>
+<p><strong>Contact:</strong> questions and requests go to <a href="https://github.com/Lexx2140/tatyshot-releases/issues">github.com/Lexx2140/tatyshot-releases/issues</a>.</p>
+</main>
+<footer class="wrap foot">
+  <p>Made in Lviv by Oleksa Pavliuk.</p>
+  <nav aria-label="Site">
+    <a href="https://github.com/Lexx2140/tatyshot-releases/issues">Report a problem</a>
+    <a href="/uk/privacy/" hreflang="uk" lang="uk">Українською</a>
+  </nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tatyshot.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/help/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/uk/help/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/uk/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/licenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/uk/licenses/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
+  </url>
+</urlset>

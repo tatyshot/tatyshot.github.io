@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="635 385 860 860">
+  <!-- The logo's mark cut down for 16–32 px: brackets for the stitched frame, no speed lines,
+       a larger plane. Its fold is the frame's blue, not the logo's dark one, which muddies at
+       16 px. The dark under-stroke keeps it legible on a light taskbar. -->
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M690 790 V600 H880 M690 975 V1165 H880 M1110 1165 H1300 V975" stroke="#1f2228" stroke-width="120"/>
+    <path d="M690 790 V600 H880 M690 975 V1165 H880 M1110 1165 H1300 V975" stroke="#2b7fe0" stroke-width="76"/>
+  </g>
+  <g transform="translate(1180 635) scale(1.5) translate(-1180 -635)">
+    <path d="M1375 478 L990 615 L1090 665 L1097 792 L1145 712 L1265 785 Z" fill="#1f2228" stroke="#1f2228" stroke-width="60" stroke-linejoin="round"/>
+    <path d="M1375 478 L990 615 L1090 665 Z" fill="#f5c400"/>
+    <path d="M1375 478 L1145 712 L1265 785 Z" fill="#ffd700"/>
+    <path d="M1375 478 L1090 665 L1097 792 L1145 712 Z" fill="#2b7fe0"/>
+    <path d="M1375 478 L990 615 L1090 665 L1097 792 L1145 712 L1265 785 Z" fill="none" stroke="#2b7fe0" stroke-width="20" stroke-linejoin="round"/>
+  </g>
+</svg>

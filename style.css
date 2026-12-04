@@ -1,0 +1,959 @@
+/* One stylesheet for every page. The home page is the app's frozen screen: dark chapters inside the
+   freeze, light ones for what comes out of it, docs/decisions.md. The reading pages keep the system's
+   light or dark and share the toolbar header. */
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/fonts/inter-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/fonts/inter-cyrillic.woff2) format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+:root {
+  --paper: #ffffff;
+  --plate: #f2f5f9;
+  --ink: #1f2228;
+  --muted: #5e6672;
+  --quiet: #858d99;
+  --line: #dde3ea;
+  --frame: #2b7fe0;
+  --yellow: #ffd700;
+  --on-yellow: #14161c;
+  --link: #0057b7;
+  --ring: #e5243b;
+  --sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --mono: "Cascadia Mono", "Cascadia Code", Consolas, ui-monospace, "SF Mono", Menlo, monospace;
+  --gutter: clamp(1rem, 4.4vw, 4rem);
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.home) {
+    --paper: #1f2228;
+    --plate: #272b33;
+    --ink: #edf0f4;
+    --muted: #b0b7c2;
+    --quiet: #8d95a1;
+    --line: #363c46;
+    --frame: #4f97ec;
+    --link: #8dbbf5;
+  }
+}
+
+/* The freeze: the overlay's dim. The home page is in it, apart from its light chapters. */
+.home, .dark {
+  --paper: #070b16;
+  --plate: #111827;
+  --ink: #f2f5fa;
+  --muted: #a3adbd;
+  --quiet: #6f7a8c;
+  --line: #1c2333;
+  --link: #8dbbf5;
+  color-scheme: dark;
+  color: var(--ink);
+}
+
+/* Your desktop afterwards: what came out of the freeze, floating with depth. */
+.light {
+  --paper: #eef2f8;
+  --plate: #ffffff;
+  --ink: #0e1424;
+  --muted: #3b4658;
+  --quiet: #6b778a;
+  --line: #ccd5e2;
+  --link: #0057b7;
+  color-scheme: light;
+  color: var(--ink);
+  background: radial-gradient(70rem 40rem at 70% 55%, #ffffff 0%, #eef2f8 55%, #e2e9f3 100%);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 450;
+  line-height: 1.55;
+  font-feature-settings: "cv11", "ss03";
+}
+
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+
+p { margin: 0; }
+
+a { color: var(--link); text-underline-offset: 0.2em; }
+
+a:focus-visible, .button:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal; font-variant-ligatures: none; }
+
+.wrap {
+  max-width: 87.5rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3.2vw, 2.875rem);
+}
+
+/* Header: the overlay's floating toolbar, on every page. */
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  margin: 1.25rem auto 0;
+  padding: 0.4rem;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  border-radius: 14px;
+  background: rgb(14 18 30 / 0.9);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.35);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: #ffffff;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.8rem 0.45rem 0.55rem;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.brand img { width: 1.5rem; height: 1.5rem; }
+
+.nav { display: flex; flex-wrap: wrap; font-size: 0.9375rem; font-weight: 500; }
+
+.nav a { padding: 0.55rem 0.8rem; border-radius: 8px; color: #c9d2e0; text-decoration: none; }
+
+.nav a:hover, .nav a[aria-current="page"] { background: rgb(255 255 255 / 0.08); color: #ffffff; }
+
+.bar a { white-space: nowrap; }
+
+.get {
+  margin-left: 0.25rem;
+  padding: 0.6rem 1rem;
+  border-radius: 9px;
+  background: var(--yellow);
+  color: var(--on-yellow);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.get:hover { filter: brightness(1.06); }
+
+/* A phone keeps one line: the name, the other language and the Store. */
+@media (max-width: 40rem) {
+  .nav a:not([lang]) { display: none; }
+  .bar { flex-wrap: nowrap; gap: 0; }
+  .brand { padding-inline: 0.4rem 0.6rem; }
+  .nav { font-size: 0.875rem; }
+  .nav a { padding-inline: 0.6rem; }
+  .get { margin-left: 0.15rem; padding-inline: 0.75rem; font-size: 0.875rem; }
+}
+
+/* The narrowest phones keep the mark alone; the name stays the link's text. */
+@media (max-width: 23.5rem) {
+  .brand { gap: 0; font-size: 0; }
+}
+
+/* Centred by its insets, not by left: 50%, which would leave it only half the page to fit in. */
+.home .bar { position: absolute; z-index: 5; top: 0; left: 0; right: 0; margin-top: 1.5rem; }
+
+/* Buttons */
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--plate);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button.primary { border-color: transparent; background: var(--yellow); color: var(--on-yellow); }
+
+.button svg { width: 1.1rem; height: 1.1rem; flex: none; }
+
+.button:hover { filter: brightness(1.06); }
+
+/* The small line over a headline, and the mono labels the overlay uses. */
+.eyebrow {
+  color: var(--yellow);
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.light .eyebrow { color: var(--link); }
+
+/* Hero: the screen, frozen mid-capture, the overlay's own marks on it. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: max(38rem, min(100svh, 62rem));
+  overflow: hidden;
+}
+
+.frozen { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgb(7 11 22 / 0.95) 0%, rgb(7 11 22 / 0.9) 30%, rgb(7 11 22 / 0.55) 46%, rgb(7 11 22 / 0) 70%),
+    linear-gradient(180deg, rgb(7 11 22 / 0.6) 0%, rgb(7 11 22 / 0) 18%),
+    linear-gradient(0deg, rgb(7 11 22 / 0.95) 0%, rgb(7 11 22 / 0.6) 20%, rgb(7 11 22 / 0) 40%);
+  box-shadow: inset 0 0 0 3px var(--frame);
+}
+
+@media (max-width: 48rem) {
+  .scrim {
+    background: linear-gradient(0deg, rgb(7 11 22 / 0.96) 0%, rgb(7 11 22 / 0.88) 55%, rgb(7 11 22 / 0.35) 85%, rgb(7 11 22 / 0.2) 100%);
+  }
+}
+
+.hero-text {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: 1.5rem;
+  width: min(40rem, 100%);
+  padding: 8rem var(--gutter) clamp(3rem, 9vh, 6rem);
+}
+
+.hero h1 { font-size: clamp(3.5rem, 1.6rem + 6.4vw, 7rem); font-weight: 800; line-height: 0.95; letter-spacing: -0.045em; }
+
+.hero h1 span { display: block; }
+
+.hero h1:lang(uk) { font-size: clamp(2.75rem, 1.2rem + 4.8vw, 5.25rem); }
+
+.hero h1 em { font-style: normal; color: var(--yellow); }
+
+.lead { color: var(--muted); font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem); line-height: 1.55; }
+
+.hero .lead { color: #c9d2e0; }
+
+.facts { color: var(--muted); font-family: var(--mono); font-size: 0.8125rem; }
+
+.status, .hint {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #c9d2e0;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  line-height: 1;
+}
+
+.status {
+  top: 1.75rem;
+  right: 2rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  border-radius: 999px;
+  background: rgb(7 11 22 / 0.88);
+}
+
+.status::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--yellow); animation: blink 1.6s steps(2) infinite; }
+
+.hint { right: 2rem; bottom: 2rem; display: none; }
+
+.hero.live { cursor: crosshair; }
+
+.hero.live .hint { display: flex; }
+
+@media (max-width: 64rem) {
+  .status { display: none; }
+}
+
+@keyframes blink { 50% { opacity: 0.2; } }
+
+/* Marching ants: the overlay's selection, dragged on the hero and in the drag scene. */
+.sel, .drag {
+  background:
+    linear-gradient(90deg, var(--frame) 50%, transparent 0) repeat-x 0 0 / 12px 2px,
+    linear-gradient(90deg, var(--frame) 50%, transparent 0) repeat-x 0 100% / 12px 2px,
+    linear-gradient(0deg, var(--frame) 50%, transparent 0) repeat-y 0 0 / 2px 12px,
+    linear-gradient(0deg, var(--frame) 50%, transparent 0) repeat-y 100% 0 / 2px 12px;
+  animation: ants 0.9s linear infinite;
+}
+
+@keyframes ants {
+  to { background-position: 12px 0, -12px 100%, 0 -12px, 100% 12px; }
+}
+
+.drag { position: absolute; z-index: 1; pointer-events: none; box-shadow: 0 0 0 200vmax rgb(5 8 18 / 0.5); }
+
+.drag span {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 6px);
+  padding: 0.25em 0.55em;
+  background: var(--frame);
+  color: #ffffff;
+  font: 500 0.8125rem/1.2 var(--mono);
+  white-space: nowrap;
+}
+
+/* Chapters: the rail stays beside each one while it scrolls past. */
+.chapter {
+  position: relative;
+  display: grid;
+  gap: 2rem 4.5rem;
+  padding-block: clamp(4.5rem, 10vw, 7.5rem);
+  padding-inline: max(var(--gutter), calc((100% - 90rem) / 2));
+}
+
+.light + .dark { box-shadow: inset 0 3px 0 var(--frame); }
+
+@media (min-width: 64rem) {
+  .chapter { grid-template-columns: 14rem minmax(0, 1fr); }
+}
+
+.rail {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--mono);
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 64rem) {
+  .rail { position: sticky; top: 6rem; align-self: start; display: grid; gap: 0.25rem; }
+  .chapter .eyebrow { display: none; }
+}
+
+.rail a {
+  display: flex;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--quiet);
+  text-decoration: none;
+}
+
+.rail a:hover { color: var(--ink); }
+
+.rail .on { border-top: 2px solid var(--yellow); color: var(--ink); }
+
+.rail .on span { color: var(--yellow); }
+
+.light .rail .on { border-top-color: var(--frame); }
+
+.light .rail .on span { color: var(--link); }
+
+.body { display: grid; gap: 2.75rem; min-width: 0; }
+
+.head { display: grid; gap: 1rem; max-width: 46rem; }
+
+.chapter h2, .closing h2 { font-size: clamp(2.25rem, 1.4rem + 3.2vw, 4rem); font-weight: 800; line-height: 1.02; letter-spacing: -0.035em; }
+
+.chapter h3 { font-size: 1.5rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; }
+
+/* A screenshot as it is, square, in the dark; on the light chapters, pinned in the frame's blue. */
+.shot { margin: 0; }
+
+.shot img { width: 100%; border: 1px solid var(--line); box-shadow: 0 40px 120px rgb(0 0 0 / 0.5); }
+
+.light .shot img, .stack img { border: 2px solid var(--frame); box-shadow: 0 50px 100px rgb(30 50 90 / 0.3), 0 10px 24px rgb(30 50 90 / 0.15); }
+
+.split { display: grid; gap: 1.5rem 3rem; align-items: center; }
+
+.split .text { display: grid; gap: 0.75rem; }
+
+.split p { color: var(--muted); }
+
+@media (min-width: 56rem) {
+  .split { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+}
+
+/* Pins at two depths: one in focus, one behind it. */
+.stack { position: relative; display: grid; padding-block: 1.5rem 2rem; }
+
+.stack .back { position: absolute; top: 0; right: 0; width: 46%; filter: blur(2px); opacity: 0.75; transform: perspective(1400px) rotateY(-16deg); }
+
+.stack .front { position: relative; width: 78%; margin: 3rem 0 0; rotate: -1.5deg; }
+
+.stack .front img { width: 100%; }
+
+.stack.flip .back { left: 0; right: auto; transform: perspective(1400px) rotateY(16deg); }
+
+.stack.flip .front { justify-self: end; rotate: 1.5deg; }
+
+.howto {
+  position: absolute;
+  left: 50%;
+  top: -1.1rem;
+  translate: -50% 0;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  background: rgb(14 20 36 / 0.9);
+  color: #ffffff;
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 40rem) {
+  .stack .back { display: none; }
+  .stack .front, .stack.flip .front { width: 100%; rotate: none; }
+  .howto { display: none; }
+}
+
+/* Hide: the shield's pass over the picture. */
+.scan { position: relative; overflow: hidden; }
+
+.scan::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  background: var(--yellow);
+  box-shadow: 0 0 24px 4px rgb(255 215 0 / 0.5);
+  animation: scan 4s ease-in-out infinite alternate;
+}
+
+@keyframes scan { to { left: 100%; } }
+
+/* Record: REC, and a timeline the scroll plays. */
+.rec { display: grid; gap: 1.25rem; }
+
+.rec .shot { position: relative; }
+
+.recdot {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  background: rgb(7 11 22 / 0.88);
+  color: #ffffff;
+  font: 500 0.8125rem/1 var(--mono);
+}
+
+.recdot::before { content: ""; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--ring); animation: blink 1.2s steps(2) infinite; }
+
+.timeline { display: flex; align-items: center; gap: 1rem; color: var(--muted); font: 500 0.8125rem/1 var(--mono); }
+
+.track { position: relative; flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
+
+.track i { position: absolute; inset: 0 auto 0 0; width: 40%; border-radius: 2px; background: var(--ring); }
+
+.track i::after {
+  content: "";
+  position: absolute;
+  right: -7px;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgb(229 36 59 / 0.35);
+}
+
+/* Guide: the steps, as cards on a stack, the first one on top. */
+.deck { position: relative; min-height: 34rem; }
+
+.step {
+  position: absolute;
+  margin: 0;
+  padding: 0.875rem;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 40px 90px rgb(30 50 90 / 0.25), 0 6px 16px rgb(30 50 90 / 0.12);
+}
+
+.step figcaption { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.75rem; color: #0e1424; font-size: 0.9375rem; font-weight: 600; line-height: 1.3; }
+
+.step b {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 1.625rem;
+  height: 1.625rem;
+  border-radius: 50%;
+  background: var(--frame);
+  color: #ffffff;
+  font-size: 0.8125rem;
+}
+
+.pic { position: relative; overflow: hidden; border-radius: 8px; }
+
+.pic img { width: 100%; }
+
+.ring { position: absolute; border: 3px solid var(--ring); border-radius: 50%; }
+
+.s4 { right: 0; top: 0; width: 22rem; filter: blur(2px); opacity: 0.7; }
+
+.s3 { right: 4.5rem; top: 1.75rem; width: 23rem; filter: blur(1.5px); opacity: 0.8; }
+
+.s2 { right: 9.5rem; top: 3.5rem; width: 24rem; filter: blur(1px); opacity: 0.9; }
+
+.s1 { z-index: 3; left: 0; top: 7.5rem; width: min(32rem, 100%); rotate: -1.5deg; }
+
+.s2 { z-index: 2; }
+
+.s3 { z-index: 1; }
+
+/* Where each step was clicked; step 1's ring is in its picture. */
+.s2 .ring { left: 76.5%; top: 2.5%; width: 16%; height: 15%; }
+
+.s3 .ring { left: 80.5%; top: 7%; width: 12%; height: 15%; }
+
+.s4 .ring { left: 67.5%; top: 29%; width: 25%; height: 19%; }
+
+@media (max-width: 56rem) {
+  .deck { display: flex; flex-direction: column; gap: 1rem; min-height: 0; }
+  .step { position: static; width: auto; filter: none; opacity: 1; rotate: none; }
+  .s3, .s4 { display: none; }
+}
+
+.agents { justify-self: start; padding: 0.7rem 1rem; border-radius: 10px; background: #0e1424; color: #c9d2e0; font-size: 0.875rem; }
+
+.agents code { color: #ffffff; }
+
+/* Get started: three moves on one 9 s clock, played left to right, each holding its last frame
+   until the clock starts over. That last frame is each element's own style, so with reduced
+   motion the scenes stand still on it. Each scene is a small light screen inside the freeze. */
+.moves { display: grid; gap: 3rem 2rem; margin: 0; padding: 0; list-style: none; counter-reset: move; }
+
+@media (min-width: 56rem) {
+  .moves { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.moves li { counter-increment: move; }
+
+.moves h3 { display: flex; align-items: center; gap: 0.65rem; margin: 1.25rem 0 0.5rem; font-size: 1.25rem; font-weight: 650; }
+
+/* The step marker's look: a numbered disc in the frame's blue. */
+.moves h3::before {
+  content: counter(move);
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+  border-radius: 50%;
+  background: var(--frame);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.moves p { color: var(--muted); }
+
+.scene {
+  --paper: #ffffff;
+  --plate: #e6ebf2;
+  --line: #d3dae4;
+  --ink: #1f2228;
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--plate);
+}
+
+/* A window drawn in blocks: a title bar, three cards and a line of text; or a chat. */
+.desk, .chat, .press .dim {
+  position: absolute;
+  inset: 9% 8% 25%;
+}
+
+.desk, .chat { padding: 6%; background: var(--paper); border: 1px solid var(--line); }
+
+.desk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 9% 1fr 9%; gap: 9% 7%; }
+
+.desk i { position: relative; background: var(--plate); border: 1px solid var(--line); font-style: normal; }
+
+.desk i:first-child, .desk i:last-child { border: 0; background: var(--line); }
+
+.desk i:first-child { grid-column: 1 / -1; }
+
+.desk i:last-child { grid-column: 1 / 3; }
+
+.scene kbd {
+  position: absolute;
+  z-index: 2;
+  bottom: 8%;
+  left: 50%;
+  translate: -50% 0;
+  padding: 0.3em 0.7em;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  box-shadow: 0 3px 0 var(--line);
+  color: var(--ink);
+  font: 600 0.875rem/1.2 var(--sans);
+}
+
+/* 1. The key goes down, and the screen freezes: dimmed, in the overlay's frame. */
+.press kbd { animation: press 9s infinite; }
+
+.press .dim { background: rgb(0 0 0 / 0.3); box-shadow: inset 0 0 0 2px var(--frame); animation: freeze 9s infinite; }
+
+@keyframes press {
+  0%, 8%, 15%, 100% { transform: none; box-shadow: 0 3px 0 var(--line); }
+  10%, 13% { transform: translateY(3px); box-shadow: 0 0 0 var(--line); }
+}
+
+@keyframes freeze {
+  0%, 12% { opacity: 0; }
+  16%, 100% { opacity: 1; }
+}
+
+/* 2. A selection grows over the middle card; outside it the screen stays dimmed. */
+.drag-scene .desk { overflow: hidden; }
+
+.sel {
+  position: absolute;
+  z-index: 1;
+  left: -10%;
+  top: -10%;
+  width: 120%;
+  height: 120%;
+  box-shadow: 0 0 0 100vmax rgb(0 0 0 / 0.3);
+  animation: ants 0.9s linear infinite, grow 9s infinite;
+}
+
+.pointer {
+  position: absolute;
+  left: calc(100% - 3px);
+  top: calc(100% - 3px);
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: #ffffff;
+  stroke: #1f2228;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.size {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 6px);
+  padding: 0.1em 0.45em;
+  background: var(--frame);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  animation: label 9s infinite;
+}
+
+@keyframes grow {
+  0%, 36% { width: 0; height: 0; }
+  56%, 100% { width: 120%; height: 120%; }
+}
+
+@keyframes label {
+  0%, 55% { opacity: 0; }
+  59%, 100% { opacity: 1; }
+}
+
+/* 3. Ctrl+C, Ctrl+V, and the crop lands in the chat. */
+.chat { display: flex; flex-direction: column; align-items: flex-start; gap: 6%; }
+
+.chat > i { width: 55%; height: 11%; border-radius: 0.6rem; background: var(--plate); }
+
+.chat > i:nth-child(2), .crop { align-self: flex-end; background: color-mix(in srgb, var(--frame) 22%, var(--paper)); }
+
+.chat > i:nth-child(2) { width: 38%; }
+
+.crop { width: 48%; height: 36%; padding: 2.5%; border-radius: 0.6rem; animation: arrive 9s infinite; }
+
+.crop i { display: block; height: 100%; background: var(--plate); border: 2px solid var(--frame); }
+
+.chat b { width: 100%; height: 11%; margin-top: auto; border: 1px solid var(--line); border-radius: 0.4rem; }
+
+.send-scene .copy { translate: calc(-100% - 0.3rem) 0; animation: copy 9s infinite; }
+
+.send-scene .paste { translate: 0.3rem 0; animation: paste 9s infinite; }
+
+@keyframes copy {
+  0%, 68%, 75%, 100% { transform: none; box-shadow: 0 3px 0 var(--line); }
+  70%, 73% { transform: translateY(3px); box-shadow: 0 0 0 var(--line); }
+}
+
+@keyframes paste {
+  0%, 77%, 84%, 100% { transform: none; box-shadow: 0 3px 0 var(--line); }
+  79%, 82% { transform: translateY(3px); box-shadow: 0 0 0 var(--line); }
+}
+
+@keyframes arrive {
+  0%, 81% { opacity: 0; transform: translateY(40%) scale(0.85); }
+  88%, 100% { opacity: 1; transform: none; }
+}
+
+/* Everything it does: the logo's cross-stitch as the list mark. */
+.stitches { margin: 0; padding: 0; list-style: none; }
+
+.stitches li {
+  position: relative;
+  padding: 0.55rem 0 0.55rem 1.9rem;
+  border-top: 1px solid var(--line);
+  break-inside: avoid;
+}
+
+.stitches li::before {
+  content: "";
+  position: absolute;
+  left: 0.15rem;
+  top: 1rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  background:
+    linear-gradient(45deg, transparent 40%, var(--frame) 40% 60%, transparent 60%),
+    linear-gradient(-45deg, transparent 40%, var(--frame) 40% 60%, transparent 60%);
+}
+
+@media (min-width: 48rem) {
+  .stitches { columns: 2; column-gap: 4rem; }
+}
+
+.everything { display: grid; gap: 1.25rem; }
+
+.more { font-weight: 600; }
+
+/* The close: privacy, three numbers, and the Store. */
+.closing {
+  display: grid;
+  gap: 3rem 5rem;
+  padding-block: clamp(4.5rem, 10vw, 7rem);
+  padding-inline: max(var(--gutter), calc((100% - 90rem) / 2));
+  box-shadow: inset 0 3px 0 var(--frame);
+}
+
+@media (min-width: 64rem) {
+  .closing { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+}
+
+.closing .text { display: grid; gap: 1.25rem; align-content: start; }
+
+.closing .text p { color: var(--muted); }
+
+.badge img { height: 3.25rem; width: auto; }
+
+.numbers { display: grid; gap: 1.25rem; margin: 0; }
+
+.numbers div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); align-items: baseline; gap: 1.25rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+
+.numbers dt { color: var(--yellow); font-size: 4rem; font-weight: 800; line-height: 0.9; letter-spacing: -0.04em; }
+
+.numbers dd { margin: 0; color: var(--muted); font-size: 1.0625rem; }
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding-block: 2rem 3rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.foot nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+
+/* Scrolling plays the page where the browser can tie animation to it; elsewhere, and with reduced
+   motion, everything simply stands in its final place. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .body > *, .closing > * { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+
+    /* A light chapter arrives dimmed and the dim lifts, as when the overlay closes. */
+    .light::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      background: #070b16;
+      pointer-events: none;
+      animation: lift linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+
+    .stack .back { animation: drift linear both; animation-timeline: view(); animation-range: cover; }
+
+    .scan::after { animation: scan linear both; animation-timeline: view(); animation-range: contain; }
+
+    .rec { view-timeline: --rec block; }
+
+    .track i { animation: play linear both; animation-timeline: --rec; animation-range: entry 60% exit 40%; }
+
+    .deck { view-timeline: --deck block; }
+
+    .step { animation: land linear both; animation-timeline: --deck; }
+    .s4 { animation-range: entry 20% cover 30%; }
+    .s3 { animation-range: entry 40% cover 35%; }
+    .s2 { animation-range: entry 60% cover 40%; }
+    .s1 { animation-range: entry 80% cover 45%; }
+  }
+}
+
+@keyframes rise { from { opacity: 0; translate: 0 2.5rem; } }
+
+@keyframes lift { from { opacity: 0.85; } to { opacity: 0; } }
+
+@keyframes drift { from { translate: 0 3rem; } to { translate: 0 -3rem; } }
+
+@keyframes play { from { width: 0%; } to { width: 100%; } }
+
+@keyframes land { from { opacity: 0; translate: 0 -3rem; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .home *, .home *::before, .home *::after { animation: none !important; }
+  .scan::after { display: none; }
+}
+
+/* The privacy policy and other reading pages. */
+.policy { padding-block: 3rem 4rem; max-width: 46rem; }
+
+.policy h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.025em; margin-bottom: 1.75rem; }
+
+.policy h2 { font-size: 1.35rem; font-weight: 600; margin: 2.5rem 0 0.75rem; }
+
+.policy p { margin-bottom: 1rem; }
+
+.policy ul { padding-left: 1.25rem; }
+
+.policy li { margin-bottom: 0.6rem; }
+
+.policy code { font-size: 0.95em; }
+
+.policy .lead { max-width: 46rem; margin-bottom: 2rem; color: var(--muted); font-size: 1.125rem; }
+
+/* Help: the app's own, ui/help.html, its cards in two columns and its icons from the overlay's sprite. */
+.policy.help { max-width: none; }
+
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+.contents { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2.5rem; }
+
+.contents a {
+  padding: 0.3rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+.contents a:hover { border-color: var(--quiet); color: var(--ink); }
+
+.cards { column-gap: 2rem; }
+
+@media (min-width: 60rem) {
+  .cards { columns: 2; }
+}
+
+.cards > .card { break-inside: avoid; margin-bottom: 2rem; padding: 1.5rem 1.75rem; background: var(--plate); scroll-margin-top: 1rem; }
+
+.cards > .wide { column-span: all; }
+
+.help .card-title { margin: 0 0 1rem; font-size: 1.25rem; }
+
+.guide ul { display: grid; gap: 0.55rem; margin: 0; }
+
+.guide li { margin: 0; }
+
+.guide ul + ul { margin-top: 1.25rem; }
+
+.guide ul.icons { padding-left: 0; list-style: none; }
+
+@media (min-width: 40rem) {
+  .guide ul.tools { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
+}
+
+.guide .icons li { display: flex; align-items: flex-start; gap: 0.75rem; }
+
+.guide svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+  margin-top: 0.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.guide p { margin: 1rem 0 0; color: var(--muted); font-size: 0.9375rem; }
+
+.guide kbd {
+  padding: 0.05em 0.4em;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--paper);
+  font: 600 0.85em/1.4 var(--sans);
+  white-space: nowrap;
+}
+
+/* Licences: the notices shipped beside the exe, each licence text folded away. */
+.licenses h3 { margin: 2.25rem 0 0.6rem; font-size: 1.15rem; font-weight: 550; }
+
+.licenses h4 { margin: 2rem 0 0.4rem; font-size: 1rem; font-weight: 650; }
+
+.licenses li { margin-bottom: 0.2rem; break-inside: avoid; }
+
+@media (min-width: 40rem) {
+  .licenses ul { columns: 2; column-gap: 2rem; }
+}
+
+.licenses hr { margin: 3rem 0 0; border: 0; border-top: 1px solid var(--line); }
+
+.licenses details { margin: 0.5rem 0 1rem; }
+
+.licenses summary { color: var(--link); cursor: pointer; font-weight: 550; }
+
+.licenses pre { overflow-x: auto; margin: 0.75rem 0 1.25rem; padding: 1rem 1.25rem; background: var(--plate); font-size: 0.8125rem; line-height: 1.45; }
