@@ -137,12 +137,12 @@ if (gsap && document.documentElement.classList.contains('home')) {
         .from(['.s4', '.s3', '.s2', '.s1'], { y: -90, opacity: 0, rotation: (i) => (i % 2 ? 3 : -3), stagger: 0.35, ease: 'power2.out' });
     }
 
-    // The rail stays beside its chapter; the transformed page would leave position: sticky inert.
+    // The rail stays put until the next chapter, painted over it, takes over with its own; the transformed page would leave position: sticky inert.
     if (conditions.wide) {
       for (const rail of document.querySelectorAll('.rail')) {
         ScrollTrigger.create({
           trigger: rail, start: 'top 96px', endTrigger: rail.parentElement,
-          end: () => `bottom ${96 + rail.offsetHeight + 120}px`, pin: true, pinSpacing: false,
+          end: 'bottom 96px', pin: true, pinSpacing: false,
         });
       }
     }

@@ -5,8 +5,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TaTyShot: screenshots you can mark up, for Windows</title>
-<meta name="description" content="Press Print Screen, select any part of the screen, mark it up and hide what is private. Then copy, save, email or pin it, record a video, or turn your clicks into a step-by-step guide. Free on the Microsoft Store.">
+<title>Free Screenshot Tool for Windows 11 and 10 | TaTyShot</title>
+<meta name="description" content="A free screenshot tool for Windows 10 and 11: press Print Screen, select, annotate and hide private data, then copy, save or pin it. It also records the screen to MP4 and turns your clicks into step-by-step guides.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#070b16">
 <link rel="canonical" href="https://tatyshot.github.io/">
@@ -24,7 +24,7 @@
 <script type="module" src="/motion.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TaTyShot">
-<meta property="og:title" content="TaTyShot: screenshots you can mark up">
+<meta property="og:title" content="TaTyShot: a free screenshot tool for Windows">
 <meta property="og:description" content="Press Print Screen, circle what matters, add a few words and paste it into the chat. Free for Windows 10 and 11.">
 <meta property="og:url" content="https://tatyshot.github.io/">
 <meta property="og:image" content="https://tatyshot.github.io/img/share-en.jpg">
@@ -48,7 +48,10 @@
   "downloadUrl": "https://apps.microsoft.com/detail/9NHB6DM76DQT",
   "screenshot": "https://tatyshot.github.io/img/01-annotate-en-1920.webp",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Person", "name": "Oleksa Pavliuk" }
+  "author": { "@type": "Person", "name": "Oleksa Pavliuk" },
+  "image": "https://tatyshot.github.io/apple-touch-icon.png",
+  "featureList": ["Screenshots of a window, a part of it or any area","Annotation: arrows, boxes, numbered steps, highlighter, text","Hide private data: emails, phone and card numbers, IBANs, keys, faces","Copy text from a screenshot (offline OCR, English and Ukrainian)","Pin screenshots on top","Screen recording to MP4","Step-by-step guides from your clicks","Command line and MCP server for AI agents"],
+  "sameAs": ["https://apps.microsoft.com/detail/9NHB6DM76DQT", "https://github.com/tatyshot"]
 }
 </script>
 </head>
@@ -71,8 +74,8 @@
     <p class="status" aria-hidden="true">Frozen · every monitor</p>
     <div class="hero-text">
       <p class="eyebrow">Snap. Crop. Sent</p>
-      <h1 id="hero-title"><span>Don’t tell.</span> <em>Show</em></h1>
-      <p class="lead">A free screenshot tool for Windows. Select part of the screen, mark it up and hide what others shouldn't see. Then copy, save, email or pin it, record it as a video, or turn your clicks into a step-by-step guide.</p>
+      <h1 id="hero-title"><span>Don’t tell.</span> <em>Show</em><small>A free screenshot tool for Windows</small></h1>
+      <p class="lead">Select part of the screen, mark it up and hide what others shouldn't see. Then copy, save, email or pin it, record it as a video, or turn your clicks into a step-by-step guide.</p>
       <div class="actions">
         <a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></svg>Get it from the Microsoft Store</a>
         <a class="button" href="#start">How it works</a>
@@ -127,6 +130,7 @@
         <div class="text">
           <h3>Click just the part you need.</h3>
           <p>Point at a window and the panel, card or field under the pointer lights up, with its size. The mouse wheel goes to a bigger or smaller part; a click takes it.</p>
+          <p><a href="/snipping-tool-alternative/">Why use it instead of the Snipping Tool</a></p>
         </div>
         <figure class="shot">
           <img src="/img/10-parts-en-960.webp" srcset="/img/10-parts-en-960.webp 960w, /img/10-parts-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A mountain-trips page with one trip card lit up, ready for a click, and its size beside it.">
@@ -149,7 +153,7 @@
       <div class="head">
         <p class="eyebrow">02 · Mark</p>
         <h2 id="mark-title">Number the steps for a colleague.</h2>
-        <p class="lead">Arrows, boxes, numbered steps, a highlighter and text, in eight colors and five sizes. Changed your mind? Move, turn, recolor or undo. A ruler in pixels and an angle in degrees measure right on the frozen screen.</p>
+        <p class="lead">Annotate screenshots with arrows, boxes, numbered steps, a highlighter and text, in eight colors and five sizes. Changed your mind? Move, turn, recolor or undo. A ruler in pixels and an angle in degrees measure right on the frozen screen.</p>
       </div>
       <div class="stack">
         <img class="back" src="/img/04-measure-960.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="A floor plan measured with two rulers and an angle.">
@@ -174,7 +178,7 @@
       <div class="head">
         <p class="eyebrow">03 · Hide</p>
         <h2 id="hide-title">Hide what others shouldn't see.</h2>
-        <p class="lead">Pixelate or erase card numbers, emails and phone numbers before the picture leaves your PC.</p>
+        <p class="lead">Pixelate or erase card numbers, emails and phone numbers in a screenshot before it leaves your PC.</p>
       </div>
       <figure class="shot">
         <img src="/img/02-hide-en-960.webp" srcset="/img/02-hide-en-960.webp 960w, /img/02-hide-en-1920.webp 1920w" sizes="(min-width: 64rem) 70vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A support chat with a card number and an email pixelated and a phone number erased.">
@@ -183,6 +187,7 @@
         <div class="text">
           <h3>Let it find what is private.</h3>
           <p>Ctrl+H looks for emails, phone and card numbers, IBANs, keys and faces, and covers them in everything you copy, save or send.</p>
+          <p><a href="/hide-private-data-in-screenshots/">How to hide private data in a screenshot</a></p>
         </div>
         <figure class="shot scan">
           <img src="/img/06-shield-en-960.webp" srcset="/img/06-shield-en-960.webp 960w, /img/06-shield-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A customer record whose email, phone, card number, IBAN and key Hide private data has covered.">
@@ -205,7 +210,7 @@
       <div class="head">
         <p class="eyebrow">04 · Pin</p>
         <h2 id="pin-title">Keep it on top while you work.</h2>
-        <p class="lead">Pin screenshots over every window, then zoom, move or crop each one. Right-click one to copy or save it.</p>
+        <p class="lead">Pin screenshots always on top of every window, then zoom, move or crop each one. Right-click one to copy or save it.</p>
       </div>
       <div class="stack flip">
         <img class="back" src="/img/01-annotate-en-960.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="">
@@ -231,7 +236,7 @@
       <div class="head">
         <p class="eyebrow">05 · Record</p>
         <h2 id="record-title">Show it moving.</h2>
-        <p class="lead">Record an area as a small MP4, with your clicks marked. Draw on it while it records and pause when you need to; the red frame and the bars stay out of the video.</p>
+        <p class="lead">Record the screen, or any part of it, as a small MP4, with your clicks marked. Draw on it while it records and pause when you need to; the red frame and the bars stay out of the video.</p>
       </div>
       <div class="rec">
         <figure class="shot">
@@ -258,27 +263,27 @@
       <div class="head">
         <p class="eyebrow">06 · Guide</p>
         <h2 id="guide-title">Turn your clicks into a guide.</h2>
-        <p class="lead">Choose Record a guide and do the task, in any window. Every click becomes a numbered step: a picture of the window, the spot ringed, and a line naming what you clicked. Rewrite, move or delete steps, then save it as one web page or as Markdown with pictures.</p>
+        <p class="lead">Choose Record a guide and do the task, in any window. Every click becomes a numbered step: a picture of the window, the spot ringed, and a line naming what you clicked. Rewrite, move or delete steps, then save it as one web page or as Markdown with pictures. <a href="/steps-recorder-alternative/">A Steps Recorder alternative</a>.</p>
       </div>
       <div class="deck">
         <figure class="step s1">
           <figcaption><b>1</b>Click the Daily digest check box</figcaption>
-          <div class="pic"><img src="/img/guide-1-en.webp" width="720" height="405" loading="lazy" decoding="async" alt=""></div>
+          <div class="pic"><img src="/img/guide-1-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="A Notifications settings card, at its Daily digest switch."></div>
         </figure>
         <figure class="step s2">
           <figcaption><b>2</b>Click 09:00</figcaption>
-          <div class="pic"><img src="/img/guide-2-en.webp" width="720" height="405" loading="lazy" decoding="async" alt=""><span class="ring"></span></div>
+          <div class="pic"><img src="/img/guide-2-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Send it at time."><span class="ring"></span></div>
         </figure>
         <figure class="step s3">
           <figcaption><b>3</b>Click Email</figcaption>
-          <div class="pic"><img src="/img/guide-3-en.webp" width="720" height="405" loading="lazy" decoding="async" alt=""><span class="ring"></span></div>
+          <div class="pic"><img src="/img/guide-3-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Also tell me on choices."><span class="ring"></span></div>
         </figure>
         <figure class="step s4">
           <figcaption><b>4</b>Click the Save changes button</figcaption>
-          <div class="pic"><img src="/img/guide-4-en.webp" width="720" height="405" loading="lazy" decoding="async" alt=""><span class="ring"></span></div>
+          <div class="pic"><img src="/img/guide-4-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Save changes button."><span class="ring"></span></div>
         </figure>
       </div>
-      <p class="agents">AI agents can record one too, of what they do: add <code>tatyshot --mcp</code> as an MCP server.</p>
+      <p class="agents">AI agents can record one too, of what they do: add <code>tatyshot --mcp</code> as an <a href="/screenshot-mcp-server/">MCP server</a>.</p>
     </div>
   </section>
 
@@ -302,6 +307,7 @@
         <div class="text">
           <h3>Copy the words out of a picture.</h3>
           <p>In English and Ukrainian, offline: select a photo of a notice or a screenshot of an error, and paste its text anywhere.</p>
+          <p><a href="/copy-text-from-screenshot/">How to copy text from a screenshot</a></p>
         </div>
         <figure class="shot">
           <img src="/img/07-text-en-960.webp" srcset="/img/07-text-en-960.webp 960w, /img/07-text-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A photo of a printed notice selected in a chat, with the pointer on Copy text.">
@@ -348,13 +354,21 @@
 </main>
 
 <footer class="wrap foot">
-  <p>TaTyShot, ТаТиШот in Ukrainian, is made in Lviv by Oleksa Pavliuk.</p>
+  <p>© 2026 Oleksa Pavliuk</p>
   <nav aria-label="Site">
     <a href="/help/">Help</a>
     <a href="/privacy/">Privacy policy</a>
     <a href="/licenses/">Licences</a>
     <a href="https://github.com/Lexx2140/tatyshot-releases/issues">Report a problem</a>
     <a href="/uk/" hreflang="uk" lang="uk">Українською</a>
+  </nav>
+  <nav class="uses" aria-label="Uses">
+    <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
+    <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
+    <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
+    <a href="/copy-text-from-screenshot/">Copy text from a screenshot</a>
+    <a href="/screenshot-mcp-server/">MCP server for AI agents</a>
+    <a href="/changelog/">What’s new</a>
   </nav>
 </footer>
 </body>

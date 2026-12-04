@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screenshot MCP server for Claude and other AI agents on Windows | TaTyShot</title>
+<meta name="description" content="Let an AI agent see your Windows screen: tatyshot --mcp captures the screen, a monitor, a window or a region, asks you to select an area, reads text offline and records step-by-step guides, with private data hidden.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://tatyshot.github.io/screenshot-mcp-server/">
+<link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/">
+<link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/">
+<link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/screenshot-mcp-server/">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/"><img src="/img/mark.svg" width="32" height="32" alt="">TaTyShot</a>
+  <nav class="nav" aria-label="Site">
+    <a href="/help/">Help</a>
+    <a href="/licenses/">Licences</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/uk/screenshot-mcp-server/" hreflang="uk" lang="uk">Українською</a>
+  </nav>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Get it free</a>
+</header>
+<main class="wrap policy screenshot-mcp-server">
+<h1>A screenshot MCP server for AI agents on Windows</h1>
+<p class="lead">TaTyShot is also an MCP server. Add it to Claude Code, Claude Desktop or any agent that runs MCP servers over stdio, and the agent can look at your screen, ask you to point at something, read text, and write a guide of what it does.</p>
+<h2>Add it to your agent</h2>
+<p>Install TaTyShot from the Microsoft Store: its package puts <code>tatyshot.exe</code> on the PATH. Then, for Claude Code:</p>
+<pre><code>claude mcp add tatyshot -- tatyshot.exe --mcp</code></pre>
+<p>Other clients take the command <code>tatyshot.exe</code> with the argument <code>--mcp</code>.</p>
+<h2>Its tools</h2>
+<ul>
+  <li><code>capture</code>: the whole screen, one monitor, one window (even behind others) or a region, with or without the pointer.</li>
+  <li><code>select_area</code>: you select an area and press Enter; the agent gets the picture.</li>
+  <li><code>read_text</code>: the text on the screen, a monitor, a window or a region, read offline in English and Ukrainian.</li>
+  <li><code>last_screenshot</code>: the newest screenshot you took.</li>
+  <li><code>search_history</code>: your screenshot history, searched by words in it, when you turned history on.</li>
+  <li><code>start_guide</code>, <code>guide_step</code>, <code>guide_note</code>, <code>finish_guide</code>: a step-by-step guide of what the agent does, saved as one web page or Markdown.</li>
+</ul>
+<h2>Private by default</h2>
+<p>What an agent captures has emails, phone and card numbers, keys, tokens and faces hidden, unless it asks otherwise. While an agent records a guide, a red frame shows you what is being recorded.</p>
+<h2>Or from the command line</h2>
+<pre><code>tatyshot --shot [--region x,y,w,h | --monitor N | --window [title]] [--cursor] [--ocr] [--redact] [--out f.png]
+tatyshot --select [--redact] [--out f.png]
+tatyshot --last</code></pre>
+<p><code>--shot</code> and <code>--last</code> work without the app running; <code>--select</code> lets you pick the area and prints its path.</p>
+<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Get it from the Microsoft Store</a> <a class="button" href="/">See everything it does</a></p>
+</main>
+<footer class="wrap foot">
+  <p>© 2026 Oleksa Pavliuk</p>
+  <nav aria-label="Site">
+    <a href="https://github.com/Lexx2140/tatyshot-releases/issues">Report a problem</a>
+    <a href="/uk/screenshot-mcp-server/" hreflang="uk" lang="uk">Українською</a>
+  </nav>
+  <nav class="uses" aria-label="Uses">
+    <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
+    <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
+    <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
+    <a href="/copy-text-from-screenshot/">Copy text from a screenshot</a>
+    <a href="/screenshot-mcp-server/" aria-current="page">MCP server for AI agents</a>
+    <a href="/changelog/">What’s new</a>
+  </nav>
+</footer>
+</body>
+</html>

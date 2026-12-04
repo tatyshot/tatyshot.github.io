@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP-сервер скріншотів для Claude та інших ШІ-агентів у Windows | ТаТиШот</title>
+<meta name="description" content="Дайте ШІ-агентові побачити ваш екран Windows: tatyshot --mcp знімає екран, монітор, вікно чи область, просить вас виділити область, читає текст без інтернету й записує покрокові інструкції, ховаючи особисте.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://tatyshot.github.io/uk/screenshot-mcp-server/">
+<link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/">
+<link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/">
+<link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/screenshot-mcp-server/">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/uk/"><img src="/img/mark.svg" width="32" height="32" alt="">ТаТиШот</a>
+  <nav class="nav" aria-label="Сайт">
+    <a href="/uk/help/">Довідка</a>
+    <a href="/uk/licenses/">Ліцензії</a>
+    <a href="/uk/privacy/">Конфіденційність</a>
+    <a href="/screenshot-mcp-server/" hreflang="en" lang="en">English</a>
+  </nav>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Безкоштовно</a>
+</header>
+<main class="wrap policy screenshot-mcp-server">
+<h1>MCP-сервер скріншотів для ШІ-агентів у Windows</h1>
+<p class="lead">ТаТиШот&nbsp;— ще й MCP-сервер. Додайте його до Claude Code, Claude Desktop чи будь-якого агента, що запускає MCP-сервери через stdio, і агент зможе дивитися на ваш екран, просити вас вказати на щось, читати текст і писати інструкцію того, що робить.</p>
+<h2>Додайте його до агента</h2>
+<p>Встановіть ТаТиШот із Microsoft Store: його пакет додає <code>tatyshot.exe</code> до PATH. Тоді, для Claude Code:</p>
+<pre><code>claude mcp add tatyshot -- tatyshot.exe --mcp</code></pre>
+<p>Іншим клієнтам вкажіть команду <code>tatyshot.exe</code> з аргументом <code>--mcp</code>.</p>
+<h2>Його інструменти</h2>
+<ul>
+  <li><code>capture</code>: увесь екран, один монітор, одне вікно (навіть за іншими) або область, із указівником чи без.</li>
+  <li><code>select_area</code>: ви виділяєте область і натискаєте Enter, агент отримує картинку.</li>
+  <li><code>read_text</code>: текст на екрані, моніторі, у вікні чи області, прочитаний без інтернету українською та англійською.</li>
+  <li><code>last_screenshot</code>: ваш найновіший скріншот.</li>
+  <li><code>search_history</code>: пошук в історії скріншотів за словами на них, якщо ви ввімкнули історію.</li>
+  <li><code>start_guide</code>, <code>guide_step</code>, <code>guide_note</code>, <code>finish_guide</code>: покрокова інструкція того, що робить агент, збережена однією вебсторінкою або як Markdown.</li>
+</ul>
+<h2>Приватність за замовчуванням</h2>
+<p>На тому, що знімає агент, адреси, номери телефонів і карток, ключі, токени й обличчя сховано, якщо він не попросить інакше. Поки агент записує інструкцію, червона рамка показує вам, що саме записується.</p>
+<h2>Або з командного рядка</h2>
+<pre><code>tatyshot --shot [--region x,y,w,h | --monitor N | --window [title]] [--cursor] [--ocr] [--redact] [--out f.png]
+tatyshot --select [--redact] [--out f.png]
+tatyshot --last</code></pre>
+<p><code>--shot</code> і <code>--last</code> працюють без запущеного застосунку; <code>--select</code> дає вам вибрати область і друкує шлях до файлу.</p>
+<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Завантажити з Microsoft Store</a> <a class="button" href="/uk/">Усе, що він уміє</a></p>
+</main>
+<footer class="wrap foot">
+  <p>© 2026 Олекса Павлюк</p>
+  <nav aria-label="Сайт">
+    <a href="https://github.com/Lexx2140/tatyshot-releases/issues">Повідомити про проблему</a>
+    <a href="/screenshot-mcp-server/" hreflang="en" lang="en">English</a>
+  </nav>
+  <nav class="uses" aria-label="Для чого">
+    <a href="/uk/steps-recorder-alternative/">Заміна Записувачу дій</a>
+    <a href="/uk/snipping-tool-alternative/">Заміна Ножицям</a>
+    <a href="/uk/hide-private-data-in-screenshots/">Сховати особисте на скріншоті</a>
+    <a href="/uk/copy-text-from-screenshot/">Скопіювати текст зі скріншота</a>
+    <a href="/uk/screenshot-mcp-server/" aria-current="page">MCP-сервер для ШІ-агентів</a>
+    <a href="/uk/changelog/">Що нового</a>
+  </nav>
+</footer>
+</body>
+</html>
