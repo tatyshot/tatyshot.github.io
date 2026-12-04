@@ -1,6 +1,6 @@
 // The hero is a frozen screen: drag on it for a selection and its size in physical pixels, as in the
 // app. Decoration only, so a mouse or pen gets it and touch keeps scrolling. Each change goes out as a
-// frozen-select event (CSS pixels, or null once it is gone), so the frost in gl.js clears inside it.
+// frozen-select event (CSS pixels, or null once it is gone), so the stopped time in gl.js clears inside it.
 const hero = document.querySelector('.hero');
 
 if (hero && matchMedia('(pointer: fine)').matches) {

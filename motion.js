@@ -2,7 +2,7 @@
 // arrives. Only with motion allowed; otherwise, and without JavaScript, the page stands still in its
 // final state. The light chapters' dim, the shield's scan and each screenshot's selection are drawn in
 // style.css under .motion and driven here through custom properties and inline styles. The WebGL scenes
-// (gl.js: the hero's frost, the shield's pass, the floating pins) start here too, so they share its rules.
+// (gl.js: the hero's stopped time, the shield's pass, the floating pins) start here too, so they share its rules.
 import { freeze, hide, pins } from './gl.js';
 
 const { gsap, ScrollTrigger, ScrollSmoother } = window;
@@ -60,7 +60,7 @@ if (gsap && document.documentElement.classList.contains('home')) {
     }
 
     // The hero: the frozen screen drifts and the words lift away as the page scrolls on.
-    gsap.to('.frozen, .frost', { yPercent: 10, scale: 1.06, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.frozen, .still', { yPercent: 10, scale: 1.06, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
     gsap.to('.hero-text', { y: -90, opacity: 0, ease: 'none', scrollTrigger: { trigger: '.hero', start: '30% top', end: 'bottom top', scrub: true } });
 
     // A light chapter arrives dimmed, as the desktop does under the overlay, and the dim lifts.

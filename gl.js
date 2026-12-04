@@ -97,34 +97,37 @@ function mount(parent, className, after, make) {
 // The app's selection in the hero screenshot, in the picture's own 0–1 coordinates.
 const HERO_SELECTION = [0.148, 0.074, 0.852, 0.585];
 
-/** The hero freezes: frost grows in from the edges, and the selection (pointer, drag, or the screenshot's own) stays clear. */
+/** Time stops on the hero: pixels in flight brake and hang, a ripple halts as a ring, and the selection (pointer, drag, or the screenshot's own) stays clear. */
 export function freeze(hero) {
   const img = hero.querySelector('.frozen');
-  return mount(hero, 'frost', img, (canvas) => {
+  return mount(hero, 'still', img, (canvas) => {
     const s = scene(canvas, `${NOISE}
-      varying vec2 uv;uniform sampler2D t;uniform vec2 res;uniform vec2 fit;uniform vec4 sel;uniform float frost;uniform float time;uniform float rim;
+      varying vec2 uv;uniform sampler2D t;uniform vec2 res;uniform vec2 fit;uniform vec4 sel;uniform float still;uniform float rim;
       void main(){
         vec2 iuv=(uv-.5)*fit+.5;
         vec3 c=texture2D(t,iuv).rgb;
-        float edge=min(min(uv.x,1.-uv.x),min(uv.y,1.-uv.y))*2.;
-        float k=edge*.75+n(uv*vec2(14.,8.))*.45+n(uv*vec2(60.,34.))*.2;
-        float cov=smoothstep(k-.04,k+.04,frost*1.45);
-        vec2 px=fit/res;vec3 b=vec3(0.);
-        for(int i=0;i<8;i++){float a=float(i)*.785+n(uv*90.)*.8;b+=texture2D(t,iuv+vec2(cos(a),sin(a))*px*10.).rgb;}
-        b/=8.;
-        vec3 f=mix(b,vec3(dot(b,vec3(.299,.587,.114))),.7)*.6;
-        f=mix(f,vec3(.16,.22,.36),.3)*(.82+.36*n(uv*vec2(48.,27.)));
-        f+=(h(uv*res+time)-.5)*.025;
-        f+=smoothstep(.02,0.,abs(k-frost*1.45))*(1.-step(1.,frost))*vec3(.55,.75,1.)*.5;
+        vec3 f=mix(mix(c,vec3(dot(c,vec3(.299,.587,.114))),.55)*.62,vec3(.03,.05,.1),.15);
+        vec2 p=uv*res;
+        float trail=mix(160.,10.,still);vec3 s=vec3(0.);
+        for(int i=0;i<28;i++){
+          float k=float(i);
+          vec2 at=vec2(.04+.92*h(vec2(k,2.)),.05+.9*h(vec2(k,1.)))*res;
+          at.x-=(1.-still)*(.3+.4*h(vec2(k,3.)))*res.x;
+          float dx=at.x-p.x;
+          float a=step(0.,dx)*step(dx,trail)*(1.-dx/trail)*smoothstep(2.2,.6,abs(p.y-at.y));
+          s+=a*(mod(k,3.)<1.?vec3(1.,.84,0.):mod(k,3.)<2.?vec3(.55,.73,.96):vec3(.95,.96,.98));
+        }
+        float ring=smoothstep(1.4,0.,abs(length(p-res*.5)-still*.52*min(res.x,res.y)))*mix(.9,.45,still)*step(.001,still);
         float inside=step(sel.x,uv.x)*step(uv.x,sel.z)*step(sel.y,uv.y)*step(uv.y,sel.w);
+        vec3 o=mix(c,f+s+ring*vec3(.55,.73,.96),smoothstep(0.,.25,still)*(1.-inside));
         vec2 d=min(uv-sel.xy,sel.zw-uv)*res;
         float line=inside*step(min(d.x,d.y),1.5)*rim;
-        gl_FragColor=vec4(mix(mix(c,f,cov*(1.-inside)),vec3(.31,.59,.93),line),1.);
+        gl_FragColor=vec4(mix(o,vec3(.31,.59,.93),line),1.);
       }`);
     if (!s) return null;
     const { gl } = s;
     const fine = matchMedia('(pointer: fine)').matches;
-    let ready = false, start = null, frost = 0, drag = null, hover = null;
+    let ready = false, start = null, still = 0, drag = null, hover = null;
     const sel = [0, 0, 1, 1];
     // The picture fills the hero as object-fit: cover does; fit maps the canvas into it.
     const fitOf = () => {
@@ -140,7 +143,7 @@ export function freeze(hero) {
     s.tick = (time) => {
       if (!ready) return false;
       start ??= time;
-      frost = ease((time - start) / 1.6);
+      still = ease((time - start) / 2.2);
       const goal = drag ?? hover ?? home();
       let moving = false;
       for (let i = 0; i < 4; i++) {
@@ -151,11 +154,10 @@ export function freeze(hero) {
       gl.uniform2f(s.u('res'), s.w, s.h);
       gl.uniform2f(s.u('fit'), ...fitOf());
       gl.uniform4f(s.u('sel'), ...sel);
-      gl.uniform1f(s.u('frost'), frost);
-      gl.uniform1f(s.u('time'), time % 10);
+      gl.uniform1f(s.u('still'), still);
       gl.uniform1f(s.u('rim'), drag ? 0 : 1);
       s.quad();
-      return frost < 1 || moving;
+      return still < 1 || moving;
     };
     const box = () => hero.getBoundingClientRect();
     const onMove = (e) => {
