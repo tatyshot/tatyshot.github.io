@@ -23,6 +23,7 @@
 <script src="/vendor/ScrollSmoother.min.js" defer></script>
 <script type="module" src="/frozen.js"></script>
 <script type="module" src="/motion.js"></script>
+<script type="module" src="/pick.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ТаТиШот">
 <meta property="og:title" content="ТаТиШот: безкоштовна програма для скріншотів у Windows">
@@ -64,9 +65,15 @@
     <a href="#start">Як це працює</a>
     <a href="/uk/help/">Довідка</a>
     <a href="/uk/privacy/">Конфіденційність</a>
-    <a href="/" hreflang="en" lang="en">English</a>
+    <details class="pick">
+      <summary class="lang" aria-label="Мова: Українська"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>УКР</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
   </nav>
-  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Безкоштовно</a>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Завантажити</a>
 </header>
 
 <main>
@@ -76,7 +83,7 @@
     <p class="status" aria-hidden="true">Завмерло · усі монітори</p>
     <div class="hero-text">
       <p class="eyebrow">Клац. Кроп. У чаті</p>
-      <h1 id="hero-title"><span>Не кажи&nbsp;—</span> <em>покажи</em><small>Безкоштовна програма для скріншотів у Windows</small></h1>
+      <h1 id="hero-title"><span>Не кажи&nbsp;—</span> <em>покажи</em> <small>Безкоштовна програма для скріншотів у Windows</small></h1>
       <p class="lead">Виділіть частину екрана, позначте потрібне й сховайте зайве. Тоді скопіюйте, збережіть, надішліть поштою чи закріпіть, запишіть на відео або перетворіть свої клацання на покрокову інструкцію.</p>
       <div class="actions">
         <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-uk-light.svg" width="161" height="44" alt="Завантажити з Microsoft"></a>
@@ -88,18 +95,18 @@
 
   <section class="chapter dark" id="start" aria-labelledby="start-title">
     <ol class="rail" aria-hidden="true">
-      <li><a class="on" href="#start" tabindex="-1"><span>01</span>Зупини</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Познач</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Сховай</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Закріпи</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Запиши</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Навчи</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Надішли</a></li>
+      <li><a class="on" href="#start" tabindex="-1"><span>01</span> Зупини</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Познач</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Сховай</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Закріпи</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Запиши</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Навчи</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Надішли</a></li>
     </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">01 · Зупини</p>
-        <h2 id="start-title">Перший знімок&nbsp;— за три кроки.</h2>
+        <h2 id="start-title">Перший знімок за три кроки.</h2>
       </div>
       <ol class="moves">
         <li>
@@ -142,19 +149,19 @@
 
   <section class="chapter light" id="mark" aria-labelledby="mark-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Зупини</a></li>
-      <li><a class="on" href="#mark" tabindex="-1"><span>02</span>Познач</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Сховай</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Закріпи</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Запиши</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Навчи</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Надішли</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Зупини</a></li>
+      <li><a class="on" href="#mark" tabindex="-1"><span>02</span> Познач</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Сховай</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Закріпи</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Запиши</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Навчи</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Надішли</a></li>
     </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">02 · Познач</p>
         <h2 id="mark-title">Пронумеруйте кроки для колег.</h2>
-        <p class="lead">Позначайте скріншоти стрілками, рамками, пронумерованими кроками, маркер і текст&nbsp;— вісім кольорів і п’ять розмірів. Передумали? Перемістіть, поверніть, перефарбуйте або скасуйте. Лінійка в пікселях і кут у градусах міряють просто на завмерлому екрані.</p>
+        <p class="lead">Позначайте скріншоти стрілками, рамками, пронумерованими кроками, маркером і текстом у восьми кольорах і п’яти розмірах. Передумали? Перемістіть, поверніть, перефарбуйте або скасуйте. Лінійка в пікселях і кут у градусах міряють просто на завмерлому екрані.</p>
       </div>
       <div class="stack">
         <img class="back" src="/img/04-measure-960.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="План квартири, виміряний двома лінійками й кутоміром.">
@@ -167,13 +174,13 @@
 
   <section class="chapter dark" id="hide" aria-labelledby="hide-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Зупини</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Познач</a></li>
-      <li><a class="on" href="#hide" tabindex="-1"><span>03</span>Сховай</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Закріпи</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Запиши</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Навчи</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Надішли</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Зупини</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Познач</a></li>
+      <li><a class="on" href="#hide" tabindex="-1"><span>03</span> Сховай</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Закріпи</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Запиши</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Навчи</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Надішли</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -199,13 +206,13 @@
 
   <section class="chapter light" id="pin" aria-labelledby="pin-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Зупини</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Познач</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Сховай</a></li>
-      <li><a class="on" href="#pin" tabindex="-1"><span>04</span>Закріпи</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Запиши</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Навчи</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Надішли</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Зупини</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Познач</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Сховай</a></li>
+      <li><a class="on" href="#pin" tabindex="-1"><span>04</span> Закріпи</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Запиши</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Навчи</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Надішли</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -225,13 +232,13 @@
 
   <section class="chapter dark" id="record" aria-labelledby="record-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Зупини</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Познач</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Сховай</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Закріпи</a></li>
-      <li><a class="on" href="#record" tabindex="-1"><span>05</span>Запиши</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Навчи</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Надішли</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Зупини</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Познач</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Сховай</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Закріпи</a></li>
+      <li><a class="on" href="#record" tabindex="-1"><span>05</span> Запиши</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Навчи</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Надішли</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -244,7 +251,7 @@
           <img src="/img/08-record-uk-960.webp" srcset="/img/08-record-uk-960.webp 960w, /img/08-record-uk-1920.webp 1920w" sizes="(min-width: 64rem) 70vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Сторінка налаштувань у червоній рамці під час запису: обведений перемикач і годинник запису з паузою на панелі.">
           <span class="recdot" aria-hidden="true">REC</span>
         </figure>
-        <div class="timeline" aria-hidden="true"><span>00:00</span><span class="track"><i></i></span><span>00:42</span></div>
+        <div class="timeline" aria-hidden="true"><span>00:00</span> <span class="track"><i></i></span> <span>00:42</span></div>
         <p class="facts">Ctrl+R на застиглому екрані або «Записати відео» в меню трею.</p>
       </div>
     </div>
@@ -252,57 +259,57 @@
 
   <section class="chapter light" id="guide" aria-labelledby="guide-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Зупини</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Познач</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Сховай</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Закріпи</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Запиши</a></li>
-      <li><a class="on" href="#guide" tabindex="-1"><span>06</span>Навчи</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Надішли</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Зупини</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Познач</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Сховай</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Закріпи</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Запиши</a></li>
+      <li><a class="on" href="#guide" tabindex="-1"><span>06</span> Навчи</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Надішли</a></li>
     </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">06 · Навчи</p>
         <h2 id="guide-title">Перетворіть клацання на інструкцію.</h2>
-        <p class="lead">Виберіть «Записати інструкцію» й виконайте завдання в будь-якому вікні. Кожне клацання стає пронумерованим кроком: знімок вікна, обведене місце й рядок, що називає, куди ви клацнули. Перепишіть, пересуньте чи видаліть кроки, а тоді збережіть інструкцію однією вебсторінкою або як Markdown із зображеннями. <a href="/uk/steps-recorder-alternative/">Заміна Записувачу дій</a>.</p>
+        <p class="lead">Виберіть «Записати інструкцію» й виконайте завдання в будь-якому вікні. Кожне клацання стає пронумерованим кроком: знімок вікна, обведене місце й рядок, що називає, куди ви клацнули. Перепишіть, пересуньте чи видаліть кроки, а тоді збережіть інструкцію однією вебсторінкою або як Markdown із зображеннями. <a href="/uk/steps-recorder-alternative/">Заміна Записувача дій</a>.</p>
       </div>
       <div class="deck">
         <figure class="step s1">
-          <figcaption><b>1</b>Клацніть прапорець Щоденний підсумок</figcaption>
+          <figcaption><b>1</b> Клацніть прапорець Щоденний підсумок</figcaption>
           <div class="pic"><img src="/img/guide-1-uk.webp" width="720" height="405" loading="lazy" decoding="async" alt="Картка налаштувань сповіщень біля перемикача Щоденний підсумок."></div>
         </figure>
         <figure class="step s2">
-          <figcaption><b>2</b>Натисніть 09:00</figcaption>
+          <figcaption><b>2</b> Натисніть 09:00</figcaption>
           <div class="pic"><img src="/img/guide-2-uk.webp" width="720" height="405" loading="lazy" decoding="async" alt="Та сама картка біля часу надсилання."><span class="ring"></span></div>
         </figure>
         <figure class="step s3">
-          <figcaption><b>3</b>Клацніть Пошта</figcaption>
+          <figcaption><b>3</b> Клацніть Пошта</figcaption>
           <div class="pic"><img src="/img/guide-3-uk.webp" width="720" height="405" loading="lazy" decoding="async" alt="Та сама картка біля вибору, де ще повідомляти."><span class="ring"></span></div>
         </figure>
         <figure class="step s4">
-          <figcaption><b>4</b>Клацніть кнопку Зберегти зміни</figcaption>
+          <figcaption><b>4</b> Клацніть кнопку Зберегти зміни</figcaption>
           <div class="pic"><img src="/img/guide-4-uk.webp" width="720" height="405" loading="lazy" decoding="async" alt="Та сама картка біля кнопки Зберегти зміни."><span class="ring"></span></div>
         </figure>
       </div>
-      <p class="agents">ШІ-агенти теж записують інструкції того, що роблять: додайте <code>tatyshot --mcp</code> як <a href="/uk/screenshot-mcp-server/">MCP-сервер</a>.</p>
+      <p class="agents">ШІ-агенти теж можуть записати інструкцію зі своїх дій: додайте <code>tatyshot --mcp</code> як <a href="/uk/screenshot-mcp-server/">MCP-сервер</a>.</p>
     </div>
   </section>
 
   <section class="chapter dark" id="send" aria-labelledby="send-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Зупини</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Познач</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Сховай</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Закріпи</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Запиши</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Навчи</a></li>
-      <li><a class="on" href="#send" tabindex="-1"><span>07</span>Надішли</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Зупини</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Познач</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Сховай</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Закріпи</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Запиши</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Навчи</a></li>
+      <li><a class="on" href="#send" tabindex="-1"><span>07</span> Надішли</a></li>
     </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">07 · Надішли</p>
-        <h2 id="send-title">Скопіюй, встав, готово.</h2>
-        <p class="lead">Ctrl+C копіює знімок для чату, задачі чи листа. Ctrl+S зберігає його у вашу теку з назвою програми, яку ви зняли. «Пошта» вкладає його в новий лист у вашій поштовій програмі, а Ctrl+T закріплює поверх усіх вікон.</p>
+        <h2 id="send-title">Скопіюйте, вставте&nbsp;— готово.</h2>
+        <p class="lead">Ctrl+C копіює знімок, а Ctrl+V вставляє його в Telegram, Slack, Discord, Teams, задачу чи лист. Ctrl+S зберігає його у вашу теку з назвою програми, яку ви зняли. «Пошта» вкладає його в новий лист у вашій поштовій програмі, а Ctrl+T закріплює поверх усіх вікон.</p>
       </div>
       <div class="split">
         <div class="text">
@@ -322,7 +329,7 @@
           <li>Малюйте стрілки, рамки й підписи, виділяйте маркером</li>
           <li>Передумали? Перемістіть, поверніть, перефарбуйте або скасуйте</li>
           <li>Ховайте номери карток під пікселями, стирайте зайве</li>
-          <li>Приховати особисті дані: пошту, номери телефонів і карток, ключі й обличчя знайде й закриє сам</li>
+          <li>Особисті дані ховає сам: знайде й закриє пошту, номери телефонів і карток, ключі й обличчя</li>
           <li>Копіюйте текст із картинки, українською й англійською, без інтернету</li>
           <li>Записуйте область як невелике відео MP4 без звуку, з позначеними клацаннями</li>
           <li>Перетворюйте клацання на покрокову інструкцію: вебсторінку чи Markdown</li>
@@ -342,7 +349,7 @@
   <section class="closing" id="get" aria-labelledby="get-title">
     <div class="text">
       <h2 id="get-title">Ваші знімки лишаються на вашому комп’ютері.</h2>
-      <p>Без облікового запису, телеметрії, аналітики й реклами. ТаТиШот сам нікуди не надсилає ваші знімки: «Копіювати», «Зберегти» й «Закріпити» працюють на вашому комп’ютері, а «Пошта» відкриває вашу поштову програму, і нічого не піде, доки ви не надішлете лист. <a href="/uk/privacy/">Політика конфіденційності</a></p>
+      <p>Без облікового запису, телеметрії, аналітики й реклами. ТаТиШот сам нікуди не надсилає ваші знімки. Копіювання, збереження й закріплення працюють на вашому комп’ютері, а кнопка «Пошта» лише відкриває вашу поштову програму: знімок піде в мережу, тільки коли ви самі натиснете «Надіслати». <a href="/uk/privacy/">Політика конфіденційності</a></p>
       <p>Безкоштовно в Microsoft Store, для Windows 10 (версії 1809 або новішої) і Windows 11. Store сам оновлює програму.</p>
       <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-uk-light.svg" width="161" height="44" loading="lazy" alt="Завантажити з Microsoft"></a>
     </div>
@@ -355,22 +362,36 @@
 </main>
 
 <footer class="wrap foot">
-  <p>© 2026 Олекса Павлюк</p>
-  <nav aria-label="Сайт">
+  <div class="signoff">
+    <p class="key">Натисни <kbd>PrtSc</kbd> і встав.</p>
+    <p>Безкоштовно в <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Microsoft Store</a>, для Windows 10&nbsp;і&nbsp;11.</p>
+  </div>
+  <nav aria-labelledby="foot-app-uk">
+    <p id="foot-app-uk">ТаТиШот</p>
     <a href="/uk/help/">Довідка</a>
+    <a href="/uk/changelog/">Що нового</a>
     <a href="/uk/privacy/">Політика конфіденційності</a>
     <a href="/uk/licenses/">Ліцензії</a>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Повідомити про проблему</a>
-    <a href="/" hreflang="en" lang="en">English</a>
   </nav>
-  <nav class="uses" aria-label="Для чого">
-    <a href="/uk/steps-recorder-alternative/">Заміна Записувачу дій</a>
-    <a href="/uk/snipping-tool-alternative/">Заміна Ножицям</a>
+  <nav aria-labelledby="foot-uses-uk">
+    <p id="foot-uses-uk">Для чого</p>
+    <a href="/uk/steps-recorder-alternative/">Заміна Записувача дій</a>
+    <a href="/uk/snipping-tool-alternative/">Заміна Ножиць</a>
     <a href="/uk/hide-private-data-in-screenshots/">Сховати особисте на скріншоті</a>
     <a href="/uk/copy-text-from-screenshot/">Скопіювати текст зі скріншота</a>
     <a href="/uk/screenshot-mcp-server/">MCP-сервер для ШІ-агентів</a>
-    <a href="/uk/changelog/">Що нового</a>
   </nav>
+  <div class="base">
+    <p><img src="/img/mark.svg" width="20" height="20" alt="">© 2026 Олекса Павлюк</p>
+    <details class="pick">
+      <summary class="lang" aria-label="Мова: Українська"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>УКР</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
+  </div>
 </footer>
 </body>
 </html>

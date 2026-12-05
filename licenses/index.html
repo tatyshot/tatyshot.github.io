@@ -15,6 +15,7 @@
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<script type="module" src="/pick.js"></script>
 </head>
 <body>
 <header class="wrap bar">
@@ -23,7 +24,13 @@
     <a href="/help/">Help</a>
     <a href="/licenses/" aria-current="page">Licences</a>
     <a href="/privacy/">Privacy</a>
-    <a href="/uk/licenses/" hreflang="uk" lang="uk">Українською</a>
+    <details class="pick">
+      <summary class="lang" aria-label="Language: English"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-button"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-button)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>ENG</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/licenses/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/licenses/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
   </nav>
   <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Get it free</a>
 </header>
@@ -4742,19 +4749,36 @@ the following restrictions:
 </details>
 </main>
 <footer class="wrap foot">
-  <p>© 2026 Oleksa Pavliuk</p>
-  <nav aria-label="Site">
+  <div class="signoff">
+    <p class="key">Press <span><kbd>PrtSc</kbd>,</span> then paste.</p>
+    <p>Free on the <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Microsoft Store</a>, for Windows 10&nbsp;and&nbsp;11.</p>
+  </div>
+  <nav aria-labelledby="foot-app-en">
+    <p id="foot-app-en">TaTyShot</p>
+    <a href="/help/">Help</a>
+    <a href="/changelog/">What’s new</a>
+    <a href="/privacy/">Privacy policy</a>
+    <a href="/licenses/" aria-current="page">Licences</a>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
-    <a href="/uk/licenses/" hreflang="uk" lang="uk">Українською</a>
   </nav>
-  <nav class="uses" aria-label="Uses">
+  <nav aria-labelledby="foot-uses-en">
+    <p id="foot-uses-en">Uses</p>
     <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
     <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
     <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
     <a href="/copy-text-from-screenshot/">Copy text from a screenshot</a>
     <a href="/screenshot-mcp-server/">MCP server for AI agents</a>
-    <a href="/changelog/">What’s new</a>
   </nav>
+  <div class="base">
+    <p><img src="/img/mark.svg" width="20" height="20" alt="">© 2026 Oleksa Pavliuk</p>
+    <details class="pick">
+      <summary class="lang" aria-label="Language: English"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-button"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-button)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>ENG</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/licenses/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/licenses/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
+  </div>
 </footer>
 </body>
 </html>

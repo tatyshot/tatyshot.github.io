@@ -23,6 +23,7 @@
 <script src="/vendor/ScrollSmoother.min.js" defer></script>
 <script type="module" src="/frozen.js"></script>
 <script type="module" src="/motion.js"></script>
+<script type="module" src="/pick.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TaTyShot">
 <meta property="og:title" content="TaTyShot: a free screenshot tool for Windows">
@@ -64,7 +65,13 @@
     <a href="#start">How it works</a>
     <a href="/help/">Help</a>
     <a href="/privacy/">Privacy</a>
-    <a href="/uk/" hreflang="uk" lang="uk">Українською</a>
+    <details class="pick">
+      <summary class="lang" aria-label="Language: English"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-button"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-button)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>ENG</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
   </nav>
   <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Get it free</a>
 </header>
@@ -76,7 +83,7 @@
     <p class="status" aria-hidden="true">Frozen · every monitor</p>
     <div class="hero-text">
       <p class="eyebrow">Snap. Crop. Sent</p>
-      <h1 id="hero-title"><span>Don’t tell.</span> <em>Show</em><small>A free screenshot tool for Windows</small></h1>
+      <h1 id="hero-title"><span>Don’t tell.</span> <em>Show</em> <small>A free screenshot tool for Windows</small></h1>
       <p class="lead">Select part of the screen, mark it up and hide what others shouldn't see. Then copy, save, email or pin it, record it as a video, or turn your clicks into a step-by-step guide.</p>
       <div class="actions">
         <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-en-light.svg" width="161" height="44" alt="Get it from Microsoft"></a>
@@ -88,13 +95,13 @@
 
   <section class="chapter dark" id="start" aria-labelledby="start-title">
     <ol class="rail" aria-hidden="true">
-      <li><a class="on" href="#start" tabindex="-1"><span>01</span>Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Send</a></li>
+      <li><a class="on" href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -142,13 +149,13 @@
 
   <section class="chapter light" id="mark" aria-labelledby="mark-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Freeze</a></li>
-      <li><a class="on" href="#mark" tabindex="-1"><span>02</span>Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Send</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
+      <li><a class="on" href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -167,13 +174,13 @@
 
   <section class="chapter dark" id="hide" aria-labelledby="hide-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Mark</a></li>
-      <li><a class="on" href="#hide" tabindex="-1"><span>03</span>Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Send</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
+      <li><a class="on" href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -199,13 +206,13 @@
 
   <section class="chapter light" id="pin" aria-labelledby="pin-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Hide</a></li>
-      <li><a class="on" href="#pin" tabindex="-1"><span>04</span>Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Send</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
+      <li><a class="on" href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -225,13 +232,13 @@
 
   <section class="chapter dark" id="record" aria-labelledby="record-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Pin</a></li>
-      <li><a class="on" href="#record" tabindex="-1"><span>05</span>Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Send</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
+      <li><a class="on" href="#record" tabindex="-1"><span>05</span> Record</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -244,7 +251,7 @@
           <img src="/img/08-record-en-960.webp" srcset="/img/08-record-en-960.webp 960w, /img/08-record-en-1920.webp 1920w" sizes="(min-width: 64rem) 70vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A settings page framed in red while it is recorded, a toggle circled on the recording and the bar's clock with Pause.">
           <span class="recdot" aria-hidden="true">REC</span>
         </figure>
-        <div class="timeline" aria-hidden="true"><span>00:00</span><span class="track"><i></i></span><span>00:42</span></div>
+        <div class="timeline" aria-hidden="true"><span>00:00</span> <span class="track"><i></i></span> <span>00:42</span></div>
         <p class="facts">Ctrl+R on a frozen screen, or Record a video in the tray menu.</p>
       </div>
     </div>
@@ -252,13 +259,13 @@
 
   <section class="chapter light" id="guide" aria-labelledby="guide-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Record</a></li>
-      <li><a class="on" href="#guide" tabindex="-1"><span>06</span>Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span>Send</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
+      <li><a class="on" href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
+      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
     </ol>
     <div class="body">
       <div class="head">
@@ -268,19 +275,19 @@
       </div>
       <div class="deck">
         <figure class="step s1">
-          <figcaption><b>1</b>Click the Daily digest check box</figcaption>
+          <figcaption><b>1</b> Click the Daily digest check box</figcaption>
           <div class="pic"><img src="/img/guide-1-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="A Notifications settings card, at its Daily digest switch."></div>
         </figure>
         <figure class="step s2">
-          <figcaption><b>2</b>Click 09:00</figcaption>
+          <figcaption><b>2</b> Click 09:00</figcaption>
           <div class="pic"><img src="/img/guide-2-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Send it at time."><span class="ring"></span></div>
         </figure>
         <figure class="step s3">
-          <figcaption><b>3</b>Click Email</figcaption>
+          <figcaption><b>3</b> Click Email</figcaption>
           <div class="pic"><img src="/img/guide-3-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Also tell me on choices."><span class="ring"></span></div>
         </figure>
         <figure class="step s4">
-          <figcaption><b>4</b>Click the Save changes button</figcaption>
+          <figcaption><b>4</b> Click the Save changes button</figcaption>
           <div class="pic"><img src="/img/guide-4-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Save changes button."><span class="ring"></span></div>
         </figure>
       </div>
@@ -290,19 +297,19 @@
 
   <section class="chapter dark" id="send" aria-labelledby="send-title">
     <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span>Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span>Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span>Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span>Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span>Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span>Guide</a></li>
-      <li><a class="on" href="#send" tabindex="-1"><span>07</span>Send</a></li>
+      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
+      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
+      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
+      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
+      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
+      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
+      <li><a class="on" href="#send" tabindex="-1"><span>07</span> Send</a></li>
     </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">07 · Send</p>
         <h2 id="send-title">Copy, paste, done.</h2>
-        <p class="lead">Ctrl+C copies it, ready for a chat, a ticket or an email. Ctrl+S saves it to your folder, named after the app you captured. Email attaches it to a new mail in your own mail program, and Ctrl+T pins it on top.</p>
+        <p class="lead">Ctrl+C copies it, and Ctrl+V puts it in Telegram, Slack, Discord, Teams, a ticket or an email. Ctrl+S saves it to your folder, named after the app you captured. Email attaches it to a new mail in your own mail program, and Ctrl+T pins it on top.</p>
       </div>
       <div class="split">
         <div class="text">
@@ -355,22 +362,36 @@
 </main>
 
 <footer class="wrap foot">
-  <p>© 2026 Oleksa Pavliuk</p>
-  <nav aria-label="Site">
+  <div class="signoff">
+    <p class="key">Press <span><kbd>PrtSc</kbd>,</span> then paste.</p>
+    <p>Free on the <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Microsoft Store</a>, for Windows 10&nbsp;and&nbsp;11.</p>
+  </div>
+  <nav aria-labelledby="foot-app-en">
+    <p id="foot-app-en">TaTyShot</p>
     <a href="/help/">Help</a>
+    <a href="/changelog/">What’s new</a>
     <a href="/privacy/">Privacy policy</a>
     <a href="/licenses/">Licences</a>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
-    <a href="/uk/" hreflang="uk" lang="uk">Українською</a>
   </nav>
-  <nav class="uses" aria-label="Uses">
+  <nav aria-labelledby="foot-uses-en">
+    <p id="foot-uses-en">Uses</p>
     <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
     <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
     <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
     <a href="/copy-text-from-screenshot/">Copy text from a screenshot</a>
     <a href="/screenshot-mcp-server/">MCP server for AI agents</a>
-    <a href="/changelog/">What’s new</a>
   </nav>
+  <div class="base">
+    <p><img src="/img/mark.svg" width="20" height="20" alt="">© 2026 Oleksa Pavliuk</p>
+    <details class="pick">
+      <summary class="lang" aria-label="Language: English"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-button"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-button)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>ENG</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
+  </div>
 </footer>
 </body>
 </html>

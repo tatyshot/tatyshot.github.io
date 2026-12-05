@@ -15,6 +15,7 @@
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<script type="module" src="/pick.js"></script>
 </head>
 <body>
 <header class="wrap bar">
@@ -23,9 +24,15 @@
     <a href="/uk/help/">Довідка</a>
     <a href="/uk/licenses/">Ліцензії</a>
     <a href="/uk/privacy/">Конфіденційність</a>
-    <a href="/changelog/" hreflang="en" lang="en">English</a>
+    <details class="pick">
+      <summary class="lang" aria-label="Мова: Українська"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>УКР</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/changelog/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/changelog/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
   </nav>
-  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Безкоштовно</a>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Завантажити</a>
 </header>
 <main class="wrap policy changelog">
 <h1>Що нового в ТаТиШот</h1>
@@ -566,19 +573,36 @@
 </ul>
 </main>
 <footer class="wrap foot">
-  <p>© 2026 Олекса Павлюк</p>
-  <nav aria-label="Сайт">
+  <div class="signoff">
+    <p class="key">Натисни <kbd>PrtSc</kbd> і встав.</p>
+    <p>Безкоштовно в <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Microsoft Store</a>, для Windows 10&nbsp;і&nbsp;11.</p>
+  </div>
+  <nav aria-labelledby="foot-app-uk">
+    <p id="foot-app-uk">ТаТиШот</p>
+    <a href="/uk/help/">Довідка</a>
+    <a href="/uk/changelog/" aria-current="page">Що нового</a>
+    <a href="/uk/privacy/">Політика конфіденційності</a>
+    <a href="/uk/licenses/">Ліцензії</a>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Повідомити про проблему</a>
-    <a href="/changelog/" hreflang="en" lang="en">English</a>
   </nav>
-  <nav class="uses" aria-label="Для чого">
-    <a href="/uk/steps-recorder-alternative/">Заміна Записувачу дій</a>
-    <a href="/uk/snipping-tool-alternative/">Заміна Ножицям</a>
+  <nav aria-labelledby="foot-uses-uk">
+    <p id="foot-uses-uk">Для чого</p>
+    <a href="/uk/steps-recorder-alternative/">Заміна Записувача дій</a>
+    <a href="/uk/snipping-tool-alternative/">Заміна Ножиць</a>
     <a href="/uk/hide-private-data-in-screenshots/">Сховати особисте на скріншоті</a>
     <a href="/uk/copy-text-from-screenshot/">Скопіювати текст зі скріншота</a>
     <a href="/uk/screenshot-mcp-server/">MCP-сервер для ШІ-агентів</a>
-    <a href="/uk/changelog/" aria-current="page">Що нового</a>
   </nav>
+  <div class="base">
+    <p><img src="/img/mark.svg" width="20" height="20" alt="">© 2026 Олекса Павлюк</p>
+    <details class="pick">
+      <summary class="lang" aria-label="Мова: Українська"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>УКР</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/changelog/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/changelog/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
+  </div>
 </footer>
 </body>
 </html>

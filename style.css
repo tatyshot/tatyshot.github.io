@@ -28,6 +28,8 @@
   --quiet: #858d99;
   --line: #dde3ea;
   --frame: #2b7fe0;
+  /* Behind white label text: 4.9:1, where the frame blue gives 4.0. */
+  --label: #1f6fd1;
   --yellow: #ffd700;
   --on-yellow: #14161c;
   --link: #0057b7;
@@ -171,13 +173,85 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .get:hover { filter: brightness(1.06); }
 
-/* A phone keeps one line: the name, the other language and the Store. */
+/* Language: a <details> in the bar, its list under the button; pick.js closes it on Esc or a click elsewhere. */
+.pick { position: relative; margin-inline: 0.25rem; }
+
+.lang {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.65rem 0.5rem 0.75rem;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 8px;
+  background: none;
+  color: #ffffff;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+}
+
+.lang::-webkit-details-marker { display: none; }
+
+.lang:hover, .pick[open] > .lang { background: rgb(255 255 255 / 0.08); }
+
+.lang:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+
+.flag { flex: none; width: 1.3125rem; height: 0.875rem; border-radius: 3px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.18); }
+
+.chev { width: 0.875rem; height: 0.875rem; fill: none; stroke: currentColor; stroke-width: 2; transition: rotate 0.15s; }
+
+.pick[open] .chev { rotate: 180deg; }
+
+.langs {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 0;
+  z-index: 1;
+  display: grid;
+  gap: 0.15rem;
+  min-width: 12rem;
+  padding: 0.35rem;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  border-radius: 12px;
+  background: rgb(14 18 30 / 0.97);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.35);
+  color: #ffffff;
+}
+
+.langs a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  color: #c9d2e0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.langs a:hover { background: rgb(255 255 255 / 0.08); color: #ffffff; }
+
+.langs a span { flex: 1; }
+
+/* The language being read: a yellow tick. */
+.langs a[aria-current] { background: rgb(255 255 255 / 0.08); color: #ffffff; }
+
+.langs a[aria-current]::after { content: ""; width: 0.35rem; height: 0.7rem; margin: 0 0.3rem 0.2rem 1rem; border: solid var(--yellow); border-width: 0 2px 2px 0; rotate: 45deg; }
+
+/* A phone keeps one line: the name, the language button and the Store. */
 @media (max-width: 40rem) {
   .nav a:not([lang]) { display: none; }
   .bar { flex-wrap: nowrap; gap: 0; }
   .brand { padding-inline: 0.4rem 0.6rem; }
   .nav { font-size: 0.875rem; }
   .nav a { padding-inline: 0.6rem; }
+  .pick { margin-inline: 0.15rem; }
+  .lang { gap: 0.375rem; padding-inline: 0.5rem 0.45rem; font-size: 0.8125rem; }
   .get { margin-left: 0.15rem; padding-inline: 0.75rem; font-size: 0.875rem; }
 }
 
@@ -365,7 +439,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   left: 0;
   top: calc(100% + 6px);
   padding: 0.25em 0.55em;
-  background: var(--frame);
+  background: var(--label);
   color: #ffffff;
   font: 500 0.8125rem/1.2 var(--mono);
   white-space: nowrap;
@@ -554,7 +628,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   width: 1.625rem;
   height: 1.625rem;
   border-radius: 50%;
-  background: var(--frame);
+  background: var(--label);
   color: #ffffff;
   font-size: 0.8125rem;
 }
@@ -616,7 +690,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   height: 1.75rem;
   flex: none;
   border-radius: 50%;
-  background: var(--frame);
+  background: var(--label);
   color: #ffffff;
   font-size: 0.875rem;
   font-weight: 650;
@@ -715,7 +789,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   left: 0;
   top: calc(100% + 6px);
   padding: 0.1em 0.45em;
-  background: var(--frame);
+  background: var(--label);
   color: #ffffff;
   font-size: 0.75rem;
   font-weight: 600;
@@ -833,18 +907,90 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .numbers dd { margin: 0; color: var(--muted); font-size: 1.0625rem; }
 
+/* Footer: the page ends on the key it opened with (the boot's PrtSc), then where to go. */
 .foot {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.75rem 2rem;
-  padding-block: 2rem 3rem;
+  display: grid;
+  gap: 3rem 2rem;
+  padding-block: clamp(3.5rem, 8vw, 6rem) 2rem;
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 0.9375rem;
 }
 
-.foot nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+.signoff { display: grid; gap: 1rem; align-content: start; }
+
+.signoff p { margin: 0; }
+
+.signoff .key { color: var(--ink); font-size: clamp(1.875rem, 1.2rem + 2.8vw, 3.5rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.03em; text-wrap: balance; }
+
+/* The key keeps its comma: a break between them would start a line with it. */
+.signoff .key span { white-space: nowrap; }
+
+/* The boot's key, set in the line; under the pointer it goes down, as PrtSc does. */
+.signoff kbd {
+  display: inline-block;
+  margin-inline: 0.06em;
+  padding: 0.14em 0.42em 0.1em;
+  border: 1px solid var(--line);
+  border-bottom-width: 0.16em;
+  border-radius: 0.22em;
+  background: var(--plate);
+  box-shadow: 0 0.4em 0.9em rgb(0 0 0 / 0.22);
+  color: var(--ink);
+  font: 600 0.7em/1 var(--mono);
+  letter-spacing: 0;
+  vertical-align: 0.1em;
+  transition: translate 0.12s ease-out, border-bottom-width 0.12s ease-out, box-shadow 0.12s ease-out;
+}
+
+.signoff .key:hover kbd, .signoff kbd:active { translate: 0 0.1em; border-bottom-width: 1px; box-shadow: 0 0.1em 0.25em rgb(0 0 0 / 0.22); }
+
+.foot nav { display: grid; gap: 0.65rem; align-content: start; }
+
+.foot nav p { margin: 0 0 0.35rem; color: var(--ink); font-weight: 600; }
+
+.foot nav a, .base a { color: inherit; text-decoration: none; }
+
+.foot nav a:hover, .base a:hover { color: var(--ink); text-decoration: underline; }
+
+.foot nav a[aria-current] { color: var(--ink); }
+
+.base { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: 0.875rem; }
+
+.base p { display: flex; align-items: center; gap: 0.6rem; margin: 0; }
+
+.base img { width: 1.25rem; height: 1.25rem; }
+
+/* The header's language button again, in the page's colours; its list opens upward from the button's right edge,
+   which stays at the row's end even when the row wraps. */
+.foot .pick { margin-left: auto; }
+
+.foot .lang { border-color: var(--line); color: var(--ink); }
+
+.foot .lang:hover, .foot .pick[open] > .lang { background: var(--plate); }
+
+.foot .flag { box-shadow: 0 0 0 1px var(--line); }
+
+.foot .langs { top: auto; right: 0; bottom: calc(100% + 0.5rem); left: auto; border-color: var(--line); background: var(--paper); box-shadow: 0 12px 40px rgb(0 0 0 / 0.18); color: var(--ink); }
+
+.foot .langs a { color: var(--muted); }
+
+.foot .langs a:hover, .foot .langs a[aria-current] { background: var(--plate); color: var(--ink); text-decoration: none; }
+
+/* Yellow fades on a light page; the link colour holds in both schemes. */
+.foot .langs a[aria-current]::after { border-color: var(--link); }
+
+@media (min-width: 40rem) {
+  .foot { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .signoff, .base { grid-column: 1 / -1; }
+}
+
+@media (min-width: 64rem) {
+  .foot { grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.7fr) minmax(0, 1fr); column-gap: 3rem; }
+  .signoff { grid-column: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) { .signoff kbd { transition: none; } }
 
 /* The boot: the live screen, dimmed, and its key; the press (66 % of 2.4 s) flashes, time stops (gl.js) and the overlay opens. */
 .boot { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: rgb(7 11 22 / 0.72); pointer-events: none; }
@@ -938,7 +1084,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   left: 0;
   top: calc(100% + 6px);
   padding: 0.25em 0.55em;
-  background: var(--frame);
+  background: var(--label);
   color: #ffffff;
   font: 500 0.8125rem/1.2 var(--mono);
   white-space: nowrap;
@@ -981,7 +1127,6 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .policy .date { color: var(--muted); font-size: 0.9375rem; }
 
-.foot .uses { flex-basis: 100%; font-size: 0.875rem; }
 
 /* Help: the app's own, ui/help.html, its cards in two columns and its icons from the overlay's sprite. */
 .policy.help { max-width: none; }

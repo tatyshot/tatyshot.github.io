@@ -1,5 +1,5 @@
 // WebGL scenes for the home page, started by motion.js (so only with motion allowed) over pictures that stay
-// in the page: without WebGL each function returns null and the picture is what shows. Each scene draws
+// in the page: without WebGL, or with only a software one, each function returns null and the picture is what shows. Each scene draws
 // only while it changes or, for the pins, while it is on screen.
 
 const VERT = 'attribute vec2 p;varying vec2 uv;void main(){uv=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}';
@@ -9,11 +9,21 @@ const ease = (x) => 1 - (1 - Math.min(Math.max(x, 0), 1)) ** 3;
 /** The largest picture in an img's srcset: textures stay sharp on any screen. */
 const best = (img) => (img.srcset ? img.srcset.split(',').pop().trim().split(/\s+/)[0] : img.src);
 const load = (src) => { const img = new Image(); img.src = src; return img.decode().then(() => img); };
+// Software WebGL (no GPU: PageSpeed's runs, VMs) takes seconds a frame over the hero, so it counts as none.
+// The first context answers for the page. failIfMajorPerformanceCaveat does not catch SwiftShader.
+let soft;
 
 /** A canvas with one program over a quad, sized to its box, drawn on demand and paused offscreen. */
 function scene(canvas, frag, { vert = VERT, alpha = false } = {}) {
+  if (soft) return null;
   const gl = canvas.getContext('webgl', { alpha, antialias: true, premultipliedAlpha: true });
   if (!gl) return null;
+  const info = gl.getExtension('WEBGL_debug_renderer_info');
+  soft ??= /swiftshader|llvmpipe|software|basic render/i.test(gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
+  if (soft) {
+    gl.getExtension('WEBGL_lose_context')?.loseContext();
+    return null;
+  }
   const shader = (type, src) => {
     const s = gl.createShader(type);
     gl.shaderSource(s, src);
