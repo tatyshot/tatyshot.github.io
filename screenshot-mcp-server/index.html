@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; font-src 'self'; script-src 'self' https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Screenshot MCP server for Claude and other AI agents on Windows | TaTyShot</title>
@@ -70,6 +70,7 @@ tatyshot --last</code></pre>
     <a href="/changelog/">What’s new</a>
     <a href="/privacy/">Privacy policy</a>
     <a href="/licenses/">Licences</a>
+    <button type="button" class="consent-open" hidden>Cookie settings</button>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
   </nav>
   <nav aria-labelledby="foot-uses-en">
@@ -90,6 +91,14 @@ tatyshot --last</code></pre>
       </div>
     </details>
   </div>
+  <section class="consent" popover="manual" aria-label="Analytics">
+    <p>This site counts visits with Google Analytics, if you allow it: it then sets cookies and tells Google which pages you open, how far you scroll and which links you follow. The app itself sends nothing. <a href="/privacy/">Privacy policy</a></p>
+    <div class="actions">
+      <button type="button" class="button" data-consent="granted">Allow</button>
+      <button type="button" class="button" data-consent="denied">Decline</button>
+    </div>
+  </section>
+  <script type="module" src="/consent.js"></script>
 </footer>
 </body>
 </html>

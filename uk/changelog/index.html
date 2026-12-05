@@ -2,7 +2,7 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; font-src 'self'; script-src 'self' https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Що нового в ТаТиШот</title>
@@ -595,6 +595,7 @@
     <a href="/uk/changelog/" aria-current="page">Що нового</a>
     <a href="/uk/privacy/">Політика конфіденційності</a>
     <a href="/uk/licenses/">Ліцензії</a>
+    <button type="button" class="consent-open" hidden>Налаштування cookie</button>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Повідомити про проблему</a>
   </nav>
   <nav aria-labelledby="foot-uses-uk">
@@ -615,6 +616,14 @@
       </div>
     </details>
   </div>
+  <section class="consent" popover="manual" aria-label="Аналітика">
+    <p>Цей сайт рахує відвідування через Google Analytics, якщо ви дозволите: тоді він зберігає cookie й повідомляє Google, які сторінки ви відкриваєте, як далеко гортаєте й за якими посиланнями переходите. Сама програма нічого не надсилає. <a href="/uk/privacy/">Політика конфіденційності</a></p>
+    <div class="actions">
+      <button type="button" class="button" data-consent="granted">Дозволити</button>
+      <button type="button" class="button" data-consent="denied">Відмовитися</button>
+    </div>
+  </section>
+  <script type="module" src="/consent.js"></script>
 </footer>
 </body>
 </html>
