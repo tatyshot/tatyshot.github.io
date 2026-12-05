@@ -906,7 +906,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .actions .badge img { height: 3.5rem; }
 
-/* Footer: the page ends on the key it opened with (the boot's PrtSc), then where to go. */
+/* Footer: the page ends on the key it opened with (the boot's PRTSCR), then where to go. */
 .foot {
   display: grid;
   gap: 3rem 2rem;
@@ -925,7 +925,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 /* The key keeps its comma: a break between them would start a line with it. */
 .signoff .key span { white-space: nowrap; }
 
-/* The boot's key, set in the line; under the pointer it goes down, as PrtSc does. */
+/* The boot's key, set in the line; under the pointer it goes down, as PRTSCR does. */
 .signoff kbd {
   display: inline-block;
   margin-inline: 0.06em;
