@@ -141,7 +141,6 @@ export function freeze(hero) {
       }`);
     if (!s) return null;
     const { gl } = s;
-    const fine = matchMedia('(pointer: fine)').matches;
     let ready = false, press = null, stop = 0, kickAt = null, kicked = 0, kickC = [0.5, 0.5], drag = null, hover = null;
     // The press is the boot animation's (style.css: 66 % of 2.4 s); without it, the moment the picture is ready.
     const pressAt = (time) => {
@@ -191,22 +190,19 @@ export function freeze(hero) {
       return stop < 1 || moving || kickAt != null;
     };
     const box = () => hero.getBoundingClientRect();
-    const onMove = (e) => {
-      if (!fine || e.pointerType !== 'mouse' || e.target.closest('a, button')) return;
-      const r = box();
-      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      hover = [Math.max(0, x - 0.13), Math.max(0, y - 0.17), Math.min(1, x + 0.13), Math.min(1, y + 0.17)];
+    // frozen.js reports the zone a click would take, in the hero's CSS pixels, or null when there is none.
+    const onHover = (e) => {
+      const r = box(), d = e.detail;
+      hover = d ? [d.x / r.width, d.y / r.height, (d.x + d.w) / r.width, (d.y + d.h) / r.height] : null;
       s.draw();
     };
-    const onLeave = () => { hover = null; s.draw(); };
     // frozen.js reports the dragged selection in the hero's CSS pixels, or null once it is gone.
     const onSelect = (e) => {
       const r = box(), d = e.detail;
       drag = d && d.w > 2 && d.h > 2 ? [d.x / r.width, d.y / r.height, (d.x + d.w) / r.width, (d.y + d.h) / r.height] : null;
       s.draw();
     };
-    hero.addEventListener('pointermove', onMove);
-    hero.addEventListener('pointerleave', onLeave);
+    hero.addEventListener('frozen-hover', onHover);
     // frozen.js tells of a shot with its rect in CSS pixels: time ticks once from its centre.
     const onShot = (e) => {
       const r = box(), d = e.detail;
@@ -219,8 +215,7 @@ export function freeze(hero) {
     hero.addEventListener('frozen-shot', onShot);
     const kill = s.kill;
     s.kill = () => {
-      hero.removeEventListener('pointermove', onMove);
-      hero.removeEventListener('pointerleave', onLeave);
+      hero.removeEventListener('frozen-hover', onHover);
       hero.removeEventListener('frozen-select', onSelect);
       hero.removeEventListener('frozen-shot', onShot);
       kill();

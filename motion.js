@@ -78,7 +78,6 @@ if (gsap && document.documentElement.classList.contains('home')) {
     for (const head of document.querySelectorAll('.head')) rise(head.children, head);
     for (const moves of document.querySelectorAll('.moves')) rise(moves.children, moves, { stagger: 0.15 });
     for (const text of document.querySelectorAll('.split .text, .everything > h3, .more, .agents, .rec .facts, .closing .text > *')) rise(text, text);
-    gsap.utils.toArray('.numbers > div').forEach((row, i) => rise(row, row, { delay: i * 0.08 }));
     ScrollTrigger.batch('.stitches li', {
       start: 'top 90%',
       onEnter: (items) => gsap.from(items, { x: -16, opacity: 0, duration: 0.6, stagger: 0.04, ease: 'power2.out' }),

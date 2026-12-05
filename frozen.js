@@ -3,7 +3,8 @@
 // the shot: the crop lifts with a flash, flies to the corner and the app's Copied notice shows. Decoration
 // only, so a mouse or pen gets it and touch keeps scrolling. Each change goes out as a frozen-select event
 // (CSS pixels, or null once it is gone), so the stopped time in gl.js clears inside it, and each shot as
-// frozen-shot, so time ticks once there.
+// frozen-shot, so time ticks once there. Before any press, the part a click would take is lit with its size, as
+// the app lights the window under the pointer, and goes out as frozen-hover for gl.js's dim to follow.
 const hero = document.querySelector('.hero');
 
 // The parts of the hero screenshot a click takes, in the picture's own 0–1 coordinates: its heading,
@@ -26,7 +27,13 @@ if (hero && matchMedia('(pointer: fine)').matches) {
   drag.hidden = true;
   drag.setAttribute('aria-hidden', 'true');
   drag.append(size);
-  hero.append(drag);
+  const lit = document.createElement('div');
+  const litSize = document.createElement('span');
+  lit.className = 'lit';
+  lit.hidden = true;
+  lit.setAttribute('aria-hidden', 'true');
+  lit.append(litSize);
+  hero.append(lit, drag);
   hero.classList.add('live');
 
   let start = null, rect = null;
@@ -59,6 +66,21 @@ if (hero && matchMedia('(pointer: fine)').matches) {
       .filter((b) => p.x >= b.x && p.x <= b.x + b.w && p.y >= b.y && p.y <= b.y + b.h)
       .sort((a, b) => a.w * a.h - b.w * b.h);
     return boxes[0] ?? { x: 0, y: 0, w: c.hw, h: c.hh };
+  };
+
+  /** Lights the zone under the pointer, or nothing when the pointer is on none of them. */
+  let litBox = null;
+  const light = (p) => {
+    const box = p && zoneAt(p);
+    const zone = box && box.w < hero.clientWidth ? box : null;
+    if (zone?.x === litBox?.x && zone?.y === litBox?.y && zone?.w === litBox?.w) return;
+    litBox = zone;
+    lit.hidden = !zone;
+    if (zone) {
+      Object.assign(lit.style, { left: `${zone.x}px`, top: `${zone.y}px`, width: `${zone.w}px`, height: `${zone.h}px` });
+      litSize.textContent = `${Math.round(zone.w * devicePixelRatio)} × ${Math.round(zone.h * devicePixelRatio)}`;
+    }
+    hero.dispatchEvent(new CustomEvent('frozen-hover', { detail: zone }));
   };
 
   /** The shot: a copy of the crop's pixels lifts with a flash and flies to the corner, where the notice shows. */
@@ -112,10 +134,15 @@ if (hero && matchMedia('(pointer: fine)').matches) {
     e.preventDefault();
     drag.classList.remove('snap');
     start = at(e);
+    light(null);
     hero.setPointerCapture(e.pointerId);
     draw(e);
   });
-  hero.addEventListener('pointermove', (e) => { if (start) draw(e); });
+  hero.addEventListener('pointermove', (e) => {
+    if (start) draw(e);
+    else if (e.pointerType !== 'touch' && drag.hidden) light(e.target.closest('a, button') ? null : at(e));
+  });
+  hero.addEventListener('pointerleave', () => { if (!start) light(null); });
   hero.addEventListener('pointerup', () => {
     if (!start) return;
     const p = start;

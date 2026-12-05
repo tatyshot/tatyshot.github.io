@@ -405,6 +405,13 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 /* A click grabs the zone under it, as the app's window snapping does: the selection glides there. */
 .drag.snap { transition: left 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), top 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), width 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), height 0.28s cubic-bezier(0.2, 0.7, 0.2, 1); }
 
+/* The part a click would take, lit as the pointer moves over it; gl.js dims round it and draws its edge, so the outline is only for when it does not. */
+.lit { position: absolute; z-index: 1; pointer-events: none; outline: 2px solid var(--frame); transition: left 0.12s ease-out, top 0.12s ease-out, width 0.12s ease-out, height 0.12s ease-out; }
+
+.hero:has(canvas.still.on) .lit { outline: none; }
+
+@media (prefers-reduced-motion: reduce) { .lit { transition: none; } }
+
 /* The shot: the crop itself (frozen.js copies its pixels), lifted with a flash, then flown to the corner. */
 .taken { position: absolute; z-index: 3; pointer-events: none; background-repeat: no-repeat; outline: 2px solid var(--frame); transform-origin: 0 0; }
 
@@ -434,7 +441,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .copied span { color: var(--muted); font: 500 0.8125rem/1 var(--mono); }
 
-.drag span {
+.drag span, .lit span {
   position: absolute;
   left: 0;
   top: calc(100% + 6px);
@@ -872,7 +879,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .more { font-weight: 600; }
 
-/* The close: privacy, three numbers, and the Store. */
+/* The close: privacy, the Store, and a picture of the app at work. */
 .closing {
   /* Positioned, so it paints over the last chapter's pinned rail, as each chapter does over the one before. */
   position: relative;
@@ -898,14 +905,6 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 .actions .badge { display: flex; }
 
 .actions .badge img { height: 3.5rem; }
-
-.numbers { display: grid; gap: 1.25rem; margin: 0; }
-
-.numbers div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); align-items: baseline; gap: 1.25rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
-
-.numbers dt { color: var(--yellow); font-size: 4rem; font-weight: 800; line-height: 0.9; letter-spacing: -0.04em; }
-
-.numbers dd { margin: 0; color: var(--muted); font-size: 1.0625rem; }
 
 /* Footer: the page ends on the key it opened with (the boot's PrtSc), then where to go. */
 .foot {
