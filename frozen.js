@@ -1,9 +1,25 @@
 // The hero is a frozen screen: drag on it for a selection and its size in physical pixels, as in the
-// app. Decoration only, so a mouse or pen gets it and touch keeps scrolling. Each change goes out as a
-// frozen-select event (CSS pixels, or null once it is gone), so the stopped time in gl.js clears inside it.
+// app, or click to take the part under the pointer, as the app's window snapping does. Letting go takes
+// the shot: the crop lifts with a flash, flies to the corner and the app's Copied notice shows. Decoration
+// only, so a mouse or pen gets it and touch keeps scrolling. Each change goes out as a frozen-select event
+// (CSS pixels, or null once it is gone), so the stopped time in gl.js clears inside it, and each shot as
+// frozen-shot, so time ticks once there.
 const hero = document.querySelector('.hero');
 
+// The parts of the hero screenshot a click takes, in the picture's own 0–1 coordinates: its heading,
+// the three cards, the row under them, and the app's own selection, round them all.
+const ZONES = [
+  [0.159, 0.094, 0.522, 0.189],
+  [0.159, 0.219, 0.378, 0.55], [0.391, 0.219, 0.609, 0.55], [0.622, 0.219, 0.841, 0.55],
+  [0.322, 0.714, 0.495, 0.922], [0.505, 0.714, 0.669, 0.922], [0.678, 0.714, 0.841, 0.922],
+  [0.148, 0.074, 0.852, 0.585],
+];
+const COPIED = document.documentElement.lang.startsWith('uk') ? 'Скопійовано' : 'Copied';
+const CHECK = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>';
+
 if (hero && matchMedia('(pointer: fine)').matches) {
+  const img = hero.querySelector('.frozen');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
   const drag = document.createElement('div');
   const size = document.createElement('span');
   drag.className = 'drag';
@@ -13,30 +29,107 @@ if (hero && matchMedia('(pointer: fine)').matches) {
   hero.append(drag);
   hero.classList.add('live');
 
-  let start = null;
+  let start = null, rect = null;
   const tell = (detail) => hero.dispatchEvent(new CustomEvent('frozen-select', { detail }));
   const at = (e) => {
     const r = hero.getBoundingClientRect();
     return { x: Math.min(Math.max(e.clientX - r.left, 0), r.width), y: Math.min(Math.max(e.clientY - r.top, 0), r.height) };
   };
+  // The picture as object-fit: cover lays it out in the hero.
+  const cover = () => {
+    const r = hero.getBoundingClientRect(), k = Math.max(r.width / 16, r.height / 9);
+    return { x: (r.width - 16 * k) / 2, y: (r.height - 9 * k) / 2, w: 16 * k, h: 9 * k, hw: r.width, hh: r.height };
+  };
+  const place = (box) => {
+    rect = box;
+    Object.assign(drag.style, { left: `${box.x}px`, top: `${box.y}px`, width: `${box.w}px`, height: `${box.h}px` });
+    size.textContent = `${Math.round(box.w * devicePixelRatio)} × ${Math.round(box.h * devicePixelRatio)}`;
+    drag.hidden = box.w < 3 && box.h < 3;
+    tell(drag.hidden ? null : box);
+  };
   const draw = (e) => {
     const p = at(e);
-    const w = Math.abs(p.x - start.x);
-    const h = Math.abs(p.y - start.y);
-    Object.assign(drag.style, { left: `${Math.min(p.x, start.x)}px`, top: `${Math.min(p.y, start.y)}px`, width: `${w}px`, height: `${h}px` });
-    size.textContent = `${Math.round(w * devicePixelRatio)} × ${Math.round(h * devicePixelRatio)}`;
-    drag.hidden = w < 3 && h < 3;
-    tell(drag.hidden ? null : { x: Math.min(p.x, start.x), y: Math.min(p.y, start.y), w, h });
+    place({ x: Math.min(p.x, start.x), y: Math.min(p.y, start.y), w: Math.abs(p.x - start.x), h: Math.abs(p.y - start.y) });
+  };
+
+  /** The smallest zone under a point, in hero pixels, or the whole hero. */
+  const zoneAt = (p) => {
+    const c = cover();
+    const boxes = ZONES.map(([x0, y0, x1, y1]) => ({ x: c.x + x0 * c.w, y: c.y + y0 * c.h, w: (x1 - x0) * c.w, h: (y1 - y0) * c.h }))
+      .filter((b) => p.x >= b.x && p.x <= b.x + b.w && p.y >= b.y && p.y <= b.y + b.h)
+      .sort((a, b) => a.w * a.h - b.w * b.h);
+    return boxes[0] ?? { x: 0, y: 0, w: c.hw, h: c.hh };
+  };
+
+  /** The shot: a copy of the crop's pixels lifts with a flash and flies to the corner, where the notice shows. */
+  const shoot = (box) => {
+    hero.dispatchEvent(new CustomEvent('frozen-shot', { detail: box }));
+    const c = cover();
+    const W = Math.round(box.w * devicePixelRatio), H = Math.round(box.h * devicePixelRatio);
+    const notice = document.createElement('p');
+    notice.className = 'copied';
+    notice.setAttribute('role', 'status');
+    notice.innerHTML = `${CHECK}${COPIED}<span>${W} × ${H}</span>`;
+    const shot = document.createElement('div');
+    shot.className = 'taken';
+    Object.assign(shot.style, {
+      left: `${box.x}px`, top: `${box.y}px`, width: `${box.w}px`, height: `${box.h}px`,
+      backgroundImage: `url("${img.currentSrc || img.src}")`,
+      backgroundSize: `${c.w}px ${c.h}px`, backgroundPosition: `${c.x - box.x}px ${c.y - box.y}px`,
+    });
+    hero.append(shot, notice);
+    drag.hidden = true;
+    tell(null);
+    // The thumbnail lands bottom right, 240 px wide at most, the notice just above it.
+    const k = Math.min(240 / box.w, 160 / box.h, 1);
+    const tx = c.hw - 32 - box.w * k, ty = c.hh - 32 - box.h * k;
+    Object.assign(notice.style, { right: '32px', bottom: `${44 + box.h * k}px` });
+    if (still.matches) {
+      notice.animate([{ opacity: 0 }, { opacity: 1, offset: 0.1 }, { opacity: 1, offset: 0.85 }, { opacity: 0 }], { duration: 2400, fill: 'both' }).finished.then(() => notice.remove());
+      shot.remove();
+      return;
+    }
+    const lift = 'translate(-0.75%, -1.5%) scale(1.015)';
+    shot.animate([
+      { transform: 'none', boxShadow: '0 0 0 rgb(0 0 0 / 0)' },
+      { transform: lift, boxShadow: '0 40px 90px rgb(0 0 0 / 0.6)', offset: 0.22, easing: 'cubic-bezier(0.6, 0, 0.2, 1)' },
+      { transform: lift, boxShadow: '0 40px 90px rgb(0 0 0 / 0.6)', offset: 0.38, easing: 'cubic-bezier(0.6, 0, 0.2, 1)' },
+      { transform: `translate(${tx - box.x}px, ${ty - box.y}px) scale(${k})`, boxShadow: '0 18px 40px rgb(0 0 0 / 0.5)', offset: 0.62 },
+      { transform: `translate(${tx - box.x}px, ${ty - box.y}px) scale(${k})`, opacity: 1, offset: 0.9 },
+      { transform: `translate(${tx - box.x + 24}px, ${ty - box.y}px) scale(${k})`, opacity: 0 },
+    ], { duration: 3000, fill: 'both' }).finished.then(() => shot.remove());
+    notice.animate([
+      { opacity: 0, transform: 'translateY(8px)' },
+      { opacity: 0, transform: 'translateY(8px)', offset: 0.55 },
+      { opacity: 1, transform: 'none', offset: 0.65 },
+      { opacity: 1, transform: 'none', offset: 0.9 },
+      { opacity: 0, transform: 'translateX(24px)' },
+    ], { duration: 3000, fill: 'both', easing: 'ease-out' }).finished.then(() => notice.remove());
   };
 
   hero.addEventListener('pointerdown', (e) => {
     if (e.button !== 0 || e.target.closest('a, button')) return;
     e.preventDefault();
+    drag.classList.remove('snap');
     start = at(e);
     hero.setPointerCapture(e.pointerId);
     draw(e);
   });
   hero.addEventListener('pointermove', (e) => { if (start) draw(e); });
-  hero.addEventListener('pointerup', () => { start = null; });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { drag.hidden = true; tell(null); } });
+  hero.addEventListener('pointerup', () => {
+    if (!start) return;
+    const p = start;
+    start = null;
+    if (!drag.hidden) { shoot(rect); return; }
+    // A click: the selection opens at the pointer and glides onto the zone, then the shot.
+    place({ x: p.x, y: p.y, w: 3, h: 3 });
+    drag.hidden = false;
+    const zone = zoneAt(p);
+    requestAnimationFrame(() => {
+      drag.classList.add('snap');
+      place(zone);
+      setTimeout(() => { drag.classList.remove('snap'); shoot(zone); }, still.matches ? 0 : 320);
+    });
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { start = null; drag.hidden = true; tell(null); } });
 }

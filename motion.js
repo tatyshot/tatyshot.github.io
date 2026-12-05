@@ -23,7 +23,9 @@ if (gsap && document.documentElement.classList.contains('home')) {
     const content = document.createElement('div');
     wrapper.id = 'smooth-wrapper';
     content.id = 'smooth-content';
-    content.append(...document.body.childNodes);
+    // The boot stays outside: inside the transformed content its position: fixed would span the whole page,
+    // and moving it would restart its animation.
+    content.append(...[...document.body.childNodes].filter((n) => !n.classList?.contains('boot')));
     wrapper.append(content);
     document.body.append(wrapper);
     const smoother = ScrollSmoother.create({ wrapper, content, smooth: 1.1, smoothTouch: false });
@@ -98,6 +100,8 @@ if (gsap && document.documentElement.classList.contains('home')) {
       const draw = () => {
         const i = box.inset;
         for (const layer of layers) layer.style.clipPath = `inset(${i}% ${i * 1.2}% ${i}% ${i * 1.2}%)`;
+        // The selection outlines it meanwhile; the picture's own border, clipped, leaves a hairline at its edge in some GPU rasters.
+        img.style.borderColor = i < 0.5 ? '' : 'transparent';
         Object.assign(grab.style, { top: `${i}%`, bottom: `${i}%`, left: `${i * 1.2}%`, right: `${i * 1.2}%`, opacity: i < 0.5 ? 0 : 1 });
         size.textContent = `${Math.round(w * (1 - i * 2.4 / 100))} × ${Math.round(h * (1 - i * 2 / 100))}`;
       };
@@ -155,7 +159,7 @@ if (gsap && document.documentElement.classList.contains('home')) {
       document.body.append(...content.childNodes);
       wrapper.remove();
       for (const grab of document.querySelectorAll('.grab')) grab.remove();
-      for (const img of document.querySelectorAll('.shot img, .stack .front img')) img.style.clipPath = '';
+      for (const img of document.querySelectorAll('.shot img, .stack .front img')) Object.assign(img.style, { clipPath: '', borderColor: '' });
       root.classList.remove('motion');
     };
   });

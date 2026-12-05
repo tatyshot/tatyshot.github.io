@@ -96,30 +96,35 @@ function mount(parent, className, after, make) {
 
 // The app's selection in the hero screenshot, in the picture's own 0–1 coordinates.
 const HERO_SELECTION = [0.148, 0.074, 0.852, 0.585];
+// How far, in hero widths, the pixels still travel once the key is pressed, and over how many seconds they brake.
+const FLIGHT = 0.22, BRAKE = 1.6;
+// A shot (frozen.js) jolts the hanging pixels this much further, over this many seconds.
+const KICK = 0.035, JOLT = 0.9;
 
-/** Time stops on the hero: pixels in flight brake and hang, a ripple halts as a ring, and the selection (pointer, drag, or the screenshot's own) stays clear. */
+/** Time stops on the hero at the boot's key press: pixels in flight brake and hang, a ripple halts as a ring, and the
+ * screen dims around the selection (pointer, drag, or the screenshot's own). */
 export function freeze(hero) {
   const img = hero.querySelector('.frozen');
   return mount(hero, 'still', img, (canvas) => {
     const s = scene(canvas, `${NOISE}
-      varying vec2 uv;uniform sampler2D t;uniform vec2 res;uniform vec2 fit;uniform vec4 sel;uniform float still;uniform float rim;
+      varying vec2 uv;uniform sampler2D t;uniform vec2 res;uniform vec2 fit;uniform vec4 sel;uniform float rem;uniform float speed;uniform float stop;uniform float zoom;uniform float dp;uniform float rim;uniform vec3 kick;
       void main(){
-        vec2 iuv=(uv-.5)*fit+.5;
+        vec2 iuv=(uv-.5)*fit/zoom+.5;
         vec3 c=texture2D(t,iuv).rgb;
-        vec3 f=mix(mix(c,vec3(dot(c,vec3(.299,.587,.114))),.55)*.62,vec3(.03,.05,.1),.15);
+        vec3 f=mix(mix(c,vec3(dot(c,vec3(.299,.587,.114))),.45)*.7,vec3(.03,.05,.1),.12);
         vec2 p=uv*res;
-        float trail=mix(160.,10.,still);vec3 s=vec3(0.);
+        float trail=mix(.006,.12,speed)*res.x;vec3 s=vec3(0.);
         for(int i=0;i<28;i++){
           float k=float(i);
-          vec2 at=vec2(.04+.92*h(vec2(k,2.)),.05+.9*h(vec2(k,1.)))*res;
-          at.x-=(1.-still)*(.3+.4*h(vec2(k,3.)))*res.x;
+          vec2 at=vec2(mod(.04+.92*h(vec2(k,2.))-rem*(.6+.8*h(vec2(k,3.)))+.15,1.3)-.15,.05+.9*h(vec2(k,1.)))*res;
           float dx=at.x-p.x;
-          float a=step(0.,dx)*step(dx,trail)*(1.-dx/trail)*smoothstep(2.2,.6,abs(p.y-at.y));
+          float a=step(0.,dx)*step(dx,trail)*(1.-.85*dx/trail)*smoothstep(1.3*dp+.6,1.3*dp-.6,abs(p.y-at.y));
           s+=a*(mod(k,3.)<1.?vec3(1.,.84,0.):mod(k,3.)<2.?vec3(.55,.73,.96):vec3(.95,.96,.98));
         }
-        float ring=smoothstep(1.4,0.,abs(length(p-res*.5)-still*.52*min(res.x,res.y)))*mix(.9,.45,still)*step(.001,still);
+        float ring=smoothstep(1.2*dp,0.,abs(length(p-res*.5)-stop*.52*min(res.x,res.y)))*mix(.9,.4,stop)*step(.001,stop);
         float inside=step(sel.x,uv.x)*step(uv.x,sel.z)*step(sel.y,uv.y)*step(uv.y,sel.w);
-        vec3 o=mix(c,f+s+ring*vec3(.55,.73,.96),smoothstep(0.,.25,still)*(1.-inside));
+        float wave=smoothstep(1.6*dp,0.,abs(length(p-kick.xy*res)-kick.z*.75*max(res.x,res.y)))*(1.-kick.z)*step(.001,kick.z);
+        vec3 o=mix(c,f,stop*(1.-inside))+s+ring*vec3(.55,.73,.96)*(1.-inside)+wave*vec3(1.,.84,0.)*.8;
         vec2 d=min(uv-sel.xy,sel.zw-uv)*res;
         float line=inside*step(min(d.x,d.y),1.5)*rim;
         gl_FragColor=vec4(mix(o,vec3(.31,.59,.93),line),1.);
@@ -127,7 +132,13 @@ export function freeze(hero) {
     if (!s) return null;
     const { gl } = s;
     const fine = matchMedia('(pointer: fine)').matches;
-    let ready = false, start = null, still = 0, drag = null, hover = null;
+    let ready = false, press = null, stop = 0, kickAt = null, kicked = 0, kickC = [0.5, 0.5], drag = null, hover = null;
+    // The press is the boot animation's (style.css: 66 % of 2.4 s); without it, the moment the picture is ready.
+    const pressAt = (time) => {
+      const boot = document.querySelector('.boot')?.getAnimations?.()[0];
+      if (boot?.startTime != null) return boot.startTime / 1000 + 1.584;
+      return boot && boot.playState !== 'finished' ? null : time;
+    };
     const sel = [0, 0, 1, 1];
     // The picture fills the hero as object-fit: cover does; fit maps the canvas into it.
     const fitOf = () => {
@@ -139,11 +150,16 @@ export function freeze(hero) {
       const [x0, y0, x1, y1] = HERO_SELECTION;
       return [(x0 - 0.5) / fx + 0.5, (y0 - 0.5) / fy + 0.5, (x1 - 0.5) / fx + 0.5, (y1 - 0.5) / fy + 0.5].map((v) => Math.min(Math.max(v, 0), 1));
     };
-    load(best(img)).then((pic) => { texture(gl, pic); ready = true; sel.splice(0, 4, ...home()); s.draw(); });
+    load(best(img)).then((pic) => { texture(gl, pic); ready = true; canvas.classList.add('on'); sel.splice(0, 4, ...home()); s.draw(); });
     s.tick = (time) => {
       if (!ready) return false;
-      start ??= time;
-      still = ease((time - start) / 2.2);
+      press ??= pressAt(time);
+      // Before the press the pixels fly at the speed the brake starts from (cubic ease-out: 3 × distance / time).
+      const t = press == null ? (time % 100) - 100 : time - press, u = Math.min(Math.max(t / BRAKE, 0), 1);
+      const rem = t < 0 ? FLIGHT - (3 * FLIGHT / BRAKE) * t : FLIGHT * (1 - ease(u));
+      stop = t < 0 ? 0 : ease(u);
+      const k = kickAt == null ? 1 : Math.min(Math.max(time - kickAt, 0) / JOLT, 1);
+      if (k >= 1 && kickAt != null) { kicked += KICK; kickAt = null; }
       const goal = drag ?? hover ?? home();
       let moving = false;
       for (let i = 0; i < 4; i++) {
@@ -154,10 +170,15 @@ export function freeze(hero) {
       gl.uniform2f(s.u('res'), s.w, s.h);
       gl.uniform2f(s.u('fit'), ...fitOf());
       gl.uniform4f(s.u('sel'), ...sel);
-      gl.uniform1f(s.u('still'), still);
+      gl.uniform1f(s.u('rem'), rem - kicked - (kickAt == null ? 0 : KICK * ease(k)));
+      gl.uniform1f(s.u('speed'), Math.max(t < 0 ? 1 : (1 - u) ** 2, kickAt == null ? 0 : 0.5 * (1 - k) ** 2));
+      gl.uniform3f(s.u('kick'), ...kickC, kickAt == null ? 0 : ease(k));
+      gl.uniform1f(s.u('stop'), stop);
+      gl.uniform1f(s.u('zoom'), 1 + 0.05 * Math.min(rem / FLIGHT, 2));
+      gl.uniform1f(s.u('dp'), Math.min(devicePixelRatio || 1, 2));
       gl.uniform1f(s.u('rim'), drag ? 0 : 1);
       s.quad();
-      return still < 1 || moving;
+      return stop < 1 || moving || kickAt != null;
     };
     const box = () => hero.getBoundingClientRect();
     const onMove = (e) => {
@@ -176,12 +197,22 @@ export function freeze(hero) {
     };
     hero.addEventListener('pointermove', onMove);
     hero.addEventListener('pointerleave', onLeave);
+    // frozen.js tells of a shot with its rect in CSS pixels: time ticks once from its centre.
+    const onShot = (e) => {
+      const r = box(), d = e.detail;
+      if (kickAt != null) kicked += KICK;
+      kickAt = performance.now() / 1000;
+      kickC = [(d.x + d.w / 2) / r.width, (d.y + d.h / 2) / r.height];
+      s.draw();
+    };
     hero.addEventListener('frozen-select', onSelect);
+    hero.addEventListener('frozen-shot', onShot);
     const kill = s.kill;
     s.kill = () => {
       hero.removeEventListener('pointermove', onMove);
       hero.removeEventListener('pointerleave', onLeave);
       hero.removeEventListener('frozen-select', onSelect);
+      hero.removeEventListener('frozen-shot', onShot);
       kill();
     };
     return s;
