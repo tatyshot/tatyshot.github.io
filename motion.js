@@ -2,8 +2,10 @@
 // arrives. Only with motion allowed; otherwise, and without JavaScript, the page stands still in its
 // final state. The light chapters' dim, the shield's scan and each screenshot's selection are drawn in
 // style.css under .motion and driven here through custom properties and inline styles. The WebGL scenes
-// (gl.js: the hero's stopped time, the shield's pass, the floating pins) start here too, so they share its rules.
+// (gl.js: the hero's stopped time, the shield's pass, the floating pins) and the recording that plays in the
+// Record chapter (record.js) start here too, so they share its rules.
 import { freeze, hide, pins } from './gl.js';
+import { LENGTH, recording } from './record.js';
 
 const { gsap, ScrollTrigger, ScrollSmoother } = window;
 
@@ -56,6 +58,9 @@ if (gsap && document.documentElement.classList.contains('home')) {
     const floating = stack && pins(stack, lang);
     if (floating) stack.classList.add('gl');
     const scenes = [hero && freeze(hero), shield, floating];
+    // Built before the screenshots' selections, which open it with the picture under it.
+    const rec = document.querySelector('.rec');
+    const film = rec && recording(rec.querySelector('.shot'), lang);
 
     // The shield crosses the leaky chat as it comes up, the scroll moving its line, and is done by the time the chat
     // is in the middle of the screen: there the arrow's "Safe to send!" must already be true.
@@ -90,9 +95,10 @@ if (gsap && document.documentElement.classList.contains('home')) {
     // up as in the app, and the picture shows inside it; the marching ants go once it is full size. It is
     // whole by the time it reaches the upper part of the screen; on a narrower one, where it would only get
     // there near the top, it plays once as it arrives.
-    for (const img of document.querySelectorAll('.shot img, .stack:not(.gl) .front img')) {
+    for (const img of document.querySelectorAll('.shot > img, .stack:not(.gl) .front img')) {
       const figure = img.closest('figure');
-      const layers = [img, ...figure.querySelectorAll('canvas')];
+      // The shield pass's picture of before, and the recording's film, are captured with the one they lie on.
+      const layers = [img, ...figure.querySelectorAll('.before img, canvas, .film')];
       const grab = document.createElement('span');
       const size = document.createElement('b');
       grab.className = 'grab';
@@ -103,9 +109,11 @@ if (gsap && document.documentElement.classList.contains('home')) {
       const box = { inset: 32 };
       const draw = () => {
         const i = box.inset;
-        for (const layer of layers) layer.style.clipPath = `inset(${i}% ${i * 1.2}% ${i}% ${i * 1.2}%)`;
-        // The selection outlines it meanwhile; the picture's own border, clipped, leaves a hairline at its edge in some GPU rasters.
-        img.style.borderColor = i < 0.5 ? '' : 'transparent';
+        for (const layer of layers) {
+          layer.style.clipPath = `inset(${i}% ${i * 1.2}% ${i}% ${i * 1.2}%)`;
+          // The selection outlines it meanwhile; a picture's own border, clipped, leaves a hairline at its edge in some GPU rasters.
+          if (layer instanceof HTMLImageElement) layer.style.borderColor = i < 0.5 ? '' : 'transparent';
+        }
         Object.assign(grab.style, { top: `${i}%`, bottom: `${i}%`, left: `${i * 1.2}%`, right: `${i * 1.2}%`, opacity: i < 0.5 ? 0 : 1 });
         size.textContent = `${Math.round(w * (1 - i * 2.4 / 100))} × ${Math.round(h * (1 - i * 2 / 100))}`;
       };
@@ -119,23 +127,27 @@ if (gsap && document.documentElement.classList.contains('home')) {
       gsap.fromTo(back, { y: 70 }, { y: -70, ease: 'none', scrollTrigger: { trigger: back.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } });
     }
 
-    // The shield passes over the record while it crosses the screen.
+    // The shield passes over the record once it has been captured whole, so it is first seen as it was, and is done
+    // while it is still in view: behind the line every value is hidden.
     for (const scan of document.querySelectorAll('.scan')) {
-      gsap.fromTo(scan, { '--scan': '0%' }, { '--scan': '100%', ease: 'none', scrollTrigger: { trigger: scan, start: 'top 75%', end: 'bottom 35%', scrub: true } });
+      gsap.fromTo(scan, { '--scan': '0%' }, { '--scan': '100%', ease: 'none', scrollTrigger: { trigger: scan, start: 'top 60%', end: 'center 35%', scrub: true } });
     }
 
-    // The recording plays as the page moves past it, and the clock counts with it.
+    // The recording plays while the page holds it in the middle of the screen, the scroll its playhead: the film,
+    // the timeline under it and its clock. Refreshed first, so the triggers below it count the scroll it holds.
     const clock = document.querySelector('.timeline span');
     const track = document.querySelector('.track i');
-    if (track) {
+    if (rec && track) {
       const play = { t: 0 };
+      const show = () => {
+        film?.show(play.t);
+        track.style.width = `${(play.t / LENGTH) * 100}%`;
+        if (clock) clock.textContent = `00:${String(Math.floor(play.t)).padStart(2, '0')}`;
+      };
+      show();
       gsap.to(play, {
-        t: 42, ease: 'none',
-        onUpdate: () => {
-          track.style.width = `${(play.t / 42) * 100}%`;
-          if (clock) clock.textContent = `00:${String(Math.floor(play.t)).padStart(2, '0')}`;
-        },
-        scrollTrigger: { trigger: '.rec', start: 'top 70%', end: 'bottom 40%', scrub: true },
+        t: LENGTH, ease: 'none', onUpdate: show,
+        scrollTrigger: { trigger: rec, start: 'center center', end: () => `+=${Math.round(innerHeight * 1.4)}`, pin: true, scrub: 0.5, refreshPriority: 1, invalidateOnRefresh: true },
       });
     }
 
@@ -149,6 +161,7 @@ if (gsap && document.documentElement.classList.contains('home')) {
     return () => {
       document.removeEventListener('click', onClick);
       for (const s of scenes) s?.kill();
+      film?.remove();
       stack?.classList.remove('gl');
       smoother.kill();
       document.body.append(...content.childNodes);

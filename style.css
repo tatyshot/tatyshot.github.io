@@ -650,22 +650,29 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   .howto { display: none; }
 }
 
-/* Hide: the shield's pass over the picture. */
-.scan { position: relative; overflow: hidden; }
+/* Hide: the shield's pass over the picture. Behind its line the record is hidden, the picture itself; ahead of it the
+   same record before Ctrl+H. --scan places both, registered so that it animates: by these keyframes, or by the
+   scroll where motion.js runs. */
+@property --scan { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+
+.scan { position: relative; overflow: hidden; animation: scan 4s ease-in-out infinite alternate; }
+
+.scan .before { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--scan)); }
+
+.scan .before img { box-shadow: none; }
 
 .scan::after {
   content: "";
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 0;
+  left: var(--scan);
   width: 2px;
   background: var(--yellow);
   box-shadow: 0 0 24px 4px rgb(255 215 0 / 0.5);
-  animation: scan 4s ease-in-out infinite alternate;
 }
 
-@keyframes scan { to { left: 100%; } }
+@keyframes scan { to { --scan: 100%; } }
 
 /* Record: REC, and a timeline the scroll plays. */
 .rec { display: grid; gap: 1.25rem; }
@@ -1192,7 +1199,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   pointer-events: none;
 }
 
-.motion .scan::after { left: var(--scan, 0%); animation: none; }
+.motion .scan { animation: none; }
 /* WebGL scenes (gl.js): each canvas lies exactly over the picture it redraws, which stays for
  * screen readers and for browsers without WebGL. */
 .still { opacity: 0; transition: opacity 0.3s; }
@@ -1201,7 +1208,12 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .still { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; }
 
-.shot > canvas { position: absolute; top: 1px; left: 1px; width: calc(100% - 2px); height: calc(100% - 2px); }
+.shot > canvas, .shot > .film { position: absolute; top: 1px; left: 1px; width: calc(100% - 2px); height: calc(100% - 2px); }
+
+/* The recording played over its finished frame (record.js), shown once both its frames are in. */
+.film { opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+
+.film.on { opacity: 1; }
 
 .pins { position: absolute; top: -14%; left: -8%; width: 116%; height: 128%; pointer-events: none; opacity: 0; transition: opacity 0.6s; }
 
@@ -1225,7 +1237,8 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 @media (prefers-reduced-motion: reduce) {
   .home *, .home *::before, .home *::after { animation: none !important; }
-  .scan::after { display: none; }
+  /* The picture as its words say: hidden, no line. */
+  .scan::after, .scan .before { display: none; }
 }
 
 /* The privacy policy and other reading pages. */
