@@ -24,6 +24,7 @@
 <script type="module" src="/frozen.js"></script>
 <script type="module" src="/motion.js"></script>
 <script type="module" src="/pick.js"></script>
+<script type="module" src="/home.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TaTyShot">
 <meta property="og:title" content="TaTyShot: a free screenshot tool for Windows">
@@ -58,13 +59,41 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="boot" aria-hidden="true"><kbd>PRTSCR</kbd></div>
 <header class="wrap bar">
   <a class="brand" href="/"><img src="/img/mark.svg" width="32" height="32" alt="">TaTyShot</a>
-  <nav class="nav" aria-label="Page">
+  <nav class="nav" aria-label="Site">
     <a href="#start">How it works</a>
+    <details class="pick drop">
+      <summary>Uses<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
+        <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
+        <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
+        <a href="/copy-text-from-screenshot/">Copy text from a screenshot</a>
+        <a href="/screenshot-mcp-server/">MCP server for AI agents</a>
+      </div>
+    </details>
     <a href="/help/">Help</a>
-    <a href="/privacy/">Privacy</a>
+    <a href="/changelog/">What’s new</a>
+    <details class="pick drop menu">
+      <summary aria-label="Menu"><svg class="burger" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="langs">
+        <a href="#start">How it works</a>
+        <a href="/help/">Help</a>
+        <a href="/changelog/">What’s new</a>
+        <p>Uses</p>
+        <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
+        <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
+        <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
+        <a href="/copy-text-from-screenshot/">Copy text from a screenshot</a>
+        <a href="/screenshot-mcp-server/">MCP server for AI agents</a>
+        <p>Language</p>
+        <a href="/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
     <details class="pick">
       <summary class="lang" aria-label="Language: English"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-button"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-button)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>ENG</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <div class="langs">
@@ -75,8 +104,19 @@
   </nav>
   <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Get it free</a>
 </header>
+<nav class="rail" aria-label="Chapters">
+  <ol>
+    <li><a href="#start"><span>01</span> Freeze</a></li>
+    <li><a href="#mark"><span>02</span> Mark</a></li>
+    <li><a href="#hide"><span>03</span> Hide</a></li>
+    <li><a href="#pin"><span>04</span> Pin</a></li>
+    <li><a href="#record"><span>05</span> Record</a></li>
+    <li><a href="#guide"><span>06</span> Guide</a></li>
+    <li><a href="#send"><span>07</span> Send</a></li>
+  </ol>
+</nav>
 
-<main>
+<main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <img class="frozen" src="/img/01-annotate-en-960.webp" srcset="/img/01-annotate-en-960.webp 960w, /img/01-annotate-en-1920.webp 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="A mountain-trips web page with one trip card boxed, its date marked, an arrow and a text label, all drawn in TaTyShot.">
     <div class="scrim"></div>
@@ -86,23 +126,16 @@
       <h1 id="hero-title"><span>Don’t tell.</span> <em>Show</em> <small>A free screenshot tool for Windows</small></h1>
       <p class="lead">Select part of the screen, mark it up and hide what others shouldn't see. Then copy, save, email or pin it, record it as a video, or turn your clicks into a step-by-step guide.</p>
       <div class="actions">
-        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-en-light.svg" width="161" height="44" alt="Get it from Microsoft"></a>
+        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-en-light.svg" width="161" height="44" alt="Download from the Microsoft Store"></a>
+        <button type="button" class="button primary share" data-done="Link copied" hidden>Send the link to my PC</button>
         <a class="button" href="#start">How it works</a>
       </div>
+      <p class="trust">Free · Windows 10 and 11 · No account · No ads</p>
     </div>
-    <p class="hint" aria-hidden="true">Click a part, or drag an area</p>
+    <p class="hint" aria-hidden="true">Try it: click a part, or drag an area</p>
   </section>
 
   <section class="chapter dark" id="start" aria-labelledby="start-title">
-    <ol class="rail" aria-hidden="true">
-      <li><a class="on" href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
-    </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">01 · Freeze</p>
@@ -148,15 +181,6 @@
   </section>
 
   <section class="chapter light" id="mark" aria-labelledby="mark-title">
-    <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
-      <li><a class="on" href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
-    </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">02 · Mark</p>
@@ -173,15 +197,6 @@
   </section>
 
   <section class="chapter dark" id="hide" aria-labelledby="hide-title">
-    <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
-      <li><a class="on" href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
-    </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">03 · Hide</p>
@@ -205,15 +220,6 @@
   </section>
 
   <section class="chapter light" id="pin" aria-labelledby="pin-title">
-    <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
-      <li><a class="on" href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
-    </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">04 · Pin</p>
@@ -231,15 +237,6 @@
   </section>
 
   <section class="chapter dark" id="record" aria-labelledby="record-title">
-    <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
-      <li><a class="on" href="#record" tabindex="-1"><span>05</span> Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
-    </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">05 · Record</p>
@@ -258,15 +255,6 @@
   </section>
 
   <section class="chapter light" id="guide" aria-labelledby="guide-title">
-    <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
-      <li><a class="on" href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
-      <li><a href="#send" tabindex="-1"><span>07</span> Send</a></li>
-    </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">06 · Guide</p>
@@ -296,15 +284,6 @@
   </section>
 
   <section class="chapter dark" id="send" aria-labelledby="send-title">
-    <ol class="rail" aria-hidden="true">
-      <li><a href="#start" tabindex="-1"><span>01</span> Freeze</a></li>
-      <li><a href="#mark" tabindex="-1"><span>02</span> Mark</a></li>
-      <li><a href="#hide" tabindex="-1"><span>03</span> Hide</a></li>
-      <li><a href="#pin" tabindex="-1"><span>04</span> Pin</a></li>
-      <li><a href="#record" tabindex="-1"><span>05</span> Record</a></li>
-      <li><a href="#guide" tabindex="-1"><span>06</span> Guide</a></li>
-      <li><a class="on" href="#send" tabindex="-1"><span>07</span> Send</a></li>
-    </ol>
     <div class="body">
       <div class="head">
         <p class="eyebrow">07 · Send</p>
@@ -323,24 +302,44 @@
       </div>
       <div class="everything">
         <h3>Everything it does</h3>
-        <ul class="stitches">
-          <li>One key, and the screen freezes</li>
-          <li>Click a window or a part of it, or drag an area, even across monitors</li>
-          <li>Draw arrows, boxes and labels, or use a highlighter</li>
-          <li>Changed your mind? Move, turn, recolor or undo</li>
-          <li>Hide card numbers under pixels, erase the rest</li>
-          <li>Hide private data: emails, phone and card numbers, keys and faces, found and covered for you</li>
-          <li>Copy the text out of a picture, in English and Ukrainian, offline</li>
-          <li>Record an area as a small, silent MP4 video, with your clicks shown</li>
-          <li>Turn your clicks into a step-by-step guide, saved as a web page or Markdown</li>
-          <li>Pin screenshots on top of every window</li>
-          <li>Measure with a ruler and a protractor, right on screen</li>
-          <li>Paste into a chat, save or email in one click</li>
-          <li>Find an old screenshot by the words in it (history, off until you turn it on)</li>
-          <li>For AI agents: a command line and an MCP server</li>
-          <li>Files name themselves after the app you captured</li>
-          <li>No sign-up, no ads</li>
-        </ul>
+        <div class="features">
+          <div>
+            <h4>Capture</h4>
+            <ul>
+              <li>One key, and the screen freezes</li>
+              <li>Click a window or a part of it, or drag an area, even across monitors</li>
+              <li>Record an area as a small, silent MP4 video, with your clicks shown</li>
+              <li>Turn your clicks into a step-by-step guide, saved as a web page or Markdown</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Mark up</h4>
+            <ul>
+              <li>Draw arrows, boxes and labels, or use a highlighter</li>
+              <li>Changed your mind? Move, turn, recolor or undo</li>
+              <li>Measure with a ruler and a protractor, right on screen</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Send</h4>
+            <ul>
+              <li>Paste into a chat, save or email in one click</li>
+              <li>Pin screenshots on top of every window</li>
+              <li>Files name themselves after the app you captured</li>
+              <li>Copy the text out of a picture, in English and Ukrainian, offline</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Privacy and more</h4>
+            <ul>
+              <li>Hide card numbers under pixels, erase the rest</li>
+              <li>Hide private data: emails, phone and card numbers, keys and faces, found and covered for you</li>
+              <li>Find an old screenshot by the words in it (history, off until you turn it on)</li>
+              <li>For AI agents: a command line and an MCP server</li>
+              <li>No sign-up, no ads</li>
+            </ul>
+          </div>
+        </div>
         <p class="more"><a href="/help/">Every tool and shortcut, in Help</a></p>
       </div>
     </div>
@@ -349,13 +348,15 @@
   <section class="closing" id="get" aria-labelledby="get-title">
     <div class="text">
       <h2 id="get-title">Your screenshots stay on your PC.</h2>
-      <p>No account, no telemetry, no analytics and no ads. TaTyShot sends your screenshots nowhere on its own: Copy, Save and Pin all happen on your PC, and Email opens your own mail program, where nothing goes until you send it. <a href="/privacy/">Read the privacy policy</a></p>
-      <p>Free on the Microsoft Store, for Windows 10 (version 1809 or later) and Windows 11. The Store keeps it up to date.</p>
-      <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-en-light.svg" width="161" height="44" loading="lazy" alt="Get it from Microsoft"></a>
+      <p>The app asks for no account and has no telemetry, no analytics and no ads. It sends your screenshots nowhere on its own: Copy, Save and Pin all happen on your PC, and Email opens your own mail program, where nothing goes until you send it. <a href="/privacy/">Read the privacy policy</a></p>
     </div>
-    <figure class="shot">
-      <img src="/img/share-en.jpg" width="1200" height="630" loading="lazy" decoding="async" alt="A travel page captured in TaTyShot: one card boxed in yellow, an arrow and the words This one! pointing at it, the toolbar under the selection.">
-    </figure>
+    <div class="text get-it">
+      <p>Free on the Microsoft Store, for Windows 10 (version 1809 or later) and Windows 11. The Store keeps it up to date.</p>
+      <div class="actions">
+        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-en-light.svg" width="161" height="44" loading="lazy" alt="Download from the Microsoft Store"></a>
+        <button type="button" class="button primary share" data-done="Link copied" hidden>Send the link to my PC</button>
+      </div>
+    </div>
   </section>
 </main>
 

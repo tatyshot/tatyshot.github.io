@@ -159,4 +159,16 @@ if (hero && matchMedia('(pointer: fine)').matches) {
     });
   });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { start = null; drag.hidden = true; tell(null); } });
+
+  // Once, after the intro, if the pointer has not found the hero yet: the three cards light in turn, as they would
+  // under it, so the trick shows itself. The first move of the pointer takes over.
+  let found = false;
+  hero.addEventListener('pointermove', () => { found = true; }, { once: true });
+  const show = ([x0, y0, x1, y1]) => {
+    const c = cover();
+    light({ x: c.x + ((x0 + x1) / 2) * c.w, y: c.y + ((y0 + y1) / 2) * c.h });
+  };
+  [ZONES[1], ZONES[2], ZONES[3], null].forEach((zone, i) => setTimeout(() => {
+    if (!found) zone ? show(zone) : light(null);
+  }, (still.matches ? 600 : 2900) + i * 1100));
 }

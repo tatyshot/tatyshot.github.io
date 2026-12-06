@@ -23,12 +23,13 @@ if (gsap && document.documentElement.classList.contains('home')) {
     const content = document.createElement('div');
     wrapper.id = 'smooth-wrapper';
     content.id = 'smooth-content';
-    // The boot stays outside: inside the transformed content its position: fixed would span the whole page,
-    // and moving it would restart its animation.
-    content.append(...[...document.body.childNodes].filter((n) => !n.classList?.contains('boot')));
+    // The boot, the header, the rail and the skip link stay outside: inside the transformed content their
+    // position: fixed would scroll with the page, and moving the boot would restart its animation.
+    content.append(...[...document.body.childNodes].filter((n) => !n.matches?.('.boot, .bar, .rail, .skip')));
     wrapper.append(content);
     document.body.append(wrapper);
-    const smoother = ScrollSmoother.create({ wrapper, content, smooth: 1.1, smoothTouch: false });
+    // Light enough that the page still follows the wheel, so reading and Ctrl+F don't wait on it.
+    const smoother = ScrollSmoother.create({ wrapper, content, smooth: 0.7, smoothTouch: false });
 
     // In-page links glide instead of jumping; the transformed page would make a native jump land wrong.
     const go = (hash, smooth = true) => {
@@ -37,7 +38,8 @@ if (gsap && document.documentElement.classList.contains('home')) {
     };
     const onClick = (e) => {
       const link = e.target.closest('a[href^="#"]');
-      if (!link) return;
+      // The skip link is used at the top, where the native jump lands right and moves the keyboard's focus too.
+      if (!link || link.classList.contains('skip')) return;
       e.preventDefault();
       history.replaceState(null, '', link.hash);
       go(link.hash);
@@ -55,19 +57,20 @@ if (gsap && document.documentElement.classList.contains('home')) {
     if (floating) stack.classList.add('gl');
     const scenes = [hero && freeze(hero), shield, floating];
 
-    // The shield crosses the leaky chat once its selection is open, the scroll moving its line.
+    // The shield crosses the leaky chat as it comes up, the scroll moving its line, and is done by the time the chat
+    // is in the middle of the screen: there the arrow's "Safe to send!" must already be true.
     if (shield) {
       const pass = { scan: -0.05 };
-      gsap.to(pass, { scan: 1.08, ease: 'none', onUpdate: () => shield.set(pass.scan), scrollTrigger: { trigger: leak, start: 'top 45%', end: 'center 20%', scrub: true } });
+      gsap.to(pass, { scan: 1.08, ease: 'none', onUpdate: () => shield.set(pass.scan), scrollTrigger: { trigger: leak, start: 'top 75%', end: 'center 50%', scrub: true } });
     }
 
     // The hero: the frozen screen drifts and the words lift away as the page scrolls on.
     gsap.to('.frozen, .still', { yPercent: 10, scale: 1.06, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
     gsap.to('.hero-text', { y: -90, opacity: 0, ease: 'none', scrollTrigger: { trigger: '.hero', start: '30% top', end: 'bottom top', scrub: true } });
 
-    // A light chapter arrives dimmed, as the desktop does under the overlay, and the dim lifts.
+    // A light chapter arrives dimmed, as the desktop does under the overlay, and the dim lifts before its words are read.
     for (const light of document.querySelectorAll('.light')) {
-      gsap.fromTo(light, { '--dim': 0.85 }, { '--dim': 0, ease: 'none', scrollTrigger: { trigger: light, start: 'top bottom', end: 'top 35%', scrub: true } });
+      gsap.fromTo(light, { '--dim': 0.85 }, { '--dim': 0, ease: 'none', scrollTrigger: { trigger: light, start: 'top bottom', end: 'top 70%', scrub: true } });
     }
 
     // Headings, leads and the smaller pieces rise in as they come into view.
@@ -78,13 +81,15 @@ if (gsap && document.documentElement.classList.contains('home')) {
     for (const head of document.querySelectorAll('.head')) rise(head.children, head);
     for (const moves of document.querySelectorAll('.moves')) rise(moves.children, moves, { stagger: 0.15 });
     for (const text of document.querySelectorAll('.split .text, .everything > h3, .more, .agents, .rec .facts, .closing .text > *')) rise(text, text);
-    ScrollTrigger.batch('.stitches li', {
+    ScrollTrigger.batch('.features li', {
       start: 'top 90%',
       onEnter: (items) => gsap.from(items, { x: -16, opacity: 0, duration: 0.6, stagger: 0.04, ease: 'power2.out' }),
     });
 
     // Each screenshot is captured as it scrolls in: a selection drags open over it, its size counting
-    // up as in the app, and the picture shows inside it; the marching ants go once it is full size.
+    // up as in the app, and the picture shows inside it; the marching ants go once it is full size. It is
+    // whole by the time it reaches the upper part of the screen; on a narrower one, where it would only get
+    // there near the top, it plays once as it arrives.
     for (const img of document.querySelectorAll('.shot img, .stack:not(.gl) .front img')) {
       const figure = img.closest('figure');
       const layers = [img, ...figure.querySelectorAll('canvas')];
@@ -105,7 +110,8 @@ if (gsap && document.documentElement.classList.contains('home')) {
         size.textContent = `${Math.round(w * (1 - i * 2.4 / 100))} × ${Math.round(h * (1 - i * 2 / 100))}`;
       };
       draw();
-      gsap.to(box, { inset: 0, ease: 'power2.inOut', onUpdate: draw, scrollTrigger: { trigger: figure, start: 'top 88%', end: 'top 30%', scrub: 0.6 } });
+      if (conditions.wide) gsap.to(box, { inset: 0, ease: 'power2.inOut', onUpdate: draw, scrollTrigger: { trigger: figure, start: 'top 88%', end: 'top 60%', scrub: 0.6 } });
+      else gsap.to(box, { inset: 0, duration: 0.8, ease: 'power2.out', onUpdate: draw, scrollTrigger: { trigger: figure, start: 'top 85%', once: true } });
     }
 
     // Pins at two depths: the one behind drifts slower than the page.
@@ -133,21 +139,11 @@ if (gsap && document.documentElement.classList.contains('home')) {
       });
     }
 
-    // The guide's steps land one after another, the last step first so the first ends on top.
+    // The guide's steps are dealt in order, as they were recorded.
     const deck = document.querySelector('.deck');
     if (deck) {
-      gsap.timeline({ scrollTrigger: { trigger: deck, start: 'top 85%', end: 'center 50%', scrub: 0.8 } })
-        .from(['.s4', '.s3', '.s2', '.s1'], { y: -90, opacity: 0, rotation: (i) => (i % 2 ? 3 : -3), stagger: 0.35, ease: 'power2.out' });
-    }
-
-    // The rail stays put until the next chapter, painted over it, takes over with its own; the transformed page would leave position: sticky inert.
-    if (conditions.wide) {
-      for (const rail of document.querySelectorAll('.rail')) {
-        ScrollTrigger.create({
-          trigger: rail, start: 'top 96px', endTrigger: rail.parentElement,
-          end: 'bottom 96px', pin: true, pinSpacing: false,
-        });
-      }
+      gsap.timeline({ scrollTrigger: { trigger: deck, start: 'top 85%', end: 'top 35%', scrub: 0.8 } })
+        .from(deck.querySelectorAll('.step'), { y: -60, opacity: 0, rotation: (i) => (i % 2 ? 2 : -2), stagger: 0.25, ease: 'power2.out' });
     }
 
     return () => {

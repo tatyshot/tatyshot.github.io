@@ -18,12 +18,41 @@
 <script type="module" src="/pick.js"></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="band">
 <header class="wrap bar">
   <a class="brand" href="/"><img src="/img/mark.svg" width="32" height="32" alt="">TaTyShot</a>
   <nav class="nav" aria-label="Site">
+    <a href="/#start">How it works</a>
+    <details class="pick drop">
+      <summary>Uses<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/steps-recorder-alternative/" aria-current="page">Steps Recorder alternative</a>
+        <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
+        <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
+        <a href="/copy-text-from-screenshot/">Copy text from a screenshot</a>
+        <a href="/screenshot-mcp-server/">MCP server for AI agents</a>
+      </div>
+    </details>
     <a href="/help/">Help</a>
-    <a href="/licenses/">Licences</a>
-    <a href="/privacy/">Privacy</a>
+    <a href="/changelog/">What’s new</a>
+    <details class="pick drop menu">
+      <summary aria-label="Menu"><svg class="burger" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="langs">
+        <a href="/#start">How it works</a>
+        <a href="/help/">Help</a>
+        <a href="/changelog/">What’s new</a>
+        <p>Uses</p>
+        <a href="/steps-recorder-alternative/" aria-current="page">Steps Recorder alternative</a>
+        <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
+        <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
+        <a href="/copy-text-from-screenshot/">Copy text from a screenshot</a>
+        <a href="/screenshot-mcp-server/">MCP server for AI agents</a>
+        <p>Language</p>
+        <a href="/steps-recorder-alternative/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/steps-recorder-alternative/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
     <details class="pick">
       <summary class="lang" aria-label="Language: English"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-button"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-button)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>ENG</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <div class="langs">
@@ -34,7 +63,8 @@
   </nav>
   <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Get it free</a>
 </header>
-<main class="wrap policy steps-recorder-alternative">
+</div>
+<main id="main" class="wrap policy steps-recorder-alternative">
 <h1>A Steps Recorder alternative that writes the guide for you</h1>
 <p class="lead">Microsoft has deprecated Steps Recorder (psr.exe), and it will leave Windows in a future release. TaTyShot does the same job and leaves you a guide you can send as it is: every click becomes a numbered step, with a picture of the window, the spot ringed, and a line naming what you clicked.</p>
 <figure><img src="/img/09-guide-en-960.webp" srcset="/img/09-guide-en-960.webp 960w, /img/09-guide-en-1920.webp 1920w" sizes="(min-width: 46rem) 46rem, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="The guide editor: a title, Save as web page and Save as Markdown, and step 1, Click the Daily digest check box, over a picture of the settings page with the switch ringed."></figure>

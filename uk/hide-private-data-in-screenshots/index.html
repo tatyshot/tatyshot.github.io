@@ -18,12 +18,41 @@
 <script type="module" src="/pick.js"></script>
 </head>
 <body>
+<a class="skip" href="#main">Перейти до змісту</a>
+<div class="band">
 <header class="wrap bar">
   <a class="brand" href="/uk/"><img src="/img/mark.svg" width="32" height="32" alt="">ТаТиШот</a>
   <nav class="nav" aria-label="Сайт">
+    <a href="/uk/#start">Як це працює</a>
+    <details class="pick drop">
+      <summary>Для чого<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/uk/steps-recorder-alternative/">Заміна Записувача дій</a>
+        <a href="/uk/snipping-tool-alternative/">Заміна Ножиць</a>
+        <a href="/uk/hide-private-data-in-screenshots/" aria-current="page">Сховати особисте на скріншоті</a>
+        <a href="/uk/copy-text-from-screenshot/">Скопіювати текст зі скріншота</a>
+        <a href="/uk/screenshot-mcp-server/">MCP-сервер для ШІ-агентів</a>
+      </div>
+    </details>
     <a href="/uk/help/">Довідка</a>
-    <a href="/uk/licenses/">Ліцензії</a>
-    <a href="/uk/privacy/">Конфіденційність</a>
+    <a href="/uk/changelog/">Що нового</a>
+    <details class="pick drop menu">
+      <summary aria-label="Меню"><svg class="burger" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="langs">
+        <a href="/uk/#start">Як це працює</a>
+        <a href="/uk/help/">Довідка</a>
+        <a href="/uk/changelog/">Що нового</a>
+        <p>Для чого</p>
+        <a href="/uk/steps-recorder-alternative/">Заміна Записувача дій</a>
+        <a href="/uk/snipping-tool-alternative/">Заміна Ножиць</a>
+        <a href="/uk/hide-private-data-in-screenshots/" aria-current="page">Сховати особисте на скріншоті</a>
+        <a href="/uk/copy-text-from-screenshot/">Скопіювати текст зі скріншота</a>
+        <a href="/uk/screenshot-mcp-server/">MCP-сервер для ШІ-агентів</a>
+        <p>Мова</p>
+        <a href="/hide-private-data-in-screenshots/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/hide-private-data-in-screenshots/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+      </div>
+    </details>
     <details class="pick">
       <summary class="lang" aria-label="Мова: Українська"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>УКР</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <div class="langs">
@@ -34,7 +63,8 @@
   </nav>
   <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Завантажити</a>
 </header>
-<main class="wrap policy hide-private-data-in-screenshots">
+</div>
+<main id="main" class="wrap policy hide-private-data-in-screenshots">
 <h1>Сховайте особисте на скріншоті, перш ніж його надіслати</h1>
 <p class="lead">Скріншот чату з підтримкою чи картки клієнта показує більше, ніж ви хотіли. ТаТиШот знаходить особисте й закриває його на вашому комп’ютері, ще до того, як картинка кудись піде.</p>
 <h2>Нехай він сам знайде особисте: Ctrl+H</h2>

@@ -121,6 +121,8 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 /* Header: the overlay's floating toolbar, on every page. */
 .bar {
+  position: relative;
+  z-index: 5;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -243,25 +245,77 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .langs a[aria-current]::after { content: ""; width: 0.35rem; height: 0.7rem; margin: 0 0.3rem 0.2rem 1rem; border: solid var(--yellow); border-width: 0 2px 2px 0; rotate: 45deg; }
 
-/* A phone keeps one line: the name, the language button and the Store. */
+/* Uses, and the menu that holds every link where they don't fit in a line: lists like the language's, a link's
+   summary instead of the language's outlined button. */
+.nav .drop { margin-inline: 0; }
+
+.drop > summary { display: flex; align-items: center; gap: 0.3rem; padding: 0.55rem 0.6rem 0.55rem 0.8rem; border-radius: 8px; color: #c9d2e0; white-space: nowrap; cursor: pointer; list-style: none; }
+
+.drop > summary::-webkit-details-marker { display: none; }
+
+.drop > summary:hover, .drop[open] > summary { background: rgb(255 255 255 / 0.08); color: #ffffff; }
+
+.drop > summary:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+
+.drop .langs p { margin: 0.6rem 0.75rem 0.2rem; color: #8b96a8; font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; }
+
+.burger { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+
+.menu { display: none; }
+
+/* Where the links don't fit in one line: the name, the menu with the links and the languages, and the Store. The
+   menu's list spans the bar, positioned against it. */
+@media (max-width: 56rem) {
+  .nav > :not(.menu) { display: none; }
+  .menu { position: static; display: block; }
+  .menu > summary { padding-inline: 0.6rem; }
+  .menu .langs { right: 0; left: 0; max-height: calc(100dvh - 6rem); overflow-y: auto; overscroll-behavior: contain; }
+}
+
+/* A phone keeps one line. */
 @media (max-width: 40rem) {
-  .nav a:not([lang]) { display: none; }
   .bar { flex-wrap: nowrap; gap: 0; }
   .brand { padding-inline: 0.4rem 0.6rem; }
   .nav { font-size: 0.875rem; }
-  .nav a { padding-inline: 0.6rem; }
   .pick { margin-inline: 0.15rem; }
   .lang { gap: 0.375rem; padding-inline: 0.5rem 0.45rem; font-size: 0.8125rem; }
   .get { margin-left: 0.15rem; padding-inline: 0.75rem; font-size: 0.875rem; }
 }
 
 /* The narrowest phones keep the mark alone; the name stays the link's text. */
-@media (max-width: 23.5rem) {
+@media (max-width: 21rem) {
   .brand { gap: 0; font-size: 0; }
 }
 
-/* Centred by its insets, not by left: 50%, which would leave it only half the page to fit in. */
-.home .bar { position: absolute; z-index: 5; top: 0; left: 0; right: 0; margin-top: 1.5rem; }
+/* Centred by its insets, not by left: 50%, which would leave it only half the page to fit in. Fixed, and outside
+   ScrollSmoother's moving page (motion.js), so the Store stays at hand: home.js hides it while the page goes down
+   past the hero and brings it back when it goes up. */
+.home .bar { position: fixed; z-index: 5; top: 0; left: 0; right: 0; margin-top: 1.5rem; transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
+
+.home .bar.away:not(:focus-within) { transform: translateY(calc(-100% - 2rem)); }
+
+@media (prefers-reduced-motion: reduce) { .home .bar { transition: none; } }
+
+/* The reading pages: the header on a dark band, as the home page's sits on the freeze. A band of its own, not a
+   clipped shadow: the clip would cut the header's lists off too. */
+.band { display: flow-root; padding-bottom: 1.25rem; background: #070b16; }
+
+/* Skip to content: out of sight until the keyboard reaches it. */
+.skip {
+  position: absolute;
+  z-index: 60;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.6rem 1rem;
+  border-radius: 9px;
+  background: var(--yellow);
+  color: var(--on-yellow);
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip:focus { transform: none; }
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
@@ -284,6 +338,11 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 .button svg { width: 1.1rem; height: 1.1rem; flex: none; }
 
 .button:hover { filter: brightness(1.06); }
+
+/* Send the link to my PC: shown by home.js on a phone or tablet, where a Windows app can't install. */
+.share { font: inherit; font-weight: 600; cursor: pointer; }
+
+.share[hidden] { display: none; }
 
 /* The small line over a headline, and the mono labels the overlay uses. */
 .eyebrow {
@@ -313,7 +372,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(90deg, rgb(7 11 22 / 0.95) 0%, rgb(7 11 22 / 0.9) 30%, rgb(7 11 22 / 0.55) 46%, rgb(7 11 22 / 0) 70%),
+    linear-gradient(90deg, rgb(7 11 22 / 0.96) 0%, rgb(7 11 22 / 0.93) 38%, rgb(7 11 22 / 0.6) 52%, rgb(7 11 22 / 0) 72%),
     linear-gradient(180deg, rgb(7 11 22 / 0.6) 0%, rgb(7 11 22 / 0) 18%),
     linear-gradient(0deg, rgb(7 11 22 / 0.95) 0%, rgb(7 11 22 / 0.6) 20%, rgb(7 11 22 / 0) 40%);
   box-shadow: inset 0 0 0 3px var(--frame);
@@ -321,7 +380,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 @media (max-width: 48rem) {
   .scrim {
-    background: linear-gradient(0deg, rgb(7 11 22 / 0.96) 0%, rgb(7 11 22 / 0.88) 55%, rgb(7 11 22 / 0.35) 85%, rgb(7 11 22 / 0.2) 100%);
+    background: linear-gradient(0deg, rgb(7 11 22 / 0.97) 0%, rgb(7 11 22 / 0.93) 62%, rgb(7 11 22 / 0.5) 86%, rgb(7 11 22 / 0.25) 100%);
   }
 }
 
@@ -349,6 +408,9 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .hero .lead { color: #c9d2e0; }
 
+/* What it costs and asks, under the Store button. */
+.trust { color: var(--muted); font-size: 0.875rem; }
+
 .facts { color: var(--muted); font-family: var(--mono); font-size: 0.8125rem; }
 
 .status, .hint {
@@ -363,18 +425,28 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   line-height: 1;
 }
 
-.status {
-  top: 1.75rem;
-  right: 2rem;
+.status, .hint {
   padding: 0.55rem 0.9rem;
   border: 1px solid rgb(255 255 255 / 0.12);
   border-radius: 999px;
   background: rgb(7 11 22 / 0.88);
 }
 
+.status { top: 1.75rem; right: 2rem; }
+
 .status::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--yellow); animation: blink 1.6s steps(2) infinite; }
 
-.hint { right: 2rem; bottom: 2rem; display: none; }
+/* The invitation to try the hero: a pill with the overlay's crosshair. */
+.hint { right: 2rem; bottom: 2rem; display: none; color: #ffffff; }
+
+.hint::before {
+  content: "";
+  width: 0.8rem;
+  height: 0.8rem;
+  background:
+    linear-gradient(var(--frame), var(--frame)) center / 100% 2px no-repeat,
+    linear-gradient(var(--frame), var(--frame)) center / 2px 100% no-repeat;
+}
 
 .hero.live { cursor: crosshair; }
 
@@ -467,38 +539,59 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   .chapter { grid-template-columns: 14rem minmax(0, 1fr); }
 }
 
-.rail {
-  display: none;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-family: var(--mono);
-  font-size: 0.9375rem;
-}
+/* One rail for every chapter, fixed beside them and outside ScrollSmoother's moving page (motion.js). home.js
+   shows it while a chapter is under its foot and marks that chapter; without home.js it stays hidden and each
+   chapter shows its own eyebrow. It spans a dark and a light chapter at every boundary, so it is drawn for the
+   dark and blended by difference: over the light ones its white turns near black and its yellow the link's blue. */
+.rail { display: none; }
 
 @media (min-width: 64rem) {
-  .rail { position: sticky; top: 6rem; align-self: start; display: grid; gap: 0.25rem; }
-  .chapter .eyebrow { display: none; }
+  .chapter > .body { grid-column: 2; }
+  .railed .chapter .eyebrow { display: none; }
+
+  .rail {
+    --rail-ink: #ffffff;
+    --rail-quiet: #8b96a8;
+    --rail-line: #2a3346;
+    --rail-mark: var(--yellow);
+    mix-blend-mode: difference;
+    position: fixed;
+    z-index: 4;
+    top: 6rem;
+    left: max(var(--gutter), calc((100% - 90rem) / 2));
+    display: block;
+    width: 14rem;
+    font-family: var(--mono);
+    font-size: 0.9375rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+  }
+
+  .rail.shown { opacity: 1; visibility: visible; }
 }
+
+.rail ol { display: grid; gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
 
 .rail a {
   display: flex;
   gap: 1rem;
   padding: 0.7rem 0;
-  border-top: 1px solid var(--line);
-  color: var(--quiet);
+  border-top: 1px solid var(--rail-line);
+  color: var(--rail-quiet);
   text-decoration: none;
+  transition: color 0.3s, border-color 0.3s;
 }
 
-.rail a:hover { color: var(--ink); }
+.rail a:focus-visible { outline-color: #ffffff; }
 
-.rail .on { border-top: 2px solid var(--yellow); color: var(--ink); }
+.rail a:hover, .rail a[aria-current] { color: var(--rail-ink); }
 
-.rail .on span { color: var(--yellow); }
+.rail a[aria-current] { border-top: 2px solid var(--rail-mark); }
 
-.light .rail .on { border-top-color: var(--frame); }
+.rail a[aria-current] span { color: var(--rail-mark); }
 
-.light .rail .on span { color: var(--link); }
+@media (prefers-reduced-motion: reduce) { .rail, .rail a { transition: none; } }
 
 .body { display: grid; gap: 2.75rem; min-width: 0; }
 
@@ -614,11 +707,25 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   box-shadow: 0 0 0 4px rgb(229 36 59 / 0.35);
 }
 
-/* Guide: the steps, as cards on a stack, the first one on top. */
-.deck { position: relative; min-height: 34rem; }
+/* Guide: the steps as a guide lays them out, in order and each readable, like cards dealt on a desk. A phone
+   swipes through them. */
+.deck { display: grid; gap: 1.5rem 2rem; }
+
+@media (min-width: 40rem) {
+  .deck { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-bottom: 1.25rem; }
+  .step:nth-child(odd) { rotate: -0.6deg; }
+  .step:nth-child(even) { rotate: 0.6deg; translate: 0 1.25rem; }
+}
+
+@media (width < 40rem) {
+  .deck { display: flex; gap: 1rem; overflow-x: auto; padding-block: 0.5rem 1.5rem; scroll-snap-type: x mandatory; }
+  .step { flex: 0 0 85%; scroll-snap-align: start; }
+  /* The scroller clips what spills past it: the wide shadow would show as a grey band. */
+  .deck .step { box-shadow: 0 8px 18px rgb(30 50 90 / 0.14); }
+}
 
 .step {
-  position: absolute;
+  position: relative;
   margin: 0;
   padding: 0.875rem;
   border-radius: 14px;
@@ -646,30 +753,12 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 .ring { position: absolute; border: 3px solid var(--ring); border-radius: 50%; }
 
-.s4 { right: 0; top: 0; width: 22rem; filter: blur(2px); opacity: 0.7; }
-
-.s3 { right: 4.5rem; top: 1.75rem; width: 23rem; filter: blur(1.5px); opacity: 0.8; }
-
-.s2 { right: 9.5rem; top: 3.5rem; width: 24rem; filter: blur(1px); opacity: 0.9; }
-
-.s1 { z-index: 3; left: 0; top: 7.5rem; width: min(32rem, 100%); rotate: -1.5deg; }
-
-.s2 { z-index: 2; }
-
-.s3 { z-index: 1; }
-
 /* Where each step was clicked; step 1's ring is in its picture. */
 .s2 .ring { left: 76.5%; top: 2.5%; width: 16%; height: 15%; }
 
 .s3 .ring { left: 80.5%; top: 7%; width: 12%; height: 15%; }
 
 .s4 .ring { left: 67.5%; top: 29%; width: 25%; height: 19%; }
-
-@media (max-width: 56rem) {
-  .deck { display: flex; flex-direction: column; gap: 1rem; min-height: 0; }
-  .step { position: static; width: auto; filter: none; opacity: 1; rotate: none; }
-  .s3, .s4 { display: none; }
-}
 
 .agents { justify-self: start; padding: 0.7rem 1rem; border-radius: 10px; background: #0e1424; color: #c9d2e0; font-size: 0.875rem; }
 
@@ -704,6 +793,17 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 }
 
 .moves p { color: var(--muted); }
+
+/* One column: each move a row, its scene small beside its words, so the three fit in a screen or so. */
+@media (width < 56rem) {
+  .moves { gap: 1.75rem; }
+  .moves li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: 1rem; align-content: start; }
+  .moves .scene { grid-row: span 2; }
+  .moves h3 { margin: 0 0 0.35rem; font-size: 1.0625rem; }
+  .moves p { font-size: 0.9375rem; }
+  .scene kbd { font-size: 0.6875rem; }
+  .scene .size { font-size: 0.625rem; }
+}
 
 .scene {
   --paper: #ffffff;
@@ -849,37 +949,36 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   88%, 100% { opacity: 1; transform: none; }
 }
 
-/* Everything it does: the logo's cross-stitch as the list mark. */
-.stitches { margin: 0; padding: 0; list-style: none; }
-
-.stitches li {
-  position: relative;
-  padding: 0.55rem 0 0.55rem 1.9rem;
-  border-top: 1px solid var(--line);
-  break-inside: avoid;
-}
-
-.stitches li::before {
-  content: "";
-  position: absolute;
-  left: 0.15rem;
-  top: 1rem;
-  width: 0.75rem;
-  height: 0.75rem;
-  background:
-    linear-gradient(45deg, transparent 40%, var(--frame) 40% 60%, transparent 60%),
-    linear-gradient(-45deg, transparent 40%, var(--frame) 40% 60%, transparent 60%);
-}
+/* Everything it does, in four groups, each item ticked: the logo's cross-stitch read as "not included" here. */
+.features { display: grid; gap: 2rem 4rem; }
 
 @media (min-width: 48rem) {
-  .stitches { columns: 2; column-gap: 4rem; }
+  .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.features h4 { margin: 0 0 0.5rem; color: var(--yellow); font: 500 0.875rem/1.4 var(--mono); letter-spacing: 0.04em; }
+
+.features ul { margin: 0; padding: 0; list-style: none; }
+
+.features li { position: relative; padding: 0.55rem 0 0.55rem 1.9rem; border-top: 1px solid var(--line); }
+
+.features li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.95rem;
+  width: 0.75rem;
+  height: 0.4rem;
+  border-left: 2px solid var(--frame);
+  border-bottom: 2px solid var(--frame);
+  rotate: -45deg;
 }
 
 .everything { display: grid; gap: 1.25rem; }
 
 .more { font-weight: 600; }
 
-/* The close: privacy, the Store, and a picture of the app at work. */
+/* The close: privacy on the left, the Store on the right, level with its last line. */
 .closing {
   /* Positioned, so it paints over the last chapter's pinned rail, as each chapter does over the one before. */
   position: relative;
@@ -896,6 +995,8 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 }
 
 .closing .text { display: grid; gap: 1.25rem; align-content: start; }
+
+.closing .get-it { align-self: end; }
 
 .closing .text p { color: var(--muted); }
 
@@ -1010,6 +1111,11 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   font-size: 0.9375rem;
 }
 
+/* On a wide screen it waits bottom right, clear of the hero's words and its Store button. */
+@media (min-width: 64rem) {
+  .consent:popover-open { inset: auto 1rem 1rem auto; width: min(28rem, calc(100% - 2rem)); }
+}
+
 .consent .button { padding: 0.7rem 1.2rem; font: inherit; font-weight: 600; cursor: pointer; }
 
 .foot .consent-open { justify-self: start; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; }
@@ -1045,6 +1151,7 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
   .hero-text > :nth-child(2) { animation-delay: 1.83s; }
   .hero-text > :nth-child(3) { animation-delay: 1.97s; }
   .hero-text > :nth-child(4) { animation-delay: 2.07s; }
+  .hero-text > :nth-child(5) { animation-delay: 2.15s; }
   .status, .hero.live .hint { animation: intro 0.8s 2.3s ease-out both; }
 }
 
