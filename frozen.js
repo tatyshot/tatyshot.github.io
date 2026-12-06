@@ -15,7 +15,7 @@ const ZONES = [
   [0.322, 0.714, 0.495, 0.922], [0.505, 0.714, 0.669, 0.922], [0.678, 0.714, 0.841, 0.922],
   [0.148, 0.074, 0.852, 0.585],
 ];
-const COPIED = document.documentElement.lang.startsWith('uk') ? 'Скопійовано' : 'Copied';
+const COPIED = { uk: 'Скопійовано', de: 'Kopiert', pl: 'Skopiowano' }[document.documentElement.lang.slice(0, 2)] ?? 'Copied';
 const CHECK = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>';
 
 if (hero && matchMedia('(pointer: fine)').matches) {

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopiowanie tekstu ze zrzutu ekranu, OCR offline | TaTyShot</title>
+<meta name="description" content="Skopiuj tekst z dowolnej części ekranu: komunikatu o błędzie, zdjęcia, klatki filmu. OCR offline po polsku, angielsku, niemiecku i ukraińsku. Za darmo.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://tatyshot.github.io/pl/copy-text-from-screenshot/">
+<link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/">
+<link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/">
+<link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/">
+<link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/copy-text-from-screenshot/">
+<link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/copy-text-from-screenshot/">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/pick.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="band">
+<header class="wrap bar">
+  <a class="brand" href="/pl/"><img src="/img/mark.svg" width="32" height="32" alt="">TaTyShot</a>
+  <nav class="nav" aria-label="Strona">
+    <a href="/pl/#start">Jak to działa</a>
+    <details class="pick drop">
+      <summary>Zastosowania<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+        <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+        <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+        <a href="/pl/copy-text-from-screenshot/" aria-current="page">Kopiowanie tekstu ze zrzutu ekranu</a>
+        <a href="/pl/screenshot-mcp-server/">Serwer MCP dla agentów AI</a>
+      </div>
+    </details>
+    <a href="/pl/help/">Pomoc</a>
+    <a href="/pl/changelog/">Co nowego</a>
+    <details class="pick drop menu">
+      <summary aria-label="Menu"><svg class="burger" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="langs">
+        <a href="/pl/#start">Jak to działa</a>
+        <a href="/pl/help/">Pomoc</a>
+        <a href="/pl/changelog/">Co nowego</a>
+        <p>Zastosowania</p>
+        <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+        <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+        <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+        <a href="/pl/copy-text-from-screenshot/" aria-current="page">Kopiowanie tekstu ze zrzutu ekranu</a>
+        <a href="/pl/screenshot-mcp-server/">Serwer MCP dla agentów AI</a>
+        <p>Język</p>
+        <a href="/copy-text-from-screenshot/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/copy-text-from-screenshot/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/copy-text-from-screenshot/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/copy-text-from-screenshot/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+    <details class="pick">
+      <summary class="lang" aria-label="Język: Polski"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>POL</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/copy-text-from-screenshot/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/copy-text-from-screenshot/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/copy-text-from-screenshot/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/copy-text-from-screenshot/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+  </nav>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Pobierz za darmo</a>
+</header>
+</div>
+<main id="main" class="wrap policy copy-text-from-screenshot">
+<h1>Skopiuj tekst ze zrzutu ekranu, offline</h1>
+<p class="lead">Komunikat o błędzie, którego nie da się zaznaczyć, zdjęcie ogłoszenia na czacie, slajd w wideorozmowie: naciśnij PRTSCR, zaznacz, a słowa są gotowe do wklejenia.</p>
+<h2>Jak skopiować tekst z ekranu</h2>
+<ol>
+  <li>Naciśnij PRTSCR: ekran zamarza.</li>
+  <li>Zaznacz tekst: kliknij okno lub jego część albo zaznacz obszar.</li>
+  <li>Naciśnij <kbd>Ctrl+Shift+C</kbd> albo kliknij prawym przyciskiem i wybierz „Kopiuj tekst”.</li>
+  <li>Wklej go, gdzie chcesz.</li>
+</ol>
+<figure><img src="/img/07-text-en-960.webp" srcset="/img/07-text-en-960.webp 960w, /img/07-text-en-1920.webp 1920w" sizes="(min-width: 46rem) 46rem, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Zdjęcie wydrukowanego ogłoszenia zaznaczone na czacie, wskaźnik na „Kopiuj tekst”."></figure>
+<h2>Na Twoim komputerze, bez internetu</h2>
+<p>Rozpoznawanie tekstu (OCR) działa na Twoim komputerze, bez internetu, i nic nie jest wysyłane. Czyta alfabet łaciński i cyrylicę, łącznie z polskimi znakami diakrytycznymi, po polsku, angielsku, niemiecku i ukraińsku, ze zrzutów i ze zdjęć.</p>
+<h2>Znajdź stary zrzut po słowie</h2>
+<p>Włącz historię w ustawieniach, a TaTyShot zachowa ostatnie 200 zrzutów, które znajdziesz po dowolnym słowie na nich. Jest wyłączona, dopóki jej nie włączysz.</p>
+<h2>Ze skryptu</h2>
+<p><code>tatyshot --shot --ocr</code> robi zrzut i wypisuje tekst, a agenci AI czytają ekran przez <code>read_text</code> <a href="/pl/screenshot-mcp-server/">serwera MCP</a>.</p>
+<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Pobierz ze sklepu Microsoft Store</a> <a class="button" href="/pl/">Zobacz, co potrafi</a></p>
+</main>
+<footer class="wrap foot">
+  <div class="signoff">
+    <p class="key">Naciśnij <span><kbd>PRTSCR</kbd>,</span> potem wklej.</p>
+    <p>Za darmo w <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Microsoft Store</a>, dla Windows 10&nbsp;i&nbsp;11.</p>
+  </div>
+  <nav aria-labelledby="foot-app-pl">
+    <p id="foot-app-pl">TaTyShot</p>
+    <a href="/pl/help/">Pomoc</a>
+    <a href="/pl/changelog/">Co nowego</a>
+    <a href="/pl/privacy/">Polityka prywatności</a>
+    <a href="/pl/licenses/">Licencje</a>
+    <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Zgłoś problem</a>
+  </nav>
+  <nav aria-labelledby="foot-uses-pl">
+    <p id="foot-uses-pl">Zastosowania</p>
+    <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+    <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+    <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+    <a href="/pl/copy-text-from-screenshot/" aria-current="page">Kopiowanie tekstu ze zrzutu ekranu</a>
+    <a href="/pl/screenshot-mcp-server/">Serwer MCP dla agentów AI</a>
+  </nav>
+  <div class="base">
+    <p><img src="/img/mark.svg" width="20" height="20" alt="">© 2026 Oleksa Pavliuk</p>
+    <details class="pick">
+      <summary class="lang" aria-label="Język: Polski"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>POL</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/copy-text-from-screenshot/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/copy-text-from-screenshot/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/copy-text-from-screenshot/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/copy-text-from-screenshot/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+  </div>
+</footer>
+</body>
+</html>

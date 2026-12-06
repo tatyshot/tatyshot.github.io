@@ -1099,38 +1099,6 @@ code { font-family: var(--mono); font-size: 0.9em; font-feature-settings: normal
 
 @media (prefers-reduced-motion: reduce) { .signoff kbd { transition: none; } }
 
-/* The analytics question, in the top layer (consent.js). Closed, or where popovers are unknown, it is not there.
-   Both answers look alike: declining must be as easy as allowing. */
-.consent { display: none; }
-
-.consent:popover-open {
-  display: grid;
-  gap: 1rem;
-  inset: auto auto 1rem 1rem;
-  width: min(34rem, calc(100% - 2rem));
-  margin: 0;
-  padding: 1.25rem;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--plate);
-  box-shadow: 0 12px 40px rgb(0 0 0 / 0.25);
-  color: var(--muted);
-  font-size: 0.9375rem;
-}
-
-/* On a wide screen it waits bottom right, clear of the hero's words and its Store button. */
-@media (min-width: 64rem) {
-  .consent:popover-open { inset: auto 1rem 1rem auto; width: min(28rem, calc(100% - 2rem)); }
-}
-
-.consent .button { padding: 0.7rem 1.2rem; font: inherit; font-weight: 600; cursor: pointer; }
-
-.foot .consent-open { justify-self: start; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; }
-
-.foot .consent-open:hover { color: var(--ink); text-decoration: underline; }
-
-.consent-open:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
-
 /* The boot: the live screen, dimmed, and its key; the press (66 % of 2.4 s) flashes, time stops (gl.js) and the overlay opens. */
 .boot { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: rgb(7 11 22 / 0.72); pointer-events: none; }
 

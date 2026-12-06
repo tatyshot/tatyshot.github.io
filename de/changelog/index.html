@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuerungen in TaTyShot</title>
+<meta name="description" content="Jede Version von TaTyShot: was neu ist, was besser funktioniert und was behoben wurde.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://tatyshot.github.io/de/changelog/">
+<link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/">
+<link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/">
+<link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/">
+<link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/changelog/">
+<link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/changelog/">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/pick.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="band">
+<header class="wrap bar">
+  <a class="brand" href="/de/"><img src="/img/mark.svg" width="32" height="32" alt="">TaTyShot</a>
+  <nav class="nav" aria-label="Website">
+    <a href="/de/#start">So funktioniert’s</a>
+    <details class="pick drop">
+      <summary>Anwendungsfälle<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/de/steps-recorder-alternative/">Alternative zur Schrittaufzeichnung</a>
+        <a href="/de/snipping-tool-alternative/">Snipping-Tool-Alternative</a>
+        <a href="/de/hide-private-data-in-screenshots/">Private Daten in Screenshots verbergen</a>
+        <a href="/de/copy-text-from-screenshot/">Text aus Screenshots kopieren</a>
+        <a href="/de/screenshot-mcp-server/">MCP-Server für KI-Agenten</a>
+      </div>
+    </details>
+    <a href="/de/help/">Hilfe</a>
+    <a href="/de/changelog/" aria-current="page">Neuerungen</a>
+    <details class="pick drop menu">
+      <summary aria-label="Menü"><svg class="burger" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="langs">
+        <a href="/de/#start">So funktioniert’s</a>
+        <a href="/de/help/">Hilfe</a>
+        <a href="/de/changelog/" aria-current="page">Neuerungen</a>
+        <p>Anwendungsfälle</p>
+        <a href="/de/steps-recorder-alternative/">Alternative zur Schrittaufzeichnung</a>
+        <a href="/de/snipping-tool-alternative/">Snipping-Tool-Alternative</a>
+        <a href="/de/hide-private-data-in-screenshots/">Private Daten in Screenshots verbergen</a>
+        <a href="/de/copy-text-from-screenshot/">Text aus Screenshots kopieren</a>
+        <a href="/de/screenshot-mcp-server/">MCP-Server für KI-Agenten</a>
+        <p>Sprache</p>
+        <a href="/changelog/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/changelog/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/changelog/" hreflang="de" lang="de" aria-current="true"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/changelog/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+    <details class="pick">
+      <summary class="lang" aria-label="Sprache: Deutsch"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>DEU</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/changelog/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/changelog/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/changelog/" hreflang="de" lang="de" aria-current="true"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/changelog/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+  </nav>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-de">Kostenlos herunterladen</a>
+</header>
+</div>
+<main id="main" class="wrap policy changelog">
+<h1>Neuerungen in TaTyShot</h1>
+<p class="lead">Die Einträge stehen auf Englisch.</p>
+<h2 id="v0-66-0">0.66.0</h2>
+<p class="date"><time datetime="2026-12-05">5. Dezember 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Pointing at a screenshot, the lit part glides to the next one instead of jumping; the bars’ buttons, their rows, the palette, the sizes and the menu ease in. Tooltips wait half a second before they show, then follow the pointer along a bar at once; on pinned screenshots too. With Windows’ animation effects off, nothing glides or fades.</li>
+  <li>The site’s footer ends on the key the page opens with: “Press PrtSc, then paste”, with the Store link, Help, What’s new and the pages for each use in two columns. The Send chapter names where a copied screenshot pastes: Telegram, Slack, Discord, Teams.</li>
+  <li>The site’s language switch is a globe button in the bar that lists every language in its own name, ready for more than two; the footer lists them too.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>The site’s home page no longer stalls for seconds on a PC without a graphics card: there it shows its pictures without the WebGL motion. The selection’s size labels on the site are easier to read.</li>
+</ul>
+<h2 id="v0-65-0">0.65.0</h2>
+<p class="date"><time datetime="2026-12-05">5. Dezember 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>In Ukrainian, the hint on a fresh screenshot says «Екран зупинено» rather than «заморожений»: the screen stops, it doesn’t freeze over.</li>
+</ul>
+<h2 id="v0-64-0">0.64.0</h2>
+<p class="date"><time datetime="2026-12-04">4. Dezember 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>The tray menu has Hide icon: the icon goes, also after a restart, and the hotkey keeps working. Starting ТаТиШот again from the Start menu brings the icon back and opens settings.</li>
+</ul>
+<h2 id="v0-63-0">0.63.0</h2>
+<p class="date"><time datetime="2026-12-03">3. Dezember 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>Pointing at a window now lights the smallest part of it under the pointer: a web page without the browser's bars, a panel, a card, a button, a field. The mouse wheel goes to a bigger or smaller part, up to the whole window and the monitor, and a click takes the one lit. Its size shows beside the pointer.</li>
+  <li>Parts are found in the picture itself too, so it works in games, videos, virtual machines and remote desktops, and in apps that describe nothing to Windows.</li>
+  <li>Settings › Capture has Snap to parts of windows, on by default: off, a click takes whole windows only. The tour shows the parts, and Help says how they work.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>With more than one monitor, a click on the empty desktop selects that monitor instead of all of them.</li>
+  <li>One notch of the mouse wheel is one step of a tool's size at any display scale; at 200 % it could take two.</li>
+</ul>
+<h2 id="v0-62-0">0.62.0</h2>
+<p class="date"><time datetime="2026-12-03">3. Dezember 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The hint shown when a capture starts is now centred, with the shortcuts on a row of their own, and it sits at the top of the monitor in use instead of across the gap between two monitors.</li>
+  <li>The tray menu has Record a video, which freezes the screen ready to record, and Open last screenshot. Record a video and Record a guide have icons of their own.</li>
+  <li>While a video or a guide records, the tray menu's first item is Stop recording.</li>
+  <li>Close all pinned screenshots shows in the tray menu only while something is pinned, and Rate ТаТиШот is no longer in it (Settings still has it).</li>
+</ul>
+<h2 id="v0-61-0">0.61.0</h2>
+<p class="date"><time datetime="2026-12-01">1. Dezember 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>A video recording that hits an error partway, such as a graphics driver reset or a monitor unplugged, keeps everything recorded up to that point instead of being deleted.</li>
+  <li>Hide private data now also hides secret keys that contain a slash, such as AWS secret access keys and Azure storage keys.</li>
+  <li>A guide recorded by an AI agent no longer stalls and fills memory after a few dozen steps.</li>
+  <li>A guide step that Hide private data cannot read is left out on its own; it no longer costs the whole guide.</li>
+  <li>Locking the PC while recording a guide no longer turns every letter typed afterwards into a &quot;Press Win+…&quot; step.</li>
+  <li>The pictures of a guide that crashed or was ended are removed from the temporary folder after a week.</li>
+  <li>Open on a screenshot in the history opens that screenshot.</li>
+  <li>Esc pressed while a capture is still saving no longer shows an error for a save that worked, and no longer loses its history entry.</li>
+  <li>Hiding a word everywhere with Ctrl+click no longer puts boxes into a new selection made while the text was being read.</li>
+  <li>If the guide's panel cannot open, the hotkey and the tray icon keep working.</li>
+  <li>Save As no longer replaces an existing file without asking when it adds the extension to the name you typed.</li>
+  <li>Shrinking a selection to almost nothing puts it back as it was, with its marks, instead of hiding them.</li>
+  <li>Closing the guide editor after deleting every step saves nothing.</li>
+  <li>Marks drawn while recording a video keep reaching it after one fails to send.</li>
+</ul>
+<h2 id="v0-60-0">0.60.0</h2>
+<p class="date"><time datetime="2026-11-30">30. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The copy from the Microsoft Store has Rate ТаТиШот in its tray menu and in Settings, and after 15 copies and saves it asks for a rating once, in the Store's own dialog, when you next open Settings or Help. Never right after a copy.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>With nothing selected, Copy, Save, Email, Pin and the keys for them take the window lit under the pointer, as it shows, not the whole screen.</li>
+</ul>
+<h2 id="v0-58-0">0.58.0</h2>
+<p class="date"><time datetime="2026-11-29">29. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The welcome tour has a step of its own for guides: how to start one, what becomes a step, the panel, the editor and the shield.</li>
+  <li>Help starts with Take the tour, which moved there from the Settings header (the Welcome dialog on first launch still offers it), and a row of links to its sections. Video has a card of its own, and the cards pack into two columns without gaps.</li>
+</ul>
+<h2 id="v0-57-0">0.57.0</h2>
+<p class="date"><time datetime="2026-11-28">28. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>Step-by-step guides, as Scribe makes them: choose Record a guide in the tray menu (or press Ctrl+G on a frozen screen) and do the task in any window. Every click becomes a numbered step with a picture of the window you clicked, the spot ringed, and a line naming what you clicked, such as &quot;Click the Save button&quot;. A run of typing is one step, without what you typed, and shortcuts are steps too. A small panel counts the steps and pauses, deletes the last one or stops. Then an editor shows every step to rewrite, move or delete, and saves the guide to your folder as one web page or as Markdown with pictures. Private data is hidden in it unless you turn that off.</li>
+  <li>AI agents can record a guide of what they do, through four new MCP tools: start_guide, guide_step, guide_note and finish_guide.</li>
+</ul>
+<h2 id="v0-56-0">0.56.0</h2>
+<p class="date"><time datetime="2026-11-27">27. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Dragging a pin's frame or corner now resizes the whole picture and keeps its shape; hold Ctrl while dragging to crop it, as before.</li>
+  <li>After copying text or using Save As, the app gives most of that memory back to Windows: after a busy session it holds about 27 MB instead of 37.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>A quick drag that starts on a pin's edge grabs that edge, instead of doing nothing.</li>
+</ul>
+<h2 id="v0-55-0">0.55.0</h2>
+<p class="date"><time datetime="2026-11-26">26. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>With the shield on, moving or resizing a selection reads it once more, not once per move, so its answer comes sooner and the CPU does less.</li>
+  <li>A video uses next to no CPU while the recorded area holds still, even when something moves elsewhere on the screen.</li>
+  <li>Copy, save and pin with the history on, and saves as WebP, read the selection once; the capture hands the frozen screen to the overlay without copying it.</li>
+  <li>For AI agents and <code>--shot --ocr</code>, reading text with private data hidden takes one text recognition instead of two.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>A crash of the capture window's web view no longer leaves captures doing nothing until a restart: the next capture builds it again.</li>
+  <li>A capture window whose start-up fails still answers captures, and a remembered tool that no longer exists is ignored.</li>
+  <li>A recording that does not finish after Stop ends at a second Stop 15 s later, so captures work again.</li>
+  <li>The Share sheet opens on Windows 10.</li>
+  <li>Holding Ctrl+C on a pinned screenshot copies it once.</li>
+  <li>Closing a pin while its right-click menu is open no longer risks a crash.</li>
+  <li>Dragging a toolbar or a text box handle that Windows cancels leaves nothing behind for the next drag.</li>
+</ul>
+<ul>
+  <li>For AI agents, the newest screenshot and the lines found in the history now hide private data too, as every other capture does, unless the agent asks otherwise.</li>
+  <li><code>--last</code> finds a screenshot saved as <code>.jpeg</code> or with a name in capitals.</li>
+  <li>A history search typed quickly no longer shows the results of an earlier word.</li>
+</ul>
+<h2 id="v0-54-0">0.54.0</h2>
+<p class="date"><time datetime="2026-11-26">26. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>A capture shows the frozen screen at once, even after a long idle; the bars follow as soon as they are ready.</li>
+  <li>The tray icon captures on the press, and pointing at it gets the capture ready.</li>
+  <li>The capture window stays loaded, so every capture opens at once; Settings › General › Free memory when idle unloads it after 30 minutes unused, as it was unloaded after 5 before.</li>
+  <li>Two pinned screenshots at most: a third closes the oldest.</li>
+  <li>The window under the pointer is framed as a selection is, with the dashed line and handles.</li>
+  <li>Photo's bottom bar drops the Record button: the Photo and Video buttons at its start switch modes, and Ctrl+R still records.</li>
+</ul>
+<h2 id="v0-53-0">0.53.0</h2>
+<p class="date"><time datetime="2026-11-16">16. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The save notice's icon is a plain open folder.</li>
+</ul>
+<h2 id="v0-52-0">0.52.0</h2>
+<p class="date"><time datetime="2026-11-15">15. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The notice after a save stays as long as Windows keeps its own notifications, 5 seconds by default, and is a link: click the file's name to see it in its folder.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>In the Microsoft Store copy, the tray's Check for updates opened the Documents folder instead of ТаТиШот's page in the Store.</li>
+</ul>
+<h2 id="v0-51-0">0.51.0</h2>
+<p class="date"><time datetime="2026-11-15">15. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>After an update, ТаТиШот says once which version it now runs, in a small notice at the bottom of the screen. The Microsoft Store updates it in the background, so this is how you know.</li>
+</ul>
+<h2 id="v0-50-0">0.50.0</h2>
+<p class="date"><time datetime="2026-11-15">15. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The Microsoft Store copy's tray menu has Check for updates too: it opens ТаТиШот's page in the Store, which shows Update when one is out. The Store still updates the app on its own, on its own schedule.</li>
+</ul>
+<h2 id="v0-49-0">0.49.0</h2>
+<p class="date"><time datetime="2026-11-15">15. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>While a video records, Pause sits in the bottom bar beside the time, and turns into Resume. The panel under the area is gone: it covered the bar's Clear marks, Undo, Redo and Stop, and showed the time and Stop a second time.</li>
+</ul>
+<h2 id="v0-48-0">0.48.0</h2>
+<p class="date"><time datetime="2026-11-15">15. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>While a video records, a panel under the area shows the time recorded and has Pause and Stop. Paused time is left out of the video.</li>
+  <li>The bottom bar switches between Photo and Video. Video keeps Record and the tools a live picture can take; every capture opens in Photo.</li>
+  <li>While a video records, the pen, marker, lines, shapes, arrow, measures and text still draw on the area, and what you draw is in the video, until you undo it or press Clear marks. The pointer hands the mouse back to the app being recorded. In Video the bar's Record is a red dot with the time beside it, which turns into Stop while it records.</li>
+  <li>The colour button is a palette over a stripe of the colour, no longer a dot like Record.</li>
+  <li>Settings › Video quality: High, Balanced (the new default, about a third smaller) or Small, which records at the screen's 100 % size and at most 15 pictures a second: on a 150 % screen a fifth of High's size.</li>
+</ul>
+<h2 id="v0-46-0">0.46.0</h2>
+<p class="date"><time datetime="2026-11-13">13. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Help explains Hide private data, the history, and the command line and MCP server for scripts and AI agents.</li>
+</ul>
+<h2 id="v0-44-0">0.44.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li><code>tatyshot --help</code>, and every other command, typed in a terminal now answers in that terminal. Until now only a script or an agent reading its output got an answer.</li>
+</ul>
+<h2 id="v0-43-0">0.43.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>In the Microsoft Store copy, a recording no longer has Windows' yellow border round the whole screen. Before the first one, Windows asks whether ТаТиШот may turn that border off: say Yes.</li>
+</ul>
+<h2 id="v0-42-0">0.42.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>With History on, the text-reading models are dropped after the history reads a capture, as they are when the overlay closes.</li>
+</ul>
+<h2 id="v0-41-0">0.41.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>Print Screen taken back from the Snipping Tool works in the Store copy too: it is registered again when the person comes back (Settings opened or back in front, a tray capture), as a package is never told of the registry change the watcher waited for; the VM turns it off and clicks back on Settings, in the installer's copy and the package</li>
+</ul>
+<h2 id="v0-40-0">0.40.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>Once Print Screen is taken back from the Snipping Tool in Windows' settings, it captures with ТаТиШот as soon as you are back in ТаТиШот's Settings or capture from the tray; it used to need ТаТиШот restarted.</li>
+</ul>
+<h2 id="v0-39-0">0.39.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>On a new Windows 11, Print Screen opens the Snipping Tool instead of ТаТиШот, and Settings did not say so. It now does, with the link to turn that off in Windows, or a recorder for another key.</li>
+</ul>
+<h2 id="v0-38-0">0.38.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>The Microsoft Store copy puts <code>tatyshot.exe</code> on the PATH, so its command line and its MCP server for AI agents can be reached: <code>claude mcp add tatyshot -- tatyshot.exe --mcp</code>.</li>
+</ul>
+<h2 id="v0-37-0">0.37.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>Without a network, an update check no longer starts on every capture: a failed one is tried again at most once an hour, and Check for updates answers within 15 seconds.</li>
+  <li>A screenshot taken with ТаТиШот's own Settings in front, or the Start menu or search, is named <code>TaTyShot_…</code>, not after them.</li>
+</ul>
+<h2 id="v0-36-0">0.36.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>Copy text now reads Ukrainian as well as English, offline, small UI text included: the text-reading models come with the app.</li>
+  <li>Hide private data, a live shield: Ctrl+H, or the shield in the side bar, turns it on and off. While it is on, emails, phone and card numbers, IBANs, API keys and tokens, faces and the words you always hide stay hidden as you move the selection, and in everything you copy, save or pin. Settings chooses what counts as private and whether the shield starts on. Ctrl+click a word with the Erase tool to hide it everywhere at once.</li>
+  <li>Ask AI about a selection: Explain, Fix this error, Translate, Extract as Markdown, Describe, or your own question. It works with Claude, OpenAI, Gemini, OpenRouter, a local Ollama or any OpenAI-compatible service, with your own API key, which Windows keeps in Credential Manager. The answer streams into its own window. What is hidden on screen stays hidden from the AI.</li>
+  <li>A searchable history, off until you turn it on in Settings: your last 200 screenshots with the text in them, found by a word they show. It stays on this computer.</li>
+  <li>A command line for scripts and AI agents: <code>TaTyShot.exe --shot</code> captures the screen, an area, a monitor or a window, <code>--ocr</code> prints the text, <code>--select</code> lets you pick the area and hands back the file, <code>--last</code> names the newest screenshot, and <code>--redact</code> hides private data. <code>--help</code> lists them.</li>
+  <li>An MCP server for AI agents: <code>TaTyShot.exe --mcp</code> gives Claude Code, Cursor and others tools to capture the screen, a window or an area, to ask you to select one, to read text, and to find your last or a kept screenshot.</li>
+</ul>
+<h2 id="v0-35-0">0.35.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>Email on a PC with no mail program goes straight to the Share sheet. Before, Windows first showed its own &quot;There is no email program associated&quot; error and waited for a click.</li>
+</ul>
+<h2 id="v0-34-0">0.34.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>The crosshair over the frozen screen shows on any background. Windows' own one all but vanished on a light grey window once the screen was dimmed.</li>
+</ul>
+<h2 id="v0-33-0">0.33.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>With the text-reading models installed (local Pro builds), reading text a while after the last read could close the app and every pinned screenshot. It no longer does.</li>
+</ul>
+<h2 id="v0-32-0">0.32.0</h2>
+<p class="date"><time datetime="2026-11-12">12. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>A recording no longer stalls when the screen moves again after a still stretch, and it stops at once however long the screen was still. A still screen now costs no processor time.</li>
+</ul>
+<h2 id="v0-31-0">0.31.0</h2>
+<p class="date"><time datetime="2026-11-11">11. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>Record a video: the new button in the bottom bar, or Ctrl+R, records the selected area, or the whole screen, to an MP4 in your folder. A red frame marks the area and is not in the video. Press your hotkey again or click the tray icon to stop. No sound yet. The files are small: about 0.3 MB a minute for a window-sized area while little moves, 5–7 MB a minute while text scrolls.</li>
+  <li>Mouse clicks show in a recording as a ring that fades, yellow for the left button and blue for the right. A switch in Settings turns it off.</li>
+</ul>
+<h2 id="v0-30-0">0.30.0</h2>
+<p class="date"><time datetime="2026-11-11">11. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>Copy text: Ctrl+Shift+C, or the button beside Copy, puts the text in the selection on the clipboard. Tables stay tables: columns line up, so the text pastes into Excel or Sheets as rows and columns. A pinned screenshot's menu has Copy text too. It reads with Windows' own text recognition, in the languages Windows has it for.</li>
+</ul>
+<h2 id="v0-29-0">0.29.0</h2>
+<p class="date"><time datetime="2026-11-11">11. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>Click a window to select it. The window under the pointer lights up, a drag still selects any area, and Alt+click starts a corner-to-corner selection.</li>
+</ul>
+<h2 id="v0-27-0">0.27.0</h2>
+<p class="date"><time datetime="2026-11-11">11. November 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>A tool's name no longer covers its own button when its row of tools has no room beside it for the name.</li>
+</ul>
+<h2 id="v0-26-0">0.26.0</h2>
+<p class="date"><time datetime="2026-11-04">4. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The notice after a copy or save now leaves after 1.5 seconds instead of 5, and a new setting turns it off.</li>
+</ul>
+<h2 id="v0-24-0">0.24.0</h2>
+<p class="date"><time datetime="2026-11-03">3. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Lines separate the side bar's groups, as they do on the bottom bar.</li>
+  <li>The selection and its bars read as one window: the bars sit close against it in its blue, and the bottom bar runs its whole width and shows its size. While you drag out a selection, the size rides beside the pointer.</li>
+  <li>Each bar is one piece with its handle, and Close is now the last button on the bottom bar.</li>
+  <li>A new set of colours, built from the logo's gold, blues and ink.</li>
+</ul>
+<h2 id="v0-23-0">0.23.0</h2>
+<p class="date"><time datetime="2026-11-02">2. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Tools of a kind now share a button, so the side bar goes from 11 buttons to 8: Pen, Marker and Line; Rectangle and Ellipse; Ruler and Angle; Pixelate and Erase. A button shows the tool you used last, so one click picks it, and hovering over it opens the others.</li>
+  <li>The side bar starts with Select, then Pen, Rectangle, Arrow and Text, then everything else.</li>
+  <li>Every tool and action names itself in a tooltip the moment you hover over it, on pins too.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>&quot;Remember the last tool, colour and sizes&quot; now survives a restart and the overlay's release after 5 idle minutes.</li>
+</ul>
+<h2 id="v0-22-0">0.22.0</h2>
+<p class="date"><time datetime="2026-11-02">2. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The installer is 43 % smaller, 1.8 MB, and the app 58 % smaller, 5.6 MB.</li>
+</ul>
+<h2 id="v0-21-0">0.21.0</h2>
+<p class="date"><time datetime="2026-11-02">2. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The side and bottom bars move independently: dragging one no longer moves the other.</li>
+</ul>
+<h2 id="v0-20-0">0.20.0</h2>
+<p class="date"><time datetime="2026-11-02">2. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>On every capture, the side bar starts at the right centre of the screen you are using, and the bottom bar along its bottom.</li>
+  <li>Copy, Save, Send, Pin, Undo and Redo are one bar. Drag either bar by its three-dot handle, and the other follows once they are far apart and steps out of its way.</li>
+  <li>The bars stick to the selection's edges: they snap to them when dragged near, and go back to them when the selection changes.</li>
+  <li>The side bar is easier to scan: Arrow, Rectangle, Ellipse and Line come first, then Text, Pen and Marker, then Ruler and Angle, Pixelate and Erase, and Colour, with gaps between the clusters.</li>
+</ul>
+<h2 id="v0-19-0">0.19.0</h2>
+<p class="date"><time datetime="2026-11-01">1. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>A Select tool: click a mark already drawn to move, resize, rotate, recolour or delete it. Pixelate and Erase resize but do not rotate; Ruler and Angle only move and delete.</li>
+  <li>Text blocks: drag one out and its words wrap. Text can be rotated and resized.</li>
+  <li>The mouse wheel, or [ and ], change the size, even mid-drag, with a tag beside the pointer; the picked tool shows its size.</li>
+</ul>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The toolbars are there as soon as the overlay opens, and can be dragged anywhere. With nothing selected, a tool draws on the whole screen, and Copy, Save, Email and Pin take all of it.</li>
+  <li>A new look in the logo's blue and gold, with crisper toolbars.</li>
+  <li>A new tool order. Ruler and Angle share a button, and so do Pixelate and Erase (Redact is now called Erase). A corner triangle marks a tool with more to it.</li>
+  <li>Sizes open in a compact strip, on a right-click or a long press.</li>
+  <li>Copy, Save, Send and Pin sit at the selection's bottom left, Undo and Redo at its bottom right.</li>
+  <li>Undo and Redo are greyed out when there is nothing to take back, and now cover moves, resizes and deletes too.</li>
+</ul>
+<h2 id="v0-18-1">0.18.1</h2>
+<p class="date"><time datetime="2026-11-01">1. November 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Settings and Help are tabs of one window, so each is a click away from the other.</li>
+  <li>Help shows each tool and action with its own toolbar icon.</li>
+</ul>
+<h2 id="v0-18-0">0.18.0</h2>
+<p class="date"><time datetime="2026-11-01">1. November 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>A Help window, from the tray menu: how to capture, mark up, send and pin, with every shortcut.</li>
+</ul>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Updates install themselves when ТаТиШот starts. One found later still waits in the tray menu, so a capture is never interrupted.</li>
+  <li>Settings is wider than tall, its sections side by side.</li>
+</ul>
+<h2 id="v0-17-0">0.17.0</h2>
+<p class="date"><time datetime="2026-10-31">31. Oktober 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>A Microsoft Store edition. It updates through the Store, and whether it starts with Windows follows Windows' own Startup apps page, which its settings explain when you turned it off there.</li>
+  <li>An ellipse tool. Shift draws a circle (a square with the rectangle), and Ctrl or Alt draws from the centre; with the line and arrow, Shift keeps to 15° steps.</li>
+  <li>A ruler: drag between two points for a measuring line with its length in pixels, saved with the screenshot. Shift keeps it to 15° steps.</li>
+  <li>An angle tool: drag out one arm from the corner, release, then click to place the other. It draws both arms with an arc and the angle in degrees; Shift keeps each arm to 15° steps.</li>
+  <li>Right-click opens a menu: undo, redo, copy, save, save as, email, pin, select all and close.</li>
+  <li>Redo (Ctrl+Y or Ctrl+Shift+Z) puts back what Undo took away, until you draw something new.</li>
+</ul>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Without the Microsoft Edge WebView2 Runtime, ТаТиШот now says what is missing and where to get it, instead of not starting.</li>
+  <li>Clearer toolbar icons, from Tabler Icons.</li>
+  <li>Pixelate and redact outline the area while you draw it, so it shows even where redact matches its surroundings; the saved picture has no outline.</li>
+  <li>Right-click a tool for its sizes, beside it: five for each tool, previewed. Picking a size picks the tool too, and each tool keeps its own.</li>
+  <li>After five minutes in the tray, ТаТиШот lets go of its WebView2 processes, so it idles in under 10 MB instead of about 120 MB. The first capture after that takes about half a second to appear; the screen is still frozen the moment you press the key.</li>
+  <li>A redrawn, transparent icon in the tray icon's style: bold blue brackets and a yellow plane, with cross-stitch, rhombus corners and speed lines where there is room for them. It stays sharp where Windows draws it small, and the Store edition carries every size Windows asks for, 125 % displays included.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>Two screenshots saved in the same second no longer overwrite each other: the second gets <code>_2</code> in its name.</li>
+  <li>Emailed screenshots waiting in the temp folder are cleaned up after a day even when the app has not been restarted since.</li>
+  <li>Save As keeps a name with dots in it (<code>report.v2.png</code>, not <code>report.png</code>).</li>
+  <li>A tour cut short by a reboot no longer replays on the next capture.</li>
+  <li>A failed update download keeps the tray's &quot;Install update&quot; item working for a retry.</li>
+</ul>
+<h2 id="v0-16-0">0.16.0</h2>
+<p class="date"><time datetime="2026-10-30">30. Oktober 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>A small notice confirms every copy and save at the bottom of the screen, and names the saved file. A pinned screenshot's Copy and Save show it too. It leaves on its own after Windows' &quot;Dismiss notifications after&quot; time, and clicks pass through it.</li>
+</ul>
+<h2 id="v0-15-0">0.15.0</h2>
+<p class="date"><time datetime="2026-10-29">29. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Slimmer toolbars. Colours sit behind one button that opens the palette, so the side bar is a single column. Close moved to the top of the side bar, in red. Undo sits on its own below it and appears once there is something to undo.</li>
+  <li>A pinned screenshot's − + ✕ buttons match the toolbars: dark and rounded, they light up under the pointer, and ✕ is red and set apart.</li>
+  <li>The bottom bar reads Copy, Save, Email, with Pin on its own beside them. Save and Pin have clearer icons.</li>
+  <li>The Share button is gone: copy and paste does the same. Email still offers the Share sheet when there is no desktop mail client.</li>
+</ul>
+<h2 id="v0-14-1">0.14.1</h2>
+<p class="date"><time datetime="2026-10-29">29. Oktober 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>A pinned screenshot no longer blinks while you resize or zoom it.</li>
+</ul>
+<h2 id="v0-14-0">0.14.0</h2>
+<p class="date"><time datetime="2026-10-29">29. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>A new icon in Ukrainian blue and yellow, its selection frame cross-stitched like a vyshyvanka.</li>
+</ul>
+<h2 id="v0-13-0">0.13.0</h2>
+<p class="date"><time datetime="2026-10-28">28. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>You can now select an area without dragging: click one corner, then click the opposite one. Line, arrow, rectangle, pixelate and redact work the same way.</li>
+  <li>You can also select from the keyboard. Ctrl+A selects the whole screen, the arrow keys move the selection, Ctrl+arrows resize it, and Shift makes each step bigger.</li>
+  <li>The tray menu has Open folder, which opens the folder your screenshots are saved to.</li>
+  <li>Pressing Enter on a focused toolbar button now presses that button instead of copying.</li>
+  <li>The colour swatches are larger and easier to hit, and every toolbar button stays visible with a Windows contrast theme on.</li>
+  <li>Settings zooms with Ctrl+wheel or Ctrl+=. Tab no longer gets stuck while recording a hotkey, and a focused control no longer hides under the Updates section.</li>
+  <li>Messages stay on screen as long as Windows' &quot;Dismiss notifications after&quot; setting asks.</li>
+  <li>The light theme's accent button is easier to read, and screen readers now hear the line width and the text box's name.</li>
+</ul>
+<h2 id="v0-12-0">0.12.0</h2>
+<p class="date"><time datetime="2026-10-28">28. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>ТаТиШот looks for updates again after a day of running, not only when Windows starts, and the next screenshot says when one is ready instead of leaving it in the tray menu.</li>
+  <li>Settings keeps the Updates section in view at the bottom of the window, instead of below the fold.</li>
+</ul>
+<h2 id="v0-11-0">0.11.0</h2>
+<p class="date"><time datetime="2026-10-28">28. Oktober 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>Save and Ctrl+S write straight to the folder in Settings, with no dialog; Ctrl+Shift+S still asks where.</li>
+</ul>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>Saved screenshots are named after the app captured, <code>Google Chrome_2026-10-28_15-04-05.png</code>, and <code>TaTyShot_…</code> for the desktop.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>With several monitors, the tour's card stays on the primary screen instead of running off its edge.</li>
+</ul>
+<h2 id="v0-10-0">0.10.0</h2>
+<p class="date"><time datetime="2026-10-28">28. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>While the tour shows Pin, every side-bar button and Pin show their name and shortcut in a tooltip of their own, the bars keeping their size, and the bottom bar's caption says what each of its buttons does.</li>
+  <li>The tour gives the pin two steps of its own: picture in picture, then the tour moves the pin, crops it by its frame and zooms it, pointing at − + ✕ and the right-click menu as it goes.</li>
+  <li>Each tour caption is one short sentence. The side bar's step tries each tool in turn on the picture, and the bottom bar's step presses its buttons one by one without acting; both list what each does. A replay button plays the current step again, and a previous-step button goes back one, except over the tour's own capture.</li>
+  <li>You can move, crop and zoom the tour's pin, and the tour carries on from where you left it; only closing it waits for the tour to end.</li>
+</ul>
+<h2 id="v0-9-0">0.9.0</h2>
+<p class="date"><time datetime="2026-10-28">28. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>A pinned screenshot has a dashed frame with resize nodes, and the selection captured inside it is a plain line, so only the pin itself looks editable.</li>
+  <li>Pins get zoom out, zoom in and close buttons outside their top-right corner, with tooltips, and a new pin shows how to move, crop and zoom it in a bar atop its screen, like the overlay's hint.</li>
+</ul>
+<h2 id="v0-7-0">0.7.0</h2>
+<p class="date"><time datetime="2026-10-28">28. Oktober 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>Alt+F4 on the overlay now does what Esc does: it cancels typed text or a drag, otherwise it closes, so no frame stays in memory and a running tour ends cleanly.</li>
+  <li>Choosing a Share target no longer closes a capture taken while the sheet was open.</li>
+  <li>When the Share sheet cannot open, the overlay stays on top and Esc still closes it.</li>
+  <li>Copy, Save and Pin wait for the mouse button to be released, so they never take a selection that is still being dragged.</li>
+</ul>
+<h2 id="v0-6-0">0.6.0</h2>
+<p class="date"><time datetime="2026-10-27">27. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>The first-launch tour plays itself on your own screen: it selects, draws, pixelates and redacts, captures its own capture and floats a pin, while you only press Next or Cancel. Each caption sits beside what it describes, Finish closes everything the tour opened, and Settings → Take the tour plays it again.</li>
+  <li>Pin sits in the bottom bar next to Copy, with a pushpin instead of +.</li>
+  <li>Pencil, line, arrow and rectangle start thin (2 px), a thin arrow still gets a clear head, and the marker draws a slimmer band. The line tool's icon shows its end points, and Pixelate's is a mosaic.</li>
+</ul>
+<h2 id="v0-5-0">0.5.0</h2>
+<p class="date"><time datetime="2026-10-27">27. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>A new install goes to <code>%LOCALAPPDATA%\TaTyShot</code>, a Latin folder name; the app keeps its Cyrillic name everywhere it is shown. An existing install stays in its folder.</li>
+</ul>
+<h2 id="v0-4-0">0.4.0</h2>
+<p class="date"><time datetime="2026-10-27">27. Oktober 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>A hotkey without Ctrl, Alt, Shift or Win is refused unless it is a key nothing types (Print Screen, Pause, Scroll Lock, F1–F24), so it cannot take a letter or Space from every app.</li>
+  <li>With &quot;also save every copy&quot; on and PNG chosen, a copy encodes its PNG once instead of twice.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>A capture taken while an email or the save dialog is open responds at once, and closing that window no longer closes the new capture.</li>
+  <li>Shared and emailed WebP files in the temp folder are cleaned up after a day, like PNG and JPEG.</li>
+  <li>When the auto-save file cannot be written, the message says the copy worked and the file did not.</li>
+</ul>
+<h2 id="v0-3-0">0.3.0</h2>
+<p class="date"><time datetime="2026-10-27">27. Oktober 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>A short, skippable tour on first launch: your hotkey, then a coached first capture.</li>
+</ul>
+<h3>Verbesserungen</h3>
+<ul>
+  <li>A pin keeps the whole screen as you saw it and opens with the toolbars in view, so it shows the tool and colour you picked: drag its border to show more or less of it. Copy and Save take what it shows. Turn off Settings → Capture → Keep the toolbars in pinned screenshots for a clean image.</li>
+</ul>
+<h2 id="v0-2-0">0.2.0</h2>
+<p class="date"><time datetime="2026-10-27">27. Oktober 2026</time></p>
+<h3>Neu</h3>
+<ul>
+  <li>Press Print Screen (or your own hotkey) or click the tray icon to freeze every monitor and select an area.</li>
+  <li>Annotate a selection with pen, line, arrow, rectangle, marker and text, in eight colours and three widths.</li>
+  <li>Pixelate hides text for good; Redact removes an area by filling it with the colour around it.</li>
+  <li>Press the hotkey again while selecting to capture the overlay itself, pointer included: a screenshot of taking one.</li>
+  <li>Pin a selection to the screen with + (Ctrl+T): it floats on top where it was captured, as many pins as you like. Drag to move, scroll to zoom, right-click to copy, save or close.</li>
+  <li>Copy to the clipboard, save as PNG, share to any installed app through the Windows Share sheet, or email it.</li>
+  <li>Settings for the hotkey, save folder, language (Ukrainian and English) and updates.</li>
+  <li>Start with Windows (on by default), include the mouse pointer, save as PNG, JPEG or WebP, also save every copy, and remember the last tool and colour.</li>
+  <li>In-app updates from the tray menu.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+  <li>Esc closes the capture screen even before you click anything on it, and Ctrl+C, Ctrl+S and Ctrl+Z work straight away too.</li>
+</ul>
+</main>
+<footer class="wrap foot">
+  <div class="signoff">
+    <p class="key"><span><kbd>DRUCK</kbd> drücken,</span> dann einfügen.</p>
+    <p>Kostenlos im <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-de">Microsoft Store</a>, für Windows 10&nbsp;und&nbsp;11.</p>
+  </div>
+  <nav aria-labelledby="foot-app-de">
+    <p id="foot-app-de">TaTyShot</p>
+    <a href="/de/help/">Hilfe</a>
+    <a href="/de/changelog/" aria-current="page">Neuerungen</a>
+    <a href="/de/privacy/">Datenschutzerklärung</a>
+    <a href="/de/licenses/">Lizenzen</a>
+    <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Problem melden</a>
+  </nav>
+  <nav aria-labelledby="foot-uses-de">
+    <p id="foot-uses-de">Anwendungsfälle</p>
+    <a href="/de/steps-recorder-alternative/">Alternative zur Schrittaufzeichnung</a>
+    <a href="/de/snipping-tool-alternative/">Snipping-Tool-Alternative</a>
+    <a href="/de/hide-private-data-in-screenshots/">Private Daten in Screenshots verbergen</a>
+    <a href="/de/copy-text-from-screenshot/">Text aus Screenshots kopieren</a>
+    <a href="/de/screenshot-mcp-server/">MCP-Server für KI-Agenten</a>
+  </nav>
+  <div class="base">
+    <p><img src="/img/mark.svg" width="20" height="20" alt="">© 2026 Oleksa Pavliuk</p>
+    <details class="pick">
+      <summary class="lang" aria-label="Sprache: Deutsch"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>DEU</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/changelog/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/changelog/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/changelog/" hreflang="de" lang="de" aria-current="true"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/changelog/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+  </div>
+</footer>
+</body>
+</html>

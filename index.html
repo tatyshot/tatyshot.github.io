@@ -2,17 +2,19 @@
 <html lang="en" class="home">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; font-src 'self'; script-src 'self' https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="S-H1kBKBfMUwstdCGzKkuDgXEYdACYxEUdXnhHc1zaw">
 <title>Free Screenshot Tool for Windows 11 and 10 | TaTyShot</title>
-<meta name="description" content="A free screenshot tool for Windows 10 and 11: press Print Screen, select, annotate and hide private data, then copy, save or pin it. It also records the screen to MP4 and turns your clicks into step-by-step guides.">
+<meta name="description" content="Free screenshot tool for Windows 10 and 11: Print Screen, select, annotate, hide private data, copy. It also records the screen to MP4 and makes click guides.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#070b16">
 <link rel="canonical" href="https://tatyshot.github.io/">
 <link rel="alternate" hreflang="en" href="https://tatyshot.github.io/">
 <link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/">
+<link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/">
+<link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/">
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
@@ -36,6 +38,8 @@
 <meta property="og:image:alt" content="A web page marked up in TaTyShot: one card boxed, its date marked, an arrow and a label.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -53,7 +57,7 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Oleksa Pavliuk" },
   "image": "https://tatyshot.github.io/apple-touch-icon.png",
-  "featureList": ["Screenshots of a window, a part of it or any area","Annotation: arrows, boxes, numbered steps, highlighter, text","Hide private data: emails, phone and card numbers, IBANs, keys, faces","Copy text from a screenshot (offline OCR, English and Ukrainian)","Pin screenshots on top","Screen recording to MP4","Step-by-step guides from your clicks","Command line and MCP server for AI agents"],
+  "featureList": ["Screenshots of a window, a part of it or any area","Annotation: arrows, boxes, numbered steps, highlighter, text","Hide private data: emails, phone and card numbers, IBANs, keys, faces","Copy text from a screenshot (offline OCR, English, Ukrainian, Polish and German)","Pin screenshots on top","Screen recording to MP4","Step-by-step guides from your clicks","Command line and MCP server for AI agents"],
   "sameAs": ["https://apps.microsoft.com/detail/9NHB6DM76DQT", "https://github.com/tatyshot"]
 }
 </script>
@@ -92,6 +96,8 @@
         <p>Language</p>
         <a href="/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
     <details class="pick">
@@ -99,10 +105,12 @@
       <div class="langs">
         <a href="/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
   </nav>
-  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Get it free</a>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en">Get it free</a>
 </header>
 <nav class="rail" aria-label="Chapters">
   <ol>
@@ -126,7 +134,7 @@
       <h1 id="hero-title"><span>Don’t tell.</span> <em>Show</em> <small>A free screenshot tool for Windows</small></h1>
       <p class="lead">Select part of the screen, mark it up and hide what others shouldn't see. Then copy, save, email or pin it, record it as a video, or turn your clicks into a step-by-step guide.</p>
       <div class="actions">
-        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-en-light.svg" width="161" height="44" alt="Download from the Microsoft Store"></a>
+        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en"><img src="/img/store-en-light.svg" width="161" height="44" alt="Download from the Microsoft Store"></a>
         <button type="button" class="button primary share" data-done="Link copied" hidden>Send the link to my PC</button>
         <a class="button" href="#start">How it works</a>
       </div>
@@ -294,7 +302,7 @@
       <div class="split">
         <div class="text">
           <h3>Copy the words out of a picture.</h3>
-          <p>In English and Ukrainian, offline: select a photo of a notice or a screenshot of an error, and paste its text anywhere.</p>
+          <p>In English, Ukrainian, Polish and German, offline: select a photo of a notice or a screenshot of an error, and paste its text anywhere.</p>
           <p><a href="/copy-text-from-screenshot/">How to copy text from a screenshot</a></p>
         </div>
         <figure class="shot">
@@ -327,7 +335,7 @@
               <li>Paste into a chat, save or email in one click</li>
               <li>Pin screenshots on top of every window</li>
               <li>Files name themselves after the app you captured</li>
-              <li>Copy the text out of a picture, in English and Ukrainian, offline</li>
+              <li>Copy the text out of a picture, in English, Ukrainian, Polish and German, offline</li>
             </ul>
           </div>
           <div>
@@ -354,7 +362,7 @@
     <div class="text get-it">
       <p>Free on the Microsoft Store, for Windows 10 (version 1809 or later) and Windows 11. The Store keeps it up to date.</p>
       <div class="actions">
-        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct"><img src="/img/store-en-light.svg" width="161" height="44" loading="lazy" alt="Download from the Microsoft Store"></a>
+        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en"><img src="/img/store-en-light.svg" width="161" height="44" loading="lazy" alt="Download from the Microsoft Store"></a>
         <button type="button" class="button primary share" data-done="Link copied" hidden>Send the link to my PC</button>
       </div>
     </div>
@@ -364,7 +372,7 @@
 <footer class="wrap foot">
   <div class="signoff">
     <p class="key">Press <span><kbd>PRTSCR</kbd>,</span> then paste.</p>
-    <p>Free on the <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Microsoft Store</a>, for Windows 10&nbsp;and&nbsp;11.</p>
+    <p>Free on the <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en">Microsoft Store</a>, for Windows 10&nbsp;and&nbsp;11.</p>
   </div>
   <nav aria-labelledby="foot-app-en">
     <p id="foot-app-en">TaTyShot</p>
@@ -372,7 +380,6 @@
     <a href="/changelog/">What’s new</a>
     <a href="/privacy/">Privacy policy</a>
     <a href="/licenses/">Licences</a>
-    <button type="button" class="consent-open" hidden>Cookie settings</button>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
   </nav>
   <nav aria-labelledby="foot-uses-en">
@@ -390,17 +397,11 @@
       <div class="langs">
         <a href="/" hreflang="en" lang="en" aria-current="true"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
   </div>
-  <section class="consent" popover="manual" aria-label="Analytics">
-    <p>This site counts visits with Google Analytics, if you allow it: it then sets cookies and tells Google which pages you open, how far you scroll and which links you follow. The app itself sends nothing. <a href="/privacy/">Privacy policy</a></p>
-    <div class="actions">
-      <button type="button" class="button" data-consent="granted">Allow</button>
-      <button type="button" class="button" data-consent="denied">Decline</button>
-    </div>
-  </section>
-  <script type="module" src="/consent.js"></script>
 </footer>
 </body>
 </html>

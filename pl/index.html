@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="pl" class="home">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darmowe narzędzie do zrzutów ekranu dla Windows | TaTyShot</title>
+<meta name="description" content="Darmowe narzędzie do zrzutów ekranu dla Windows 10 i 11: zaznacz, oznacz, ukryj dane prywatne, skopiuj. Nagrywa też ekran do MP4 i instrukcje krok po kroku.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#070b16">
+<link rel="canonical" href="https://tatyshot.github.io/pl/">
+<link rel="alternate" hreflang="en" href="https://tatyshot.github.io/">
+<link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/">
+<link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/">
+<link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/">
+<link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script src="/vendor/gsap.min.js" defer></script>
+<script src="/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/vendor/ScrollSmoother.min.js" defer></script>
+<script type="module" src="/frozen.js"></script>
+<script type="module" src="/motion.js"></script>
+<script type="module" src="/pick.js"></script>
+<script type="module" src="/home.js"></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TaTyShot">
+<meta property="og:title" content="TaTyShot: darmowe narzędzie do zrzutów ekranu dla Windows">
+<meta property="og:description" content="Naciśnij Print Screen, obrysuj to, co ważne, dodaj kilka słów i wklej do czatu. Za darmo dla Windows 10 i 11.">
+<meta property="og:url" content="https://tatyshot.github.io/pl/">
+<meta property="og:image" content="https://tatyshot.github.io/img/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Strona internetowa oznaczona w TaTyShot: jedna karta w ramce, jej data zaznaczona, strzałka i podpis.">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TaTyShot",
+  "alternateName": "ТаТиШот",
+  "description": "Narzędzie do zrzutów ekranu dla Windows: zaznacz część ekranu, oznacz ją, ukryj to, czego inni nie powinni widzieć, a potem skopiuj, zapisz, wyślij e-mailem lub przypnij, nagraj jako wideo albo nagraj instrukcję krok po kroku.",
+  "url": "https://tatyshot.github.io/pl/",
+  "inLanguage": "pl",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "downloadUrl": "https://apps.microsoft.com/detail/9NHB6DM76DQT",
+  "screenshot": "https://tatyshot.github.io/img/01-annotate-en-1920.webp",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PLN" },
+  "author": { "@type": "Person", "name": "Oleksa Pavliuk" },
+  "image": "https://tatyshot.github.io/apple-touch-icon.png",
+  "featureList": ["Zrzuty okna, jego części lub dowolnego obszaru","Oznaczenia: strzałki, ramki, ponumerowane kroki, zakreślacz, tekst","Ukrywanie danych prywatnych: adresy e-mail, numery telefonów i kart, IBAN, klucze, twarze","Kopiowanie tekstu ze zrzutu (OCR offline: polski, angielski, niemiecki, ukraiński)","Przypinanie zrzutów na wierzchu","Nagrywanie ekranu do MP4","Instrukcje krok po kroku z kliknięć","Wiersz poleceń i serwer MCP dla agentów AI"],
+  "sameAs": ["https://apps.microsoft.com/detail/9NHB6DM76DQT", "https://github.com/tatyshot"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="boot" aria-hidden="true"><kbd>PRTSCR</kbd></div>
+<header class="wrap bar">
+  <a class="brand" href="/pl/"><img src="/img/mark.svg" width="32" height="32" alt="">TaTyShot</a>
+  <nav class="nav" aria-label="Strona">
+    <a href="#start">Jak to działa</a>
+    <details class="pick drop">
+      <summary>Zastosowania<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+        <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+        <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+        <a href="/pl/copy-text-from-screenshot/">Kopiowanie tekstu ze zrzutu ekranu</a>
+        <a href="/pl/screenshot-mcp-server/">Serwer MCP dla agentów AI</a>
+      </div>
+    </details>
+    <a href="/pl/help/">Pomoc</a>
+    <a href="/pl/changelog/">Co nowego</a>
+    <details class="pick drop menu">
+      <summary aria-label="Menu"><svg class="burger" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="langs">
+        <a href="#start">Jak to działa</a>
+        <a href="/pl/help/">Pomoc</a>
+        <a href="/pl/changelog/">Co nowego</a>
+        <p>Zastosowania</p>
+        <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+        <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+        <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+        <a href="/pl/copy-text-from-screenshot/">Kopiowanie tekstu ze zrzutu ekranu</a>
+        <a href="/pl/screenshot-mcp-server/">Serwer MCP dla agentów AI</a>
+        <p>Język</p>
+        <a href="/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+    <details class="pick">
+      <summary class="lang" aria-label="Język: Polski"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>POL</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+  </nav>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Pobierz za darmo</a>
+</header>
+<nav class="rail" aria-label="Rozdziały">
+  <ol>
+    <li><a href="#start"><span>01</span> Zamroź</a></li>
+    <li><a href="#mark"><span>02</span> Oznacz</a></li>
+    <li><a href="#hide"><span>03</span> Ukryj</a></li>
+    <li><a href="#pin"><span>04</span> Przypnij</a></li>
+    <li><a href="#record"><span>05</span> Nagraj</a></li>
+    <li><a href="#guide"><span>06</span> Instrukcja</a></li>
+    <li><a href="#send"><span>07</span> Wyślij</a></li>
+  </ol>
+</nav>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="frozen" src="/img/01-annotate-en-960.webp" srcset="/img/01-annotate-en-960.webp 960w, /img/01-annotate-en-1920.webp 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="Strona z wyprawami w góry, jedna karta wyprawy w ramce, jej data zaznaczona, strzałka i podpis, wszystko narysowane w TaTyShot.">
+    <div class="scrim"></div>
+    <p class="status" aria-hidden="true">Zamrożone · każdy monitor</p>
+    <div class="hero-text">
+      <p class="eyebrow">Klik. Kadr. Wysłane</p>
+      <h1 id="hero-title"><span>Nie mów.</span> <em>Pokaż</em> <small>Darmowe narzędzie do zrzutów ekranu dla Windows</small></h1>
+      <p class="lead">Zaznacz część ekranu, oznacz ją i ukryj to, czego inni nie powinni widzieć. Potem skopiuj, zapisz, wyślij e-mailem lub przypnij, nagraj jako wideo albo zamień swoje kliknięcia w instrukcję krok po kroku.</p>
+      <div class="actions">
+        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl"><img src="/img/store-pl-light.svg" width="161" height="44" alt="Pobierz ze sklepu Microsoft Store"></a>
+        <button type="button" class="button primary share" data-done="Skopiowano link" hidden>Wyślij link na mój komputer</button>
+        <a class="button" href="#start">Jak to działa</a>
+      </div>
+      <p class="trust">Za darmo · Windows 10 i 11 · Bez konta · Bez reklam</p>
+    </div>
+    <p class="hint" aria-hidden="true">Spróbuj: kliknij część albo zaznacz obszar</p>
+  </section>
+
+  <section class="chapter dark" id="start" aria-labelledby="start-title">
+    <div class="body">
+      <div class="head">
+        <p class="eyebrow">01 · Zamroź</p>
+        <h2 id="start-title">Twój pierwszy zrzut ekranu w trzech ruchach.</h2>
+      </div>
+      <ol class="moves">
+        <li>
+          <div class="scene press" aria-hidden="true">
+            <div class="desk"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="dim"></div>
+            <kbd>PRTSCR</kbd>
+          </div>
+          <h3>Naciśnij PRTSCR</h3>
+          <p>Ekran zamarza na wszystkich monitorach, więc nic się nie rusza, gdy wybierasz.</p>
+        </li>
+        <li>
+          <div class="scene drag-scene" aria-hidden="true">
+            <div class="desk"><i></i><i></i><i><span class="sel"><span class="size">412 × 236</span><svg class="pointer" viewBox="0 0 24 24"><path d="M7.904 17.563a1.2 1.2 0 0 0 2.228 .308l2.09 -3.093l4.907 4.907a1.067 1.067 0 0 0 1.509 0l1.047 -1.047a1.067 1.067 0 0 0 0 -1.509l-4.907 -4.907l3.113 -2.09a1.2 1.2 0 0 0 -.309 -2.228l-13.582 -3.904l3.904 13.563"/></svg></span></i><i></i><i></i></div>
+          </div>
+          <h3>Kliknij lub zaznacz</h3>
+          <p>Kliknij okno lub jego część albo zaznacz obszar. Jego rozmiar widać na bieżąco.</p>
+        </li>
+        <li>
+          <div class="scene send-scene" aria-hidden="true">
+            <div class="chat"><i></i><i></i><span class="crop"><i></i></span><b></b></div>
+            <kbd class="copy">Ctrl+C</kbd><kbd class="paste">Ctrl+V</kbd>
+          </div>
+          <h3>Skopiuj, potem wklej</h3>
+          <p>Oznacz go, jeśli chcesz, a potem Ctrl+C go skopiuje. Wklej go do czatu, zgłoszenia lub e-maila.</p>
+        </li>
+      </ol>
+      <div class="split">
+        <div class="text">
+          <h3>Kliknij tylko tę część, której potrzebujesz.</h3>
+          <p>Wskaż okno, a panel, karta lub pole pod wskaźnikiem podświetli się razem ze swoim rozmiarem. Kółko myszy przechodzi do większej lub mniejszej części; kliknięcie ją wybiera.</p>
+          <p><a href="/pl/snipping-tool-alternative/">Dlaczego warto go używać zamiast Narzędzia Wycinanie</a></p>
+        </div>
+        <figure class="shot">
+          <img src="/img/10-parts-en-960.webp" srcset="/img/10-parts-en-960.webp 960w, /img/10-parts-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Strona z wyprawami w góry, jedna karta wyprawy podświetlona i gotowa do kliknięcia, obok jej rozmiar.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter light" id="mark" aria-labelledby="mark-title">
+    <div class="body">
+      <div class="head">
+        <p class="eyebrow">02 · Oznacz</p>
+        <h2 id="mark-title">Ponumeruj kroki dla współpracownika.</h2>
+        <p class="lead">Dodawaj do zrzutów strzałki, ramki, ponumerowane kroki, zakreślacz i tekst, w ośmiu kolorach i pięciu rozmiarach. Chcesz coś poprawić? Przesuń, obróć, zmień kolor lub cofnij. „Linijka” mierzy w pikselach, a „Kąt” w stopniach, bezpośrednio na zamrożonym ekranie.</p>
+      </div>
+      <div class="stack">
+        <img class="back" src="/img/04-measure-960.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Plan mieszkania zmierzony dwiema linijkami i kątem.">
+        <figure class="front">
+          <img src="/img/05-steps-en-960.webp" srcset="/img/05-steps-en-960.webp 960w, /img/05-steps-en-1920.webp 1920w" sizes="(min-width: 64rem) 55vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Strona ustawień z ponumerowanymi krokami, podkreśleniem i otwartą paletą kolorów.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter dark" id="hide" aria-labelledby="hide-title">
+    <div class="body">
+      <div class="head">
+        <p class="eyebrow">03 · Ukryj</p>
+        <h2 id="hide-title">Ukryj to, czego inni nie powinni widzieć.</h2>
+        <p class="lead">Spikselizuj lub zetrzyj numery kart, adresy e-mail i numery telefonów na zrzucie, zanim opuści Twój komputer.</p>
+      </div>
+      <figure class="shot">
+        <img src="/img/02-hide-en-960.webp" srcset="/img/02-hide-en-960.webp 960w, /img/02-hide-en-1920.webp 1920w" sizes="(min-width: 64rem) 70vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Czat z pomocą techniczną ze spikselizowanym numerem karty i adresem e-mail oraz startym numerem telefonu.">
+      </figure>
+      <div class="split">
+        <div class="text">
+          <h3>Niech sam znajdzie to, co prywatne.</h3>
+          <p>Ctrl+H szuka adresów e-mail, numerów telefonów, kart i IBAN, kluczy oraz twarzy, a potem zakrywa je we wszystkim, co kopiujesz, zapisujesz lub wysyłasz.</p>
+          <p><a href="/pl/hide-private-data-in-screenshots/">Jak ukryć dane prywatne na zrzucie ekranu</a></p>
+        </div>
+        <figure class="shot scan">
+          <img src="/img/06-shield-en-960.webp" srcset="/img/06-shield-en-960.webp 960w, /img/06-shield-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Karta klienta, na której „Ukryj dane prywatne” zakryło e-mail, telefon, numer karty, IBAN i klucz.">
+          <span class="before" aria-hidden="true"><img src="/img/06-shield-before-en-960.webp" srcset="/img/06-shield-before-en-960.webp 960w, /img/06-shield-before-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt=""></span>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter light" id="pin" aria-labelledby="pin-title">
+    <div class="body">
+      <div class="head">
+        <p class="eyebrow">04 · Przypnij</p>
+        <h2 id="pin-title">Trzymaj zrzut na wierzchu podczas pracy.</h2>
+        <p class="lead">Przypinaj zrzuty nad wszystkimi oknami, a potem powiększaj, przesuwaj lub przycinaj każdy z nich. Kliknij zrzut prawym przyciskiem, aby go skopiować lub zapisać.</p>
+      </div>
+      <div class="stack flip">
+        <img class="back" src="/img/01-annotate-en-960.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="">
+        <figure class="front">
+          <span class="howto" aria-hidden="true">Przeciągnij, aby przesunąć · kółko lub − +, aby zmienić powiększenie · Esc, aby zamknąć</span>
+          <img src="/img/03-pin-960.webp" srcset="/img/03-pin-960.webp 960w, /img/03-pin-1920.webp 1920w" sizes="(min-width: 64rem) 55vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Dwa przypięte zrzuty nad ciemnym pulpitem, jeden z nich oznaczony i powiększony.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter dark" id="record" aria-labelledby="record-title">
+    <div class="body">
+      <div class="head">
+        <p class="eyebrow">05 · Nagraj</p>
+        <h2 id="record-title">Pokaż to w ruchu.</h2>
+        <p class="lead">Nagraj ekran lub jego część jako niewielki plik MP4, z zaznaczonymi kliknięciami. Rysuj na ekranie podczas nagrywania i wstrzymuj, kiedy trzeba; czerwona ramka i paski nie trafiają do wideo.</p>
+      </div>
+      <div class="rec">
+        <figure class="shot">
+          <img src="/img/08-record-en-960.webp" srcset="/img/08-record-en-960.webp 960w, /img/08-record-en-1920.webp 1920w" sizes="(min-width: 64rem) 70vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Strona ustawień w czerwonej ramce podczas nagrywania, przełącznik obrysowany na nagraniu i zegar paska z przyciskiem „Wstrzymaj”.">
+          <span class="recdot" aria-hidden="true">REC</span>
+        </figure>
+        <div class="timeline" aria-hidden="true"><span>00:00</span> <span class="track"><i></i></span> <span>00:24</span></div>
+        <p class="facts">Ctrl+R na zamrożonym ekranie albo „Nagraj wideo” w menu zasobnika.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter light" id="guide" aria-labelledby="guide-title">
+    <div class="body">
+      <div class="head">
+        <p class="eyebrow">06 · Instrukcja</p>
+        <h2 id="guide-title">Zamień kliknięcia w instrukcję.</h2>
+        <p class="lead">Wybierz „Nagraj instrukcję” i wykonaj zadanie w dowolnym oknie. Każde kliknięcie staje się ponumerowanym krokiem: zrzutem okna z obrysowanym miejscem i wierszem, który nazywa, co kliknięto. Przeredaguj, przesuń lub usuń kroki, a potem zapisz jako jedną stronę internetową albo jako Markdown z obrazami. <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>.</p>
+      </div>
+      <div class="deck">
+        <figure class="step s1">
+          <figcaption><b>1</b> Kliknij pole wyboru Daily digest</figcaption>
+          <div class="pic"><img src="/img/guide-1-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="Karta ustawień powiadomień, przy przełączniku Daily digest."></div>
+        </figure>
+        <figure class="step s2">
+          <figcaption><b>2</b> Kliknij 09:00</figcaption>
+          <div class="pic"><img src="/img/guide-2-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="Ta sama karta, przy godzinie wysyłki."><span class="ring"></span></div>
+        </figure>
+        <figure class="step s3">
+          <figcaption><b>3</b> Kliknij Email</figcaption>
+          <div class="pic"><img src="/img/guide-3-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="Ta sama karta, przy wyborze dodatkowych powiadomień."><span class="ring"></span></div>
+        </figure>
+        <figure class="step s4">
+          <figcaption><b>4</b> Kliknij przycisk Save changes</figcaption>
+          <div class="pic"><img src="/img/guide-4-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="Ta sama karta, przy przycisku Save changes."><span class="ring"></span></div>
+        </figure>
+      </div>
+      <p class="agents">Instrukcję z tego, co robią, mogą nagrać też agenci AI: dodaj <code>tatyshot --mcp</code> jako <a href="/pl/screenshot-mcp-server/">serwer MCP</a>.</p>
+    </div>
+  </section>
+
+  <section class="chapter dark" id="send" aria-labelledby="send-title">
+    <div class="body">
+      <div class="head">
+        <p class="eyebrow">07 · Wyślij</p>
+        <h2 id="send-title">Kopiuj, wklej, gotowe.</h2>
+        <p class="lead">Ctrl+C kopiuje zrzut, a Ctrl+V wkleja go do Messengera, WhatsAppa, Slacka, Teams, zgłoszenia lub e-maila. Ctrl+S zapisuje go w Twoim folderze pod nazwą przechwyconej aplikacji. „E-mail” dołącza go do nowej wiadomości w Twoim programie pocztowym, a Ctrl+T przypina go na wierzchu.</p>
+      </div>
+      <div class="split">
+        <div class="text">
+          <h3>Skopiuj słowa z obrazu.</h3>
+          <p>Offline: zaznacz zdjęcie ogłoszenia lub zrzut komunikatu o błędzie i wklej jego tekst gdziekolwiek, po polsku, angielsku, niemiecku czy ukraińsku.</p>
+          <p><a href="/pl/copy-text-from-screenshot/">Jak skopiować tekst ze zrzutu ekranu</a></p>
+        </div>
+        <figure class="shot">
+          <img src="/img/07-text-en-960.webp" srcset="/img/07-text-en-960.webp 960w, /img/07-text-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Zdjęcie wydrukowanego ogłoszenia zaznaczone na czacie, wskaźnik na Kopiuj tekst.">
+        </figure>
+      </div>
+      <div class="everything">
+        <h3>Wszystko, co potrafi</h3>
+        <div class="features">
+          <div>
+            <h4>Przechwytywanie</h4>
+            <ul>
+              <li>Jeden klawisz i ekran zamarza</li>
+              <li>Kliknij okno lub jego część albo zaznacz obszar, nawet na kilku monitorach</li>
+              <li>Nagraj obszar jako małe wideo MP4 bez dźwięku, z widocznymi kliknięciami</li>
+              <li>Zamień kliknięcia w instrukcję krok po kroku, zapisaną jako strona internetowa lub Markdown</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Oznaczanie</h4>
+            <ul>
+              <li>Rysuj strzałki, ramki i podpisy albo użyj zakreślacza</li>
+              <li>Chcesz coś poprawić? Przesuń, obróć, zmień kolor lub cofnij</li>
+              <li>Mierz linijką i kątomierzem, bezpośrednio na ekranie</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Wysyłanie</h4>
+            <ul>
+              <li>Wklej do czatu, zapisz lub wyślij e-mailem jednym kliknięciem</li>
+              <li>Przypinaj zrzuty nad wszystkimi oknami</li>
+              <li>Pliki dostają nazwę od przechwyconej aplikacji</li>
+              <li>Kopiuj tekst z obrazu, po polsku, angielsku, niemiecku i ukraińsku, offline</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Prywatność i więcej</h4>
+            <ul>
+              <li>Ukryj numery kart pod pikselami, resztę zetrzyj</li>
+              <li>Ukryj dane prywatne: adresy e-mail, numery telefonów i kart, klucze i twarze, które aplikacja sama znajduje i zakrywa</li>
+              <li>Znajdź stary zrzut po słowach na nim (historia, wyłączona, dopóki jej nie włączysz)</li>
+              <li>Dla agentów AI: wiersz poleceń i serwer MCP</li>
+              <li>Bez rejestracji, bez reklam</li>
+            </ul>
+          </div>
+        </div>
+        <p class="more"><a href="/pl/help/">Każde narzędzie i skrót, w Pomocy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" id="get" aria-labelledby="get-title">
+    <div class="text">
+      <h2 id="get-title">Twoje zrzuty zostają na Twoim komputerze.</h2>
+      <p>Aplikacja nie wymaga konta i nie ma telemetrii, analityki ani reklam. Sama z siebie nigdzie nie wysyła zrzutów: „Kopiuj”, „Zapisz” i „Przypnij do ekranu” działają na Twoim komputerze, a „E-mail” otwiera Twój program pocztowy, z którego nic nie wychodzi, dopóki nie wyślesz wiadomości. <a href="/pl/privacy/">Przeczytaj politykę prywatności</a></p>
+    </div>
+    <div class="text get-it">
+      <p>Za darmo w Microsoft Store, dla Windows 10 (wersja 1809 lub nowsza) i Windows 11. Sklep dba o aktualizacje.</p>
+      <div class="actions">
+        <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl"><img src="/img/store-pl-light.svg" width="161" height="44" loading="lazy" alt="Pobierz ze sklepu Microsoft Store"></a>
+        <button type="button" class="button primary share" data-done="Skopiowano link" hidden>Wyślij link na mój komputer</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <div class="signoff">
+    <p class="key">Naciśnij <span><kbd>PRTSCR</kbd>,</span> potem wklej.</p>
+    <p>Za darmo w <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Microsoft Store</a>, dla Windows 10&nbsp;i&nbsp;11.</p>
+  </div>
+  <nav aria-labelledby="foot-app-pl">
+    <p id="foot-app-pl">TaTyShot</p>
+    <a href="/pl/help/">Pomoc</a>
+    <a href="/pl/changelog/">Co nowego</a>
+    <a href="/pl/privacy/">Polityka prywatności</a>
+    <a href="/pl/licenses/">Licencje</a>
+    <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Zgłoś problem</a>
+  </nav>
+  <nav aria-labelledby="foot-uses-pl">
+    <p id="foot-uses-pl">Zastosowania</p>
+    <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+    <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+    <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+    <a href="/pl/copy-text-from-screenshot/">Kopiowanie tekstu ze zrzutu ekranu</a>
+    <a href="/pl/screenshot-mcp-server/">Serwer MCP dla agentów AI</a>
+  </nav>
+  <div class="base">
+    <p><img src="/img/mark.svg" width="20" height="20" alt="">© 2026 Oleksa Pavliuk</p>
+    <details class="pick">
+      <summary class="lang" aria-label="Język: Polski"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>POL</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+  </div>
+</footer>
+</body>
+</html>

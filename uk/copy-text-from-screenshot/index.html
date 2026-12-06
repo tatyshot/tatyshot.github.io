@@ -2,15 +2,17 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; font-src 'self'; script-src 'self' https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Як скопіювати текст зі скріншота чи картинки у Windows, OCR без інтернету | ТаТиШот</title>
-<meta name="description" content="Виділіть будь-яку частину екрана й скопіюйте її текст: повідомлення про помилку, фото оголошення, кадр відео. Розпізнавання тексту без інтернету, українською та англійською. Безкоштовно для Windows 10 і 11.">
+<title>Як скопіювати текст зі скріншота без інтернету | ТаТиШот</title>
+<meta name="description" content="Скопіюйте текст з будь-якої частини екрана: помилку, фото, кадр відео. Без інтернету, українською, англійською, польською й німецькою. Безкоштовно.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/">
 <link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/">
 <link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/">
+<link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/">
+<link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/copy-text-from-screenshot/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/copy-text-from-screenshot/">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -51,6 +53,8 @@
         <p>Мова</p>
         <a href="/copy-text-from-screenshot/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/copy-text-from-screenshot/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/copy-text-from-screenshot/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/copy-text-from-screenshot/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
     <details class="pick">
@@ -58,10 +62,12 @@
       <div class="langs">
         <a href="/copy-text-from-screenshot/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/copy-text-from-screenshot/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/copy-text-from-screenshot/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/copy-text-from-screenshot/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
   </nav>
-  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Завантажити</a>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-uk">Завантажити</a>
 </header>
 </div>
 <main id="main" class="wrap policy copy-text-from-screenshot">
@@ -75,18 +81,18 @@
   <li>Вставте будь-куди.</li>
 </ol>
 <figure><img src="/img/07-text-uk-960.webp" srcset="/img/07-text-uk-960.webp 960w, /img/07-text-uk-1920.webp 1920w" sizes="(min-width: 46rem) 46rem, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Фото надрукованого оголошення, виділене в чаті, указівник на «Копіювати текст»."></figure>
-<h2>Українська й англійська, на вашому комп’ютері</h2>
-<p>Розпізнавання тексту (OCR) працює на вашому комп’ютері без інтернету, і нічого нікуди не завантажується. Воно читає кирилицю й латиницю, з літерами ї, є та ґ, і на скріншотах, і на фото.</p>
+<h2>Українська, англійська, польська й німецька, на вашому комп’ютері</h2>
+<p>Розпізнавання тексту (OCR) працює на вашому комп’ютері без інтернету, і нічого нікуди не завантажується. Воно читає кирилицю й латиницю, з літерами ї, є, ґ, польськими ą, ł, ż і німецькими ä, ö, ß, і на скріншотах, і на фото.</p>
 <h2>Знайдіть старий скріншот за словом</h2>
 <p>Увімкніть історію в налаштуваннях, і ТаТиШот зберігатиме ваші останні 200 скріншотів, які можна знайти за будь-яким словом на них. Поки ви її не ввімкнете, вона вимкнена.</p>
 <h2>Зі скрипта</h2>
 <p><code>tatyshot --shot --ocr</code> знімає екран і друкує текст, а ШІ-агенти читають екран через <code>read_text</code> <a href="/uk/screenshot-mcp-server/">MCP-сервера</a>.</p>
-<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Завантажити з Microsoft Store</a> <a class="button" href="/uk/">Усе, що він уміє</a></p>
+<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-uk">Завантажити з Microsoft Store</a> <a class="button" href="/uk/">Усе, що він уміє</a></p>
 </main>
 <footer class="wrap foot">
   <div class="signoff">
     <p class="key">Натисни <kbd>PRTSCR</kbd> і встав.</p>
-    <p>Безкоштовно в <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Microsoft Store</a>, для Windows 10&nbsp;і&nbsp;11.</p>
+    <p>Безкоштовно в <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-uk">Microsoft Store</a>, для Windows 10&nbsp;і&nbsp;11.</p>
   </div>
   <nav aria-labelledby="foot-app-uk">
     <p id="foot-app-uk">ТаТиШот</p>
@@ -94,7 +100,6 @@
     <a href="/uk/changelog/">Що нового</a>
     <a href="/uk/privacy/">Політика конфіденційності</a>
     <a href="/uk/licenses/">Ліцензії</a>
-    <button type="button" class="consent-open" hidden>Налаштування cookie</button>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Повідомити про проблему</a>
   </nav>
   <nav aria-labelledby="foot-uses-uk">
@@ -112,17 +117,11 @@
       <div class="langs">
         <a href="/copy-text-from-screenshot/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/copy-text-from-screenshot/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/copy-text-from-screenshot/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/copy-text-from-screenshot/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
   </div>
-  <section class="consent" popover="manual" aria-label="Аналітика">
-    <p>Цей сайт рахує відвідування через Google Analytics, якщо ви дозволите: тоді він зберігає cookie й повідомляє Google, які сторінки ви відкриваєте, як далеко гортаєте й за якими посиланнями переходите. Сама програма нічого не надсилає. <a href="/uk/privacy/">Політика конфіденційності</a></p>
-    <div class="actions">
-      <button type="button" class="button" data-consent="granted">Дозволити</button>
-      <button type="button" class="button" data-consent="denied">Відмовитися</button>
-    </div>
-  </section>
-  <script type="module" src="/consent.js"></script>
 </footer>
 </body>
 </html>

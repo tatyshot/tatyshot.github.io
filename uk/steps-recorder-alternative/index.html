@@ -2,15 +2,17 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; font-src 'self'; script-src 'self' https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Заміна Записувача дій (Steps Recorder, psr.exe) для Windows 11: покрокові інструкції | ТаТиШот</title>
-<meta name="description" content="Записувач дій (Steps Recorder, psr.exe) у Windows застарів. ТаТиШот перетворює ваші клацання на покрокову інструкцію зі скріншотом кожного кроку й зберігає її вебсторінкою або Markdown. Безкоштовно для Windows 10 і 11.">
+<title>Заміна Записувача дій: покрокові інструкції | ТаТиШот</title>
+<meta name="description" content="Записувач дій (psr.exe) застарів. ТаТиШот перетворює клацання на покрокову інструкцію зі скріншотами, вебсторінкою чи Markdown. Безкоштовно для Windows.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://tatyshot.github.io/uk/steps-recorder-alternative/">
 <link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/">
 <link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/">
+<link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/">
+<link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/steps-recorder-alternative/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/steps-recorder-alternative/">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -51,6 +53,8 @@
         <p>Мова</p>
         <a href="/steps-recorder-alternative/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/steps-recorder-alternative/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/steps-recorder-alternative/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/steps-recorder-alternative/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
     <details class="pick">
@@ -58,10 +62,12 @@
       <div class="langs">
         <a href="/steps-recorder-alternative/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/steps-recorder-alternative/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/steps-recorder-alternative/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/steps-recorder-alternative/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
   </nav>
-  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Завантажити</a>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-uk">Завантажити</a>
 </header>
 </div>
 <main id="main" class="wrap policy steps-recorder-alternative">
@@ -86,12 +92,12 @@
 <p>Рядки інструкції ніколи не містять того, що ви набирали. Скріншоти показують екран таким, яким він був, тож адреси, номери телефонів і карток, ключі й обличчя на них сховано, якщо ви не вимкнули це в налаштуваннях. Та все одно перегляньте інструкцію, перш ніж нею ділитися.</p>
 <h2>ШІ-агенти теж можуть її записати</h2>
 <p>ШІ-агент може записати інструкцію того, що він робить на вашому комп’ютері: дивіться <a href="/uk/screenshot-mcp-server/">MCP-сервер</a>.</p>
-<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Завантажити з Microsoft Store</a> <a class="button" href="/uk/">Усе, що він уміє</a></p>
+<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-uk">Завантажити з Microsoft Store</a> <a class="button" href="/uk/">Усе, що він уміє</a></p>
 </main>
 <footer class="wrap foot">
   <div class="signoff">
     <p class="key">Натисни <kbd>PRTSCR</kbd> і встав.</p>
-    <p>Безкоштовно в <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct">Microsoft Store</a>, для Windows 10&nbsp;і&nbsp;11.</p>
+    <p>Безкоштовно в <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-uk">Microsoft Store</a>, для Windows 10&nbsp;і&nbsp;11.</p>
   </div>
   <nav aria-labelledby="foot-app-uk">
     <p id="foot-app-uk">ТаТиШот</p>
@@ -99,7 +105,6 @@
     <a href="/uk/changelog/">Що нового</a>
     <a href="/uk/privacy/">Політика конфіденційності</a>
     <a href="/uk/licenses/">Ліцензії</a>
-    <button type="button" class="consent-open" hidden>Налаштування cookie</button>
     <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Повідомити про проблему</a>
   </nav>
   <nav aria-labelledby="foot-uses-uk">
@@ -117,17 +122,11 @@
       <div class="langs">
         <a href="/steps-recorder-alternative/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
         <a href="/uk/steps-recorder-alternative/" hreflang="uk" lang="uk" aria-current="true"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/steps-recorder-alternative/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/steps-recorder-alternative/" hreflang="pl" lang="pl"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
       </div>
     </details>
   </div>
-  <section class="consent" popover="manual" aria-label="Аналітика">
-    <p>Цей сайт рахує відвідування через Google Analytics, якщо ви дозволите: тоді він зберігає cookie й повідомляє Google, які сторінки ви відкриваєте, як далеко гортаєте й за якими посиланнями переходите. Сама програма нічого не надсилає. <a href="/uk/privacy/">Політика конфіденційності</a></p>
-    <div class="actions">
-      <button type="button" class="button" data-consent="granted">Дозволити</button>
-      <button type="button" class="button" data-consent="denied">Відмовитися</button>
-    </div>
-  </section>
-  <script type="module" src="/consent.js"></script>
 </footer>
 </body>
 </html>

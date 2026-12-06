@@ -5,119 +5,319 @@
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/help/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/help/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/help/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/help/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/help/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/help/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/help/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/help/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/privacy/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/privacy/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/privacy/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/privacy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/privacy/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/privacy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/privacy/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/licenses/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/licenses/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/licenses/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/licenses/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/licenses/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/licenses/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/licenses/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/licenses/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/licenses/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/steps-recorder-alternative/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/steps-recorder-alternative/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/steps-recorder-alternative/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/steps-recorder-alternative/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/steps-recorder-alternative/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/steps-recorder-alternative/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/steps-recorder-alternative/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/steps-recorder-alternative/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/snipping-tool-alternative/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/snipping-tool-alternative/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/snipping-tool-alternative/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/snipping-tool-alternative/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/snipping-tool-alternative/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/snipping-tool-alternative/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/snipping-tool-alternative/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snipping-tool-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/snipping-tool-alternative/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/hide-private-data-in-screenshots/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/hide-private-data-in-screenshots/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/hide-private-data-in-screenshots/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/hide-private-data-in-screenshots/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/hide-private-data-in-screenshots/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/hide-private-data-in-screenshots/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/hide-private-data-in-screenshots/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/hide-private-data-in-screenshots/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/copy-text-from-screenshot/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/copy-text-from-screenshot/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/copy-text-from-screenshot/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/copy-text-from-screenshot/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/copy-text-from-screenshot/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/copy-text-from-screenshot/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/copy-text-from-screenshot/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/copy-text-from-screenshot/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/screenshot-mcp-server/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/screenshot-mcp-server/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/screenshot-mcp-server/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/screenshot-mcp-server/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/screenshot-mcp-server/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/screenshot-mcp-server/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/screenshot-mcp-server/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/screenshot-mcp-server/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/changelog/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/changelog/"/>
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/changelog/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/changelog/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/changelog/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/changelog/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/changelog/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/changelog/"/>
   </url>
 </urlset>

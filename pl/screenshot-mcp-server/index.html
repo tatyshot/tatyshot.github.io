@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serwer MCP do zrzutów ekranu dla agentów AI | TaTyShot</title>
+<meta name="description" content="tatyshot --mcp daje agentowi AI wgląd w Twój ekran: zrzuty ekranu, okna lub obszaru, odczyt tekstu offline i instrukcje krok po kroku z ukrytymi danymi.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://tatyshot.github.io/pl/screenshot-mcp-server/">
+<link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/">
+<link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/">
+<link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/">
+<link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/screenshot-mcp-server/">
+<link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/screenshot-mcp-server/">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/pick.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="band">
+<header class="wrap bar">
+  <a class="brand" href="/pl/"><img src="/img/mark.svg" width="32" height="32" alt="">TaTyShot</a>
+  <nav class="nav" aria-label="Strona">
+    <a href="/pl/#start">Jak to działa</a>
+    <details class="pick drop">
+      <summary>Zastosowania<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+        <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+        <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+        <a href="/pl/copy-text-from-screenshot/">Kopiowanie tekstu ze zrzutu ekranu</a>
+        <a href="/pl/screenshot-mcp-server/" aria-current="page">Serwer MCP dla agentów AI</a>
+      </div>
+    </details>
+    <a href="/pl/help/">Pomoc</a>
+    <a href="/pl/changelog/">Co nowego</a>
+    <details class="pick drop menu">
+      <summary aria-label="Menu"><svg class="burger" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <div class="langs">
+        <a href="/pl/#start">Jak to działa</a>
+        <a href="/pl/help/">Pomoc</a>
+        <a href="/pl/changelog/">Co nowego</a>
+        <p>Zastosowania</p>
+        <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+        <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+        <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+        <a href="/pl/copy-text-from-screenshot/">Kopiowanie tekstu ze zrzutu ekranu</a>
+        <a href="/pl/screenshot-mcp-server/" aria-current="page">Serwer MCP dla agentów AI</a>
+        <p>Język</p>
+        <a href="/screenshot-mcp-server/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-menu-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-menu-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/screenshot-mcp-server/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/screenshot-mcp-server/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/screenshot-mcp-server/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+    <details class="pick">
+      <summary class="lang" aria-label="Język: Polski"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>POL</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/screenshot-mcp-server/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-bar-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-bar-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/screenshot-mcp-server/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/screenshot-mcp-server/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/screenshot-mcp-server/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+  </nav>
+  <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Pobierz za darmo</a>
+</header>
+</div>
+<main id="main" class="wrap policy screenshot-mcp-server">
+<h1>Serwer MCP do zrzutów ekranu dla agentów AI w systemie Windows</h1>
+<p class="lead">TaTyShot to także serwer MCP. Dodaj go do Claude Code, Claude Desktop lub dowolnego agenta, który uruchamia serwery MCP przez stdio, a agent będzie mógł patrzeć na Twój ekran, prosić o wskazanie czegoś, czytać tekst i pisać instrukcję tego, co robi.</p>
+<h2>Dodaj go do agenta</h2>
+<p>Zainstaluj TaTyShot ze sklepu Microsoft Store: jego pakiet dodaje <code>tatyshot.exe</code> do PATH. Potem, dla Claude Code:</p>
+<pre><code>claude mcp add tatyshot -- tatyshot.exe --mcp</code></pre>
+<p>Innym klientom podaj polecenie <code>tatyshot.exe</code> z argumentem <code>--mcp</code>.</p>
+<h2>Jego narzędzia</h2>
+<ul>
+  <li><code>capture</code>: cały ekran, jeden monitor, jedno okno (nawet za innymi) lub obszar, ze wskaźnikiem lub bez.</li>
+  <li><code>select_area</code>: zaznaczasz obszar i naciskasz Enter; agent dostaje obraz.</li>
+  <li><code>read_text</code>: tekst na ekranie, monitorze, w oknie lub obszarze, odczytany offline po polsku, angielsku, niemiecku i ukraińsku.</li>
+  <li><code>last_screenshot</code>: najnowszy zrobiony zrzut ekranu.</li>
+  <li><code>search_history</code>: historia zrzutów, przeszukiwana po słowach na nich, jeśli historia jest włączona.</li>
+  <li><code>start_guide</code>, <code>guide_step</code>, <code>guide_note</code>, <code>finish_guide</code>: instrukcja krok po kroku tego, co robi agent, zapisana jako jedna strona internetowa lub Markdown.</li>
+</ul>
+<h2>Dane prywatne domyślnie ukryte</h2>
+<p>W tym, co uchwyci agent, adresy e-mail, numery telefonów i kart, klucze, tokeny i twarze są ukryte, chyba że poprosi inaczej. Gdy agent nagrywa instrukcję, czerwona ramka pokazuje, co jest nagrywane.</p>
+<h2>Albo z wiersza poleceń</h2>
+<pre><code>tatyshot --shot [--region x,y,w,h | --monitor N | --window [title]] [--cursor] [--ocr] [--redact] [--out f.png]
+tatyshot --select [--redact] [--out f.png]
+tatyshot --last</code></pre>
+<p><code>--shot</code> i <code>--last</code> działają bez uruchomionej aplikacji; <code>--select</code> pozwala wybrać obszar i wypisuje ścieżkę do pliku.</p>
+<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Pobierz ze sklepu Microsoft Store</a> <a class="button" href="/pl/">Zobacz, co potrafi</a></p>
+</main>
+<footer class="wrap foot">
+  <div class="signoff">
+    <p class="key">Naciśnij <span><kbd>PRTSCR</kbd>,</span> potem wklej.</p>
+    <p>Za darmo w <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Microsoft Store</a>, dla Windows 10&nbsp;i&nbsp;11.</p>
+  </div>
+  <nav aria-labelledby="foot-app-pl">
+    <p id="foot-app-pl">TaTyShot</p>
+    <a href="/pl/help/">Pomoc</a>
+    <a href="/pl/changelog/">Co nowego</a>
+    <a href="/pl/privacy/">Polityka prywatności</a>
+    <a href="/pl/licenses/">Licencje</a>
+    <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Zgłoś problem</a>
+  </nav>
+  <nav aria-labelledby="foot-uses-pl">
+    <p id="foot-uses-pl">Zastosowania</p>
+    <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
+    <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
+    <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
+    <a href="/pl/copy-text-from-screenshot/">Kopiowanie tekstu ze zrzutu ekranu</a>
+    <a href="/pl/screenshot-mcp-server/" aria-current="page">Serwer MCP dla agentów AI</a>
+  </nav>
+  <div class="base">
+    <p><img src="/img/mark.svg" width="20" height="20" alt="">© 2026 Oleksa Pavliuk</p>
+    <details class="pick">
+      <summary class="lang" aria-label="Język: Polski"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>POL</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="langs">
+        <a href="/screenshot-mcp-server/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="flag-en-foot-list"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path fill="#012169" d="M0,0h60v30h-60z"/><path stroke="#fff" stroke-width="6" d="M0,0L60,30M60,0L0,30"/><path stroke="#c8102e" stroke-width="4" clip-path="url(#flag-en-foot-list)" d="M0,0L60,30M60,0L0,30"/><path stroke="#fff" stroke-width="10" d="M30,0v30M0,15h60"/><path stroke="#c8102e" stroke-width="6" d="M30,0v30M0,15h60"/></svg><span>English</span></a>
+        <a href="/uk/screenshot-mcp-server/" hreflang="uk" lang="uk"><svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="none" aria-hidden="true"><path fill="#0057b7" d="M0,0h3v1h-3z"/><path fill="#ffd700" d="M0,1h3v1h-3z"/></svg><span>Українська</span></a>
+        <a href="/de/screenshot-mcp-server/" hreflang="de" lang="de"><svg class="flag" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><path fill="#000" d="M0,0h5v1h-5z"/><path fill="#dd0000" d="M0,1h5v1h-5z"/><path fill="#ffce00" d="M0,2h5v1h-5z"/></svg><span>Deutsch</span></a>
+        <a href="/pl/screenshot-mcp-server/" hreflang="pl" lang="pl" aria-current="true"><svg class="flag" viewBox="0 0 8 5" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0,0h8v2.5h-8z"/><path fill="#dc143c" d="M0,2.5h8v2.5h-8z"/></svg><span>Polski</span></a>
+      </div>
+    </details>
+  </div>
+</footer>
+</body>
+</html>
