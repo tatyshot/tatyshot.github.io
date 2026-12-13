@@ -1,1 +1,0 @@
-const picks=[...document.querySelectorAll(`.pick`)];addEventListener(`click`,e=>{for(let t of picks)t.open&&(!t.contains(e.target)||e.target.closest(`.langs a`))&&(t.open=!1)}),addEventListener(`keydown`,e=>{let t=picks.find(e=>e.open);e.key===`Escape`&&t&&(t.open=!1,t.querySelector(`summary`).focus())});

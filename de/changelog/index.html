@@ -14,10 +14,24 @@
 <link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/">
 <link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/changelog/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/changelog/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TaTyShot">
+<meta property="og:title" content="Neuerungen in TaTyShot">
+<meta property="og:description" content="Jede Version von TaTyShot: was neu ist, was besser funktioniert und was behoben wurde.">
+<meta property="og:url" content="https://tatyshot.github.io/de/changelog/">
+<meta property="og:image" content="https://tatyshot.github.io/img/share-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eine in TaTyShot markierte Webseite: eine Karte umrahmt, ihr Datum markiert, ein Pfeil und eine Beschriftung.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
-<script type="module" src="/pick.js"></script>
+<script type="module" src="/js/pick-reveal.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TaTyShot","item":"https://tatyshot.github.io/de/"},{"@type":"ListItem","position":2,"name":"Neuerungen","item":"https://tatyshot.github.io/de/changelog/"}]}</script>
 </head>
 <body>
@@ -28,8 +42,19 @@
 <nav class="nav" aria-label="Website">
 <a href="/de/#start">So funktioniert’s</a>
 <details class="pick drop">
-<summary>Anwendungsfälle<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="langs">
+<summary>Funktionen<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="langs wide">
+<p>Funktionen</p>
+<a href="/de/snap-to-windows/">Fenster und Fensterteile</a>
+<a href="/de/annotate-screenshots/">Screenshots markieren</a>
+<a href="/de/hide-private-data/">Private Daten verbergen</a>
+<a href="/de/copy-text/">Text aus einem Bild</a>
+<a href="/de/pin-screenshots/">Screenshots anheften</a>
+<a href="/de/screen-recording/">Bildschirmaufnahme</a>
+<a href="/de/scrolling-screenshot/">Scrollaufnahme</a>
+<a href="/de/step-by-step-guides/">Schritt-für-Schritt-Anleitungen</a>
+<a href="/de/ai-agents/">Für KI-Agenten</a>
+<p>Anwendungsfälle</p>
 <a href="/de/steps-recorder-alternative/">Alternative zur Schrittaufzeichnung</a>
 <a href="/de/snipping-tool-alternative/">Snipping-Tool-Alternative</a>
 <a href="/de/hide-private-data-in-screenshots/">Private Daten in Screenshots verbergen</a>
@@ -45,6 +70,16 @@
 <a href="/de/#start">So funktioniert’s</a>
 <a href="/de/help/">Hilfe</a>
 <a href="/de/changelog/" aria-current="page">Neuerungen</a>
+<p>Funktionen</p>
+<a href="/de/snap-to-windows/">Fenster und Fensterteile</a>
+<a href="/de/annotate-screenshots/">Screenshots markieren</a>
+<a href="/de/hide-private-data/">Private Daten verbergen</a>
+<a href="/de/copy-text/">Text aus einem Bild</a>
+<a href="/de/pin-screenshots/">Screenshots anheften</a>
+<a href="/de/screen-recording/">Bildschirmaufnahme</a>
+<a href="/de/scrolling-screenshot/">Scrollaufnahme</a>
+<a href="/de/step-by-step-guides/">Schritt-für-Schritt-Anleitungen</a>
+<a href="/de/ai-agents/">Für KI-Agenten</a>
 <p>Anwendungsfälle</p>
 <a href="/de/steps-recorder-alternative/">Alternative zur Schrittaufzeichnung</a>
 <a href="/de/snipping-tool-alternative/">Snipping-Tool-Alternative</a>
@@ -74,6 +109,64 @@
 <main id="main" class="wrap policy changelog">
 <h1>Neuerungen in TaTyShot</h1>
 <p class="lead">Die Einträge stehen auf Englisch.</p>
+<h2 id="v0-71-0">0.71.0</h2>
+<p class="date"><time datetime="2026-12-13">13. Dezember 2026</time></p>
+<h3>Neu</h3>
+<ul>
+<li>On the first start where Windows keeps a new icon under ^, a message says so once, and that you can drag it out to keep it in sight.</li>
+</ul>
+<h3>Verbesserungen</h3>
+<ul>
+<li>Capture scroll stands beside Photo, Video and Guide in the bottom bar. Its icon is a page: it turns gold and its lines roll when what is under the pointer scrolls, and they roll on the pill while a capture goes.</li>
+<li>The tray menu no longer has Hide icon and Open last screenshot. The icon shows whenever ТаТиШот runs, also where it was hidden before, and Quit closes the app.</li>
+</ul>
+<h2 id="v0-70-0">0.70.0</h2>
+<p class="date"><time datetime="2026-12-13">13. Dezember 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+<li>The welcome tour shows Capture scroll, played in small on its card, and Video, and names Copy text and Hide private data among the buttons. It is one step longer: the two about handling a pin are now one.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+<li>The tour's card on Guide no longer covers the bottom bar it points at on a small screen.</li>
+</ul>
+<h2 id="v0-69-1">0.69.1</h2>
+<p class="date"><time datetime="2026-12-13">13. Dezember 2026</time></p>
+<h3>Fehlerbehebungen</h3>
+<ul>
+<li>Starting ТаТиШот twice in a row, as by an impatient double click, no longer leaves it running with no tray icon and a dead hotkey until it is ended in Task Manager. Pressing the hotkey while a released overlay was being built again could freeze it the same way.</li>
+</ul>
+<h2 id="v0-69-0">0.69.0</h2>
+<p class="date"><time datetime="2026-12-12">12. Dezember 2026</time></p>
+<h3>Verbesserungen</h3>
+<ul>
+<li>Scroll capture is now Capture scroll. Point at a panel or page that scrolls, its edge gold, or select any area, such as a popup that scrolls on a web page in Firefox, and press Ctrl+L or Capture scroll at the top of the right toolbar, its icon a mouse scrolling down. Where the app does not say what scrolls, ТаТиШот sends it the wheel without moving the pointer, so nothing under it lights up in the picture, and turns the real wheel in the middle of the area only for an app that ignores that. ТаТиШот scrolls it to its top first, then takes everything down to its end as one picture (of a whole window, only the part that scrolls, such as Explorer's file list), with a pill counting the pixels; Esc stops it with what it has.</li>
+<li>While snapping, a part that scrolls has a gold edge: it is what Ctrl+L takes. Pointing at a row of a list that scrolls, such as a file in Explorer, the list's edge turns gold too: a click still takes the row, and Ctrl+L takes the list.</li>
+<li>The long picture then shows in place of the area, fit to the screen: drag its top or bottom edge to trim it, then Copy, Save, Save as, Email or Pin what is kept. It saves as WebP too when that is the format. In Video the same button says Record scroll: the page goes to its top, then records while ТаТиШот scrolls it to its end.</li>
+<li>No need to wait for Capture scroll: Ctrl+C or Ctrl+S while it runs copies or saves the whole picture the moment it ends, as Capture scroll's tooltip reminds, and its pill says which. If Esc stops the run, or the page changes as it scrolls, the long picture stays up to look at first.</li>
+<li>A page longer than 16 000 pixels is no longer cut off there: Capture scroll goes on to its end, and the picture goes on in parts of 16 000 pixels at most, cut between two lines. Copy puts the parts on the clipboard as files, which chat and mail apps take all at once; Save and Save as write a file for each (PNG when the format is WebP), Email attaches them all, and Copy text reads them all.</li>
+<li>Reading the text of a long picture can take a minute or more. A pill now says «Reading text…» meanwhile, for Copy text and for anything sent on with Hide private data on, and Esc stops it and leaves the picture up.</li>
+<li>For agents, <code>--shot --scroll</code> and MCP's <code>scroll: true</code> also start from the top of the page.</li>
+</ul>
+<h3>Fehlerbehebungen</h3>
+<ul>
+<li>ТаТиШот starts again by itself after the Microsoft Store updates it; until now it stayed closed until you started it. It takes effect from the update after this one, as the version being closed is the one that asks Windows for it.</li>
+<li>Copy text reads a tall picture as well as a short one, in a pin, <code>--shot --ocr</code> and MCP too. Over 4000 pixels, such as a long Capture scroll, it dropped parts of many lines.</li>
+<li>Capture scroll no longer stops after one view when the area is drawn a little past the window it scrolls, so that a strip of what is behind shows in it.</li>
+<li>Closing the overlay while Copy text still reads no longer puts the text on the clipboard later.</li>
+<li>Capture scroll takes a whole chat, such as VS Code's: it no longer loses its place after one view when a panel floats over the messages just above the input box (a card an extension shows), when each question stays pinned at the top as you scroll, or in Edge, which reported where its page was a step late. Ctrl+C and Ctrl+S during the run now work even when the scrolled app takes the keyboard, as Edge does.</li>
+<li>Capture scroll takes more kinds of page whole: a post with a chat button and a cookie bar over it (each now once, at the bottom), docs with a menu fixed beside the text (left out of the picture, as it would repeat down it), and a gallery whose pictures load as they come into view (ТаТиШот waits for them, so such a page takes a little longer).</li>
+<li>Scroll capture no longer loses its place in lists that pin rows under their header as they scroll, such as VS Code's Explorer, and never starts the picture over: when a page changes as it scrolls, the picture ends there and says so.</li>
+<li>Snap to parts of windows is now Snap to windows and their parts, and off it really is off: nothing lights up under the pointer, not even whole windows or the taskbar, and you drag the area you want.</li>
+</ul>
+<h2 id="v0-68-0">0.68.0</h2>
+<p class="date"><time datetime="2026-12-08">8. Dezember 2026</time></p>
+<h3>Neu</h3>
+<ul>
+<li>Scroll capture: select an area and press the new Scroll button (Ctrl+L). ТаТиШот scrolls what is under it down to the end and makes one tall picture of it, such as a whole web page or a long chat. The picture is copied and opens as a pin, and it is saved too when every copy is. Sticky headers and footers appear once. With the shield on, private data is hidden in the long picture too. Esc or a click stops it early.</li>
+<li>In Video, the same button records while ТаТиШот scrolls at a steady pace. The video stops by itself a second after the end of the page. Scroll on the bottom bar pauses the scrolling, and moving the pointer out of the area pauses it too.</li>
+<li>For agents: <code>--shot --scroll</code> on the command line and <code>scroll: true</code> on the MCP <code>capture</code> tool scroll a window or region into one tall PNG.</li>
+</ul>
 <h2 id="v0-67-0">0.67.0</h2>
 <p class="date"><time datetime="2026-12-06">6. Dezember 2026</time></p>
 <h3>Neu</h3>
@@ -632,7 +725,7 @@
 <footer class="wrap foot">
 <div class="signoff">
 <p class="key"><span><kbd>DRUCK</kbd> drücken,</span> dann einfügen.</p>
-<p>Kostenlos im <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-de">Microsoft Store</a>, für Windows 10&nbsp;und&nbsp;11.</p>
+<p>Kostenlos, für Windows 10&nbsp;und&nbsp;11.</p> <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-de"><picture><source media="(prefers-color-scheme: dark)" srcset="/img/store-de-light.svg"><img src="/img/store-de-dark.svg" width="183" height="44" loading="lazy" alt="Vom Microsoft Store herunterladen"></picture></a>
 </div>
 <nav aria-labelledby="foot-app-de">
 <p id="foot-app-de">TaTyShot</p>
@@ -641,6 +734,18 @@
 <a href="/de/privacy/">Datenschutzerklärung</a>
 <a href="/de/licenses/">Lizenzen</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Problem melden</a>
+</nav>
+<nav aria-labelledby="foot-features-de">
+<p id="foot-features-de">Funktionen</p>
+<a href="/de/snap-to-windows/">Fenster und Fensterteile</a>
+<a href="/de/annotate-screenshots/">Screenshots markieren</a>
+<a href="/de/hide-private-data/">Private Daten verbergen</a>
+<a href="/de/copy-text/">Text aus einem Bild</a>
+<a href="/de/pin-screenshots/">Screenshots anheften</a>
+<a href="/de/screen-recording/">Bildschirmaufnahme</a>
+<a href="/de/scrolling-screenshot/">Scrollaufnahme</a>
+<a href="/de/step-by-step-guides/">Schritt-für-Schritt-Anleitungen</a>
+<a href="/de/ai-agents/">Für KI-Agenten</a>
 </nav>
 <nav aria-labelledby="foot-uses-de">
 <p id="foot-uses-de">Anwendungsfälle</p>

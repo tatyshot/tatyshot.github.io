@@ -14,10 +14,24 @@
 <link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/">
 <link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/help/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/help/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ТаТиШот">
+<meta property="og:title" content="Довідка ТаТиШот">
+<meta property="og:description" content="Усі інструменти й клавіші ТаТиШот, інструмента для знімків екрана у Windows: довідка, що є в застосунку.">
+<meta property="og:url" content="https://tatyshot.github.io/uk/help/">
+<meta property="og:image" content="https://tatyshot.github.io/img/share-uk.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Сторінка з позначками ТаТиШот: картка обведена, дата позначена, стрілка й підпис.">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
-<script type="module" src="/pick.js"></script>
+<script type="module" src="/js/pick-reveal.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ТаТиШот","item":"https://tatyshot.github.io/uk/"},{"@type":"ListItem","position":2,"name":"Довідка","item":"https://tatyshot.github.io/uk/help/"}]}</script>
 </head>
 <body>
@@ -28,8 +42,19 @@
 <nav class="nav" aria-label="Сайт">
 <a href="/uk/#start">Як це працює</a>
 <details class="pick drop">
-<summary>Для чого<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="langs">
+<summary>Можливості<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="langs wide">
+<p>Можливості</p>
+<a href="/uk/snap-to-windows/">Вікно або його частина</a>
+<a href="/uk/annotate-screenshots/">Позначки на скріншоті</a>
+<a href="/uk/hide-private-data/">Приховати особисті дані</a>
+<a href="/uk/copy-text/">Текст із картинки</a>
+<a href="/uk/pin-screenshots/">Закріпити поверх вікон</a>
+<a href="/uk/screen-recording/">Запис екрана</a>
+<a href="/uk/scrolling-screenshot/">Знімок із прокручуванням</a>
+<a href="/uk/step-by-step-guides/">Покрокові інструкції</a>
+<a href="/uk/ai-agents/">Для ШІ-агентів</a>
+<p>Для чого</p>
 <a href="/uk/steps-recorder-alternative/">Заміна Записувача дій</a>
 <a href="/uk/snipping-tool-alternative/">Заміна Ножиць</a>
 <a href="/uk/hide-private-data-in-screenshots/">Сховати особисте на скріншоті</a>
@@ -45,6 +70,16 @@
 <a href="/uk/#start">Як це працює</a>
 <a href="/uk/help/" aria-current="page">Довідка</a>
 <a href="/uk/changelog/">Що нового</a>
+<p>Можливості</p>
+<a href="/uk/snap-to-windows/">Вікно або його частина</a>
+<a href="/uk/annotate-screenshots/">Позначки на скріншоті</a>
+<a href="/uk/hide-private-data/">Приховати особисті дані</a>
+<a href="/uk/copy-text/">Текст із картинки</a>
+<a href="/uk/pin-screenshots/">Закріпити поверх вікон</a>
+<a href="/uk/screen-recording/">Запис екрана</a>
+<a href="/uk/scrolling-screenshot/">Знімок із прокручуванням</a>
+<a href="/uk/step-by-step-guides/">Покрокові інструкції</a>
+<a href="/uk/ai-agents/">Для ШІ-агентів</a>
 <p>Для чого</p>
 <a href="/uk/steps-recorder-alternative/">Заміна Записувача дій</a>
 <a href="/uk/snipping-tool-alternative/">Заміна Ножиць</a>
@@ -101,6 +136,7 @@
 <symbol id="i-select-all" viewBox="0 0 24 24"><path d="M8 9a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1l0 -6 M12 20v.01 M16 20v.01 M8 20v.01 M4 20v.01 M4 16v.01 M4 12v.01 M4 8v.01 M4 4v.01 M8 4v.01 M12 4v.01 M16 4v.01 M20 4v.01 M20 8v.01 M20 12v.01 M20 16v.01 M20 20v.01"></path></symbol>
 <symbol id="i-camera" viewBox="0 0 24 24"><path d="M5 7h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2 M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"></path></symbol>
 <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7l16 0 M10 11l0 6 M14 11l0 6 M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12 M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></symbol>
+<symbol id="i-scroll" viewBox="0 0 24 24"><path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2 M8 8h8 M8 12h5 M8 16h8"></path></symbol>
 <symbol id="i-record" viewBox="0 0 24 24"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"></path></symbol>
 <symbol id="i-guide" viewBox="0 0 24 24"><path d="M11 6h9 M11 12h9 M12 18h8 M4 16a2 2 0 1 1 4 0c0 .591 -.5 1 -1 1.5l-3 2.5h4 M6 10v-6l-2 2"></path></symbol>
 <symbol id="i-stop" viewBox="0 0 24 24"><path d="M6 8a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8"></path></symbol>
@@ -114,6 +150,7 @@
 <a href="#shot">Знімок екрана</a>
 <a href="#send">Що далі</a>
 <a href="#video">Запис відео</a>
+<a href="#scroll">Прокручування</a>
 <a href="#guides">Покрокові інструкції</a>
 <a href="#marks">Позначки</a>
 <a href="#private">Особисті дані</a>
@@ -127,7 +164,7 @@
 <ul>
 <li>Натисніть гарячу клавішу (<kbd>PRTSCR</kbd> якщо ви її не змінили) або клацніть значок у треї: екран завмре.</li>
 <li>Клацніть вікно, щоб виділити його, протягніть, щоб виділити область, або натисніть <kbd>Ctrl+A</kbd> для всього екрана.</li>
-<li>Під вказівником підсвічується найменша частина: панель, картка, поле, рамка в грі чи на віддаленому робочому столі. Коліщатко миші бере більшу чи меншу, аж до вікна й усього монітора; клац забирає її, а її розмір видно біля вказівника. Щоб брати лише цілі вікна, вимкніть «Чіплятися до частин вікон» у налаштуваннях.</li>
+<li>Під вказівником підсвічується найменша частина: панель, картка, поле, рамка в грі чи на віддаленому робочому столі. Коліщатко миші бере більшу чи меншу, аж до вікна й усього монітора; клац забирає її, а її розмір видно біля вказівника. Щоб лише виділяти області, без підсвічування, вимкніть «Чіплятися до вікон і їхніх частин» у налаштуваннях.</li>
 <li>Тягніть краї чи кути, щоб підлаштувати її. Стрілки її пересувають; <kbd>Ctrl</kbd> зі стрілкою тягне її правий чи нижній край.</li>
 <li>Не виходить тягнути? Клацніть з Alt, пересуньте вказівник, клацніть ще раз.</li>
 <li>Натисніть гарячу клавішу ще раз, щоб зняти екран як є, разом із панелями.</li>
@@ -153,6 +190,17 @@
 <li><svg><use href="#i-pen"></use></svg><span>Під час запису інструменти малювання працюють, і намальоване потрапляє у відео; вказівник повертає мишу програмі.</span></li>
 </ul>
 <p class="mt-3 text-sm text-fg-dim">Перед першим записом Windows може запитати, чи дозволити ТаТиШот вимкнути жовту рамку, яку вона малює навколо екрана. Після «Ні» рамка лишається, доки ви не дозволите це в Параметрах Windows: конфіденційність і захист, межі знімків екрана.</p>
+</section>
+<section id="scroll" class="card guide">
+<h2 class="card-title">Прокручування</h2>
+<ul class="icons">
+<li><svg><use href="#i-scroll"></use></svg><span>Наведіть на панель чи сторінку, що прокручується: її край стане золотим, а на рядку списку, що прокручується, золотим стане край самого списку. Натисніть <kbd>Ctrl+L</kbd>: ТаТиШот прокрутить золоте на початок, а тоді зніме все до кінця одним знімком.</span></li>
+<li><svg><use href="#i-select"></use></svg><span><kbd>Ctrl+L</kbd> або «Зняти скрол» поруч із «Фото», «Відео» й «Інструкція» на нижній панелі бере виділення, коли воно є, а коли нічого не виділено й не золоте — вікно, підсвічене під вказівником, або весь екран.</span></li>
+<li><svg><use href="#i-copy"></use></svg><span>Поки триває знімання, Ctrl+C чи Ctrl+S копіює або зберігає увесь знімок, щойно воно закінчиться, і плашка показує, що саме. Якщо Esc зупинить знімання або сторінка зміниться під час прокручування, довгий знімок натомість лишиться на екрані.</span></li>
+<li><svg><use href="#i-camera"></use></svg><span>Поки триває знімання, плашка на області лічить пікселі, а Esc зупиняє його з тим, що вже знято. Потім довгий знімок стає на місце області, вписаний в екран: потягніть його верхній чи нижній край, щоб обрізати, а тоді копіюйте, зберігайте, закріплюйте чи надсилайте те, що лишилося. Esc відкидає його.</span></li>
+<li><svg><use href="#i-video"></use></svg><span>У режимі «Відео» кнопка каже «Записати скрол»: сторінка йде на початок, а тоді записується, поки ТаТиШот рівномірно прокручує її до кінця, і запис зупиняється за секунду після кінця. Та сама кнопка призупиняє прокручування, так само як вказівник, виведений за межі області.</span></li>
+</ul>
+<p class="mt-3 text-sm text-fg-dim">На довгому знімку не малюють: інструменти малювання відпочивають. Сторінки, що рухаються самі, як-от відео й слайд-шоу, можуть зшитися нерівно; якщо сторінка змінюється під час прокручування, знімок закінчується там. Меню, закріплене поруч зі сторінкою, до знімка не потрапляє, а сторінка, що довантажує зображення, коли вони з’являються, знімається трохи довше. Знімок, довший за 16 000 пікселів, ділиться на частини між двома рядками: «Копіювати» кладе їх у буфер обміну як файли, які чати й пошта беруть усі разом, а «Зберегти» записує кожну в окремий файл. З увімкненим щитом особисті дані приховано й у довгому знімку.</p>
 </section>
 <section id="guides" class="card guide">
 <h2 class="card-title">Покрокові інструкції</h2>
@@ -213,10 +261,9 @@
 <section id="tray" class="card guide">
 <h2 class="card-title">Трей, гаряча клавіша й оновлення</h2>
 <ul>
-<li>ТаТиШот живе в треї, біля годинника (під ^, коли Windows його ховає). Його меню записує відео чи інструкцію, відкриває ваш останній знімок, вашу теку, налаштування й цю довідку, а також зупиняє запис.</li>
+<li>ТаТиШот живе в треї, біля годинника (під ^, коли Windows його ховає). Його меню записує відео чи інструкцію, відкриває вашу теку, налаштування й цю довідку, а також зупиняє запис.</li>
 <li>Якщо <kbd>PRTSCR</kbd> відкриває «Ножиці», налаштування підкажуть, як її звільнити або вибрати іншу клавішу.</li>
 <li>Він запускається разом із Windows; це можна вимкнути в налаштуваннях.</li>
-<li>«Сховати значок» у його меню прибирає значок, навіть після перезапуску, а гаряча клавіша й далі працює. Щоб повернути його, знову запустіть ТаТиШот із меню «Пуск».</li>
 <li>ТаТиШот оновлює Microsoft Store; «Перевірити оновлення» в меню трею відкриває його сторінку там. <a href="/uk/changelog/">Що нового в кожній версії</a></li>
 <li>Налаштування можуть зберігати історію з пошуком: останні 200 знімків, які можна знайти за словом на них. Вона вимкнена, доки ви її не ввімкнете.</li>
 </ul>
@@ -234,7 +281,7 @@
 <footer class="wrap foot">
 <div class="signoff">
 <p class="key">Натисни <kbd>PRTSCR</kbd> і встав.</p>
-<p>Безкоштовно в <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-uk">Microsoft Store</a>, для Windows 10&nbsp;і&nbsp;11.</p>
+<p>Безкоштовно, для Windows 10&nbsp;і&nbsp;11.</p> <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-uk"><picture><source media="(prefers-color-scheme: dark)" srcset="/img/store-uk-light.svg"><img src="/img/store-uk-dark.svg" width="161" height="44" loading="lazy" alt="Завантажити з Microsoft Store"></picture></a>
 </div>
 <nav aria-labelledby="foot-app-uk">
 <p id="foot-app-uk">ТаТиШот</p>
@@ -243,6 +290,18 @@
 <a href="/uk/privacy/">Політика конфіденційності</a>
 <a href="/uk/licenses/">Ліцензії</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Повідомити про проблему</a>
+</nav>
+<nav aria-labelledby="foot-features-uk">
+<p id="foot-features-uk">Можливості</p>
+<a href="/uk/snap-to-windows/">Вікно або його частина</a>
+<a href="/uk/annotate-screenshots/">Позначки на скріншоті</a>
+<a href="/uk/hide-private-data/">Приховати особисті дані</a>
+<a href="/uk/copy-text/">Текст із картинки</a>
+<a href="/uk/pin-screenshots/">Закріпити поверх вікон</a>
+<a href="/uk/screen-recording/">Запис екрана</a>
+<a href="/uk/scrolling-screenshot/">Знімок із прокручуванням</a>
+<a href="/uk/step-by-step-guides/">Покрокові інструкції</a>
+<a href="/uk/ai-agents/">Для ШІ-агентів</a>
 </nav>
 <nav aria-labelledby="foot-uses-uk">
 <p id="foot-uses-uk">Для чого</p>

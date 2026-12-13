@@ -1,0 +1,1 @@
+{let e=performance.getEntriesByName(new URL(`/style.css`,location.href).href)[0];e&&e.transferSize<1e3&&document.documentElement.classList.add(`again`)}

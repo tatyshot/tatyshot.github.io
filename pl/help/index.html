@@ -14,10 +14,24 @@
 <link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/">
 <link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/help/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/help/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TaTyShot">
+<meta property="og:title" content="Pomoc TaTyShot">
+<meta property="og:description" content="Każde narzędzie i każdy skrót TaTyShot, narzędzia do zrzutów ekranu w systemie Windows: pomoc dołączona do aplikacji.">
+<meta property="og:url" content="https://tatyshot.github.io/pl/help/">
+<meta property="og:image" content="https://tatyshot.github.io/img/share-pl.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Strona internetowa oznaczona w TaTyShot: jedna karta w ramce, jej data zaznaczona, strzałka i podpis.">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
-<script type="module" src="/pick.js"></script>
+<script type="module" src="/js/pick-reveal.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TaTyShot","item":"https://tatyshot.github.io/pl/"},{"@type":"ListItem","position":2,"name":"Pomoc","item":"https://tatyshot.github.io/pl/help/"}]}</script>
 </head>
 <body>
@@ -28,8 +42,19 @@
 <nav class="nav" aria-label="Strona">
 <a href="/pl/#start">Jak to działa</a>
 <details class="pick drop">
-<summary>Zastosowania<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="langs">
+<summary>Funkcje<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="langs wide">
+<p>Funkcje</p>
+<a href="/pl/snap-to-windows/">Okno lub jego część</a>
+<a href="/pl/annotate-screenshots/">Oznaczanie zrzutów</a>
+<a href="/pl/hide-private-data/">Ukrywanie danych prywatnych</a>
+<a href="/pl/copy-text/">Tekst z obrazu</a>
+<a href="/pl/pin-screenshots/">Przypinanie zrzutów</a>
+<a href="/pl/screen-recording/">Nagrywanie ekranu</a>
+<a href="/pl/scrolling-screenshot/">Przewijane zrzuty</a>
+<a href="/pl/step-by-step-guides/">Instrukcje krok po kroku</a>
+<a href="/pl/ai-agents/">Dla agentów AI</a>
+<p>Zastosowania</p>
 <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
 <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
 <a href="/pl/hide-private-data-in-screenshots/">Ukrywanie danych na zrzutach ekranu</a>
@@ -45,6 +70,16 @@
 <a href="/pl/#start">Jak to działa</a>
 <a href="/pl/help/" aria-current="page">Pomoc</a>
 <a href="/pl/changelog/">Co nowego</a>
+<p>Funkcje</p>
+<a href="/pl/snap-to-windows/">Okno lub jego część</a>
+<a href="/pl/annotate-screenshots/">Oznaczanie zrzutów</a>
+<a href="/pl/hide-private-data/">Ukrywanie danych prywatnych</a>
+<a href="/pl/copy-text/">Tekst z obrazu</a>
+<a href="/pl/pin-screenshots/">Przypinanie zrzutów</a>
+<a href="/pl/screen-recording/">Nagrywanie ekranu</a>
+<a href="/pl/scrolling-screenshot/">Przewijane zrzuty</a>
+<a href="/pl/step-by-step-guides/">Instrukcje krok po kroku</a>
+<a href="/pl/ai-agents/">Dla agentów AI</a>
 <p>Zastosowania</p>
 <a href="/pl/steps-recorder-alternative/">Alternatywa dla Rejestratora kroków</a>
 <a href="/pl/snipping-tool-alternative/">Alternatywa dla Narzędzia Wycinanie</a>
@@ -101,6 +136,7 @@
 <symbol id="i-select-all" viewBox="0 0 24 24"><path d="M8 9a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1l0 -6 M12 20v.01 M16 20v.01 M8 20v.01 M4 20v.01 M4 16v.01 M4 12v.01 M4 8v.01 M4 4v.01 M8 4v.01 M12 4v.01 M16 4v.01 M20 4v.01 M20 8v.01 M20 12v.01 M20 16v.01 M20 20v.01"></path></symbol>
 <symbol id="i-camera" viewBox="0 0 24 24"><path d="M5 7h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2 M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"></path></symbol>
 <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7l16 0 M10 11l0 6 M14 11l0 6 M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12 M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></symbol>
+<symbol id="i-scroll" viewBox="0 0 24 24"><path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2 M8 8h8 M8 12h5 M8 16h8"></path></symbol>
 <symbol id="i-record" viewBox="0 0 24 24"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"></path></symbol>
 <symbol id="i-guide" viewBox="0 0 24 24"><path d="M11 6h9 M11 12h9 M12 18h8 M4 16a2 2 0 1 1 4 0c0 .591 -.5 1 -1 1.5l-3 2.5h4 M6 10v-6l-2 2"></path></symbol>
 <symbol id="i-stop" viewBox="0 0 24 24"><path d="M6 8a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8"></path></symbol>
@@ -114,6 +150,7 @@
 <a href="#shot">Robienie zrzutu ekranu</a>
 <a href="#send">Co dalej</a>
 <a href="#video">Nagrywanie wideo</a>
+<a href="#scroll">Przewijane zrzuty</a>
 <a href="#guides">Instrukcje krok po kroku</a>
 <a href="#marks">Oznaczanie</a>
 <a href="#private">Dane prywatne</a>
@@ -127,7 +164,7 @@
 <ul>
 <li>Naciśnij swój skrót klawiaturowy (<kbd>PRTSCR</kbd> – o ile go nie zmieniono) albo kliknij ikonę w zasobniku: ekran zostaje zamrożony.</li>
 <li>Kliknij okno, aby je zaznaczyć, przeciągnij, aby zaznaczyć obszar, albo naciśnij <kbd>Ctrl+A</kbd> – zaznaczysz cały ekran.</li>
-<li>Pod wskaźnikiem podświetla się najmniejsza część: panel, karta, pole, ramka w grze lub na pulpicie zdalnym. Kółko myszy przechodzi do większej lub mniejszej, aż do okna i całego monitora; kliknięcie ją zaznacza, a jej rozmiar widać obok wskaźnika. Aby przyciągać tylko całe okna, wyłącz „Przyciągaj do części okien” w ustawieniach.</li>
+<li>Pod wskaźnikiem podświetla się najmniejsza część: panel, karta, pole, ramka w grze lub na pulpicie zdalnym. Kółko myszy przechodzi do większej lub mniejszej, aż do okna i całego monitora; kliknięcie ją zaznacza, a jej rozmiar widać obok wskaźnika. Aby tylko zaznaczać obszary, bez podświetlania, wyłącz „Przyciągaj do okien i ich części” w ustawieniach.</li>
 <li>Przeciągaj krawędzie lub narożniki, aby dopasować zaznaczenie. Klawisze strzałek je przesuwają; <kbd>Ctrl</kbd> ze strzałką przesuwa jego prawą lub dolną krawędź.</li>
 <li>Nie da się przeciągnąć? Kliknij raz z Alt, przesuń, kliknij ponownie.</li>
 <li>Naciśnij skrót klawiaturowy ponownie, aby uchwycić ekran taki, jaki jest teraz, razem z paskami.</li>
@@ -153,6 +190,17 @@
 <li><svg><use href="#i-pen"></use></svg><span>Podczas nagrywania narzędzia rysowania nadal działają, a to, co narysujesz, trafia do wideo; narzędzie „Wskaźnik” oddaje sterowanie myszą aplikacji.</span></li>
 </ul>
 <p class="mt-3 text-sm text-fg-dim">Przed pierwszym nagraniem system Windows może zapytać, czy aplikacja ТаТиШот może wyłączyć żółtą ramkę, którą system rysuje wokół ekranu. Po odpowiedzi „Nie” ramka zostaje, dopóki nie zezwolisz na to w Ustawieniach, w sekcji Prywatność i zabezpieczenia, w opcji obramowania zrzutów ekranu.</p>
+</section>
+<section id="scroll" class="card guide">
+<h2 class="card-title">Przewijane zrzuty</h2>
+<ul class="icons">
+<li><svg><use href="#i-scroll"></use></svg><span>Wskaż panel lub stronę, która się przewija: jej krawędź stanie się złota, a na wierszu listy, która się przewija, złota stanie się krawędź listy. Naciśnij <kbd>Ctrl+L</kbd>: ТаТиШот przewinie to, co złote, na początek, a potem zrobi zrzut wszystkiego do końca jako jeden obraz.</span></li>
+<li><svg><use href="#i-select"></use></svg><span><kbd>Ctrl+L</kbd> albo „Przewijany zrzut” obok „Zdjęcie”, „Wideo” i „Instrukcja” na dolnym pasku bierze zaznaczenie, jeśli jest, a gdy nic nie jest złote ani zaznaczone — okno podświetlone pod wskaźnikiem lub cały ekran.</span></li>
+<li><svg><use href="#i-copy"></use></svg><span>W trakcie Ctrl+C lub Ctrl+S kopiuje albo zapisuje cały obraz, gdy tylko zrzut się skończy, a plakietka pokazuje, co z nich. Jeśli Esc zatrzyma zrzut albo strona zmieni się podczas przewijania, długi obraz zostaje zamiast tego na ekranie.</span></li>
+<li><svg><use href="#i-camera"></use></svg><span>W trakcie plakietka na obszarze liczy piksele, a Esc zatrzymuje zrzut z tym, co już zebrano. Długi obraz staje potem w miejscu obszaru, dopasowany do ekranu: przeciągnij jego górną lub dolną krawędź, aby go przyciąć, a następnie skopiuj, zapisz, przypnij lub wyślij to, co zostało. Esc go odrzuca.</span></li>
+<li><svg><use href="#i-video"></use></svg><span>W trybie Wideo przycisk mówi „Nagraj przewijanie”: strona wraca na początek, a potem jest nagrywana, gdy ТаТиШот równo przewija ją do końca; nagrywanie kończy się sekundę po końcu. Ten sam przycisk wstrzymuje przewijanie, podobnie jak wyprowadzenie wskaźnika poza obszar.</span></li>
+</ul>
+<p class="mt-3 text-sm text-fg-dim">Na długim obrazie się nie rysuje: narzędzia rysowania odpoczywają. Strony, które poruszają się same, np. filmy i pokazy slajdów, mogą nie połączyć się równo; jeśli strona zmienia się podczas przewijania, obraz kończy się w tym miejscu. Menu przypięte obok strony nie trafia do obrazu, a strona, która wczytuje obrazy dopiero, gdy się pojawiają, trwa nieco dłużej. Obraz dłuższy niż 16 000 pikseli dzieli się na części między dwoma wierszami: Kopiuj umieszcza je w schowku jako pliki, które aplikacje czatu i poczty biorą naraz, a Zapisz zapisuje każdą w osobnym pliku. Przy włączonej tarczy dane prywatne są ukryte także na długim obrazie.</p>
 </section>
 <section id="guides" class="card guide">
 <h2 class="card-title">Instrukcje krok po kroku</h2>
@@ -213,10 +261,9 @@
 <section id="tray" class="card guide">
 <h2 class="card-title">Zasobnik, skrót klawiaturowy i aktualizacje</h2>
 <ul>
-<li>Aplikacja ТаТиШот działa w zasobniku, obok zegara (pod strzałką ^, gdy system Windows ją ukrywa). Z jej menu nagrasz wideo lub instrukcję, otworzysz ostatni zrzut, folder zrzutów, ustawienia i tę pomoc oraz zatrzymasz nagrywanie.</li>
+<li>Aplikacja ТаТиШот działa w zasobniku, obok zegara (pod strzałką ^, gdy system Windows ją ukrywa). Z jej menu nagrasz wideo lub instrukcję, otworzysz folder zrzutów, ustawienia i tę pomoc oraz zatrzymasz nagrywanie.</li>
 <li>Jeśli <kbd>PRTSCR</kbd> otwiera zamiast tego Narzędzie Wycinanie, ustawienia pokażą, jak go zwolnić albo wybrać inny klawisz.</li>
 <li>Uruchamia się z systemem Windows; można to wyłączyć w ustawieniach.</li>
-<li>„Ukryj ikonę” w menu zasobnika usuwa ikonę, także po ponownym uruchomieniu, a skrót klawiaturowy nadal działa. Aby ją przywrócić, uruchom aplikację ТаТиШот ponownie z menu Start.</li>
 <li>Aplikację ТаТиШот aktualizuje sklep Microsoft Store; „Sprawdź aktualizacje” w menu zasobnika otwiera tam jej stronę. <a href="/pl/changelog/">Co nowego w każdej wersji</a></li>
 <li>Ustawienia mogą prowadzić historię z wyszukiwaniem: ostatnie 200 zrzutów, które znajdziesz po słowie na nich. Jest wyłączona, dopóki jej nie włączysz.</li>
 </ul>
@@ -234,7 +281,7 @@
 <footer class="wrap foot">
 <div class="signoff">
 <p class="key">Naciśnij <span><kbd>PRTSCR</kbd>,</span> potem wklej.</p>
-<p>Za darmo w <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl">Microsoft Store</a>, dla Windows 10&nbsp;i&nbsp;11.</p>
+<p>Za darmo, dla Windows 10&nbsp;i&nbsp;11.</p> <a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-pl"><picture><source media="(prefers-color-scheme: dark)" srcset="/img/store-pl-light.svg"><img src="/img/store-pl-dark.svg" width="161" height="44" loading="lazy" alt="Pobierz ze sklepu Microsoft Store"></picture></a>
 </div>
 <nav aria-labelledby="foot-app-pl">
 <p id="foot-app-pl">TaTyShot</p>
@@ -243,6 +290,18 @@
 <a href="/pl/privacy/">Polityka prywatności</a>
 <a href="/pl/licenses/">Licencje</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Zgłoś problem</a>
+</nav>
+<nav aria-labelledby="foot-features-pl">
+<p id="foot-features-pl">Funkcje</p>
+<a href="/pl/snap-to-windows/">Okno lub jego część</a>
+<a href="/pl/annotate-screenshots/">Oznaczanie zrzutów</a>
+<a href="/pl/hide-private-data/">Ukrywanie danych prywatnych</a>
+<a href="/pl/copy-text/">Tekst z obrazu</a>
+<a href="/pl/pin-screenshots/">Przypinanie zrzutów</a>
+<a href="/pl/screen-recording/">Nagrywanie ekranu</a>
+<a href="/pl/scrolling-screenshot/">Przewijane zrzuty</a>
+<a href="/pl/step-by-step-guides/">Instrukcje krok po kroku</a>
+<a href="/pl/ai-agents/">Dla agentów AI</a>
 </nav>
 <nav aria-labelledby="foot-uses-pl">
 <p id="foot-uses-pl">Zastosowania</p>

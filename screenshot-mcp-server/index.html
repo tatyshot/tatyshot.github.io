@@ -14,10 +14,24 @@
 <link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/">
 <link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/screenshot-mcp-server/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/screenshot-mcp-server/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TaTyShot">
+<meta property="og:title" content="Screenshot MCP server for AI agents on Windows | TaTyShot">
+<meta property="og:description" content="Let an AI agent see your screen: tatyshot --mcp captures screens, windows and regions, reads text offline and records step-by-step guides, private data hidden.">
+<meta property="og:url" content="https://tatyshot.github.io/screenshot-mcp-server/">
+<meta property="og:image" content="https://tatyshot.github.io/img/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A web page marked up in TaTyShot: one card boxed, its date marked, an arrow and a label.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
-<script type="module" src="/pick.js"></script>
+<script type="module" src="/js/pick-reveal.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TaTyShot","item":"https://tatyshot.github.io/"},{"@type":"ListItem","position":2,"name":"MCP server for AI agents","item":"https://tatyshot.github.io/screenshot-mcp-server/"}]}</script>
 </head>
 <body>
@@ -28,8 +42,19 @@
 <nav class="nav" aria-label="Site">
 <a href="/#start">How it works</a>
 <details class="pick drop">
-<summary>Uses<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="langs">
+<summary>Features<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="langs wide">
+<p>Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
+<p>Uses</p>
 <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
 <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
 <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
@@ -45,6 +70,16 @@
 <a href="/#start">How it works</a>
 <a href="/help/">Help</a>
 <a href="/changelog/">What’s new</a>
+<p>Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
 <p>Uses</p>
 <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
 <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
@@ -74,32 +109,33 @@
 <main id="main" class="wrap policy screenshot-mcp-server">
 <h1>A screenshot MCP server for AI agents on Windows</h1>
 <p class="lead">TaTyShot is also an MCP server. Add it to Claude Code, Claude Desktop or any agent that runs MCP servers over stdio, and the agent can look at your screen, ask you to point at something, read text, and write a guide of what it does.</p>
-<h2>Add it to your agent</h2>
+<h2>How do I add it to Claude Code or another agent?</h2>
 <p>Install TaTyShot from the Microsoft Store: its package puts <code>tatyshot.exe</code> on the PATH. Then, for Claude Code:</p>
 <pre><code>claude mcp add tatyshot -- tatyshot.exe --mcp</code></pre>
 <p>Other clients take the command <code>tatyshot.exe</code> with the argument <code>--mcp</code>.</p>
-<h2>Its tools</h2>
+<h2>What can an agent do with it?</h2>
 <ul>
 <li><code>capture</code>: the whole screen, one monitor, one window (even behind others) or a region, with or without the pointer.</li>
 <li><code>select_area</code>: you select an area and press Enter; the agent gets the picture.</li>
-<li><code>read_text</code>: the text on the screen, a monitor, a window or a region, read offline in English, Ukrainian, Polish and German.</li>
+<li><code>read_text</code>: the text on the screen, a monitor, a window or a region, read offline.</li>
 <li><code>last_screenshot</code>: the newest screenshot you took.</li>
 <li><code>search_history</code>: your screenshot history, searched by words in it, when you turned history on.</li>
 <li><code>start_guide</code>, <code>guide_step</code>, <code>guide_note</code>, <code>finish_guide</code>: a step-by-step guide of what the agent does, saved as one web page or Markdown.</li>
 </ul>
-<h2>Private by default</h2>
-<p>What an agent captures has emails, phone and card numbers, keys, tokens and faces hidden, unless it asks otherwise. While an agent records a guide, a red frame shows you what is being recorded.</p>
-<h2>Or from the command line</h2>
-<pre><code>tatyshot --shot [--region x,y,w,h | --monitor N | --window [title]] [--cursor] [--ocr] [--redact] [--out f.png]
+<h2>Does the agent see my private data?</h2>
+<p>Not by default. What an agent captures has emails, phone and card numbers, keys, tokens and faces hidden, unless it asks otherwise. While an agent records a guide, a red frame shows you what is being recorded.</p>
+<h2>How do I take a screenshot from the command line?</h2>
+<pre><code>tatyshot --shot [--region x,y,w,h | --monitor N | --window [title]] [--cursor] [--ocr] [--redact] [--scroll] [--out f.png]
 tatyshot --select [--redact] [--out f.png]
 tatyshot --last</code></pre>
 <p><code>--shot</code> and <code>--last</code> work without the app running; <code>--select</code> lets you pick the area and prints its path.</p>
-<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en">Get it from the Microsoft Store</a> <a class="button" href="/">See everything it does</a></p>
+<p>Step by step, with an animation: <a href="/ai-agents/">For AI agents</a></p>
+<p class="actions"><a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en"><picture><source media="(prefers-color-scheme: dark)" srcset="/img/store-en-light.svg"><img src="/img/store-en-dark.svg" width="161" height="44" loading="lazy" alt="Download from the Microsoft Store"></picture></a> <a class="button" href="/">See everything it does</a></p>
 </main>
 <footer class="wrap foot">
 <div class="signoff">
 <p class="key">Press <span><kbd>PRTSCR</kbd>,</span> then paste.</p>
-<p>Free on the <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en">Microsoft Store</a>, for Windows 10&nbsp;and&nbsp;11.</p>
+<p>Free, for Windows 10&nbsp;and&nbsp;11.</p>
 </div>
 <nav aria-labelledby="foot-app-en">
 <p id="foot-app-en">TaTyShot</p>
@@ -108,6 +144,18 @@ tatyshot --last</code></pre>
 <a href="/privacy/">Privacy policy</a>
 <a href="/licenses/">Licences</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
+</nav>
+<nav aria-labelledby="foot-features-en">
+<p id="foot-features-en">Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
 </nav>
 <nav aria-labelledby="foot-uses-en">
 <p id="foot-uses-en">Uses</p>

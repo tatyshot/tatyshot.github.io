@@ -16,17 +16,6 @@
 <link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/">
 <link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/">
-<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css">
-<script src="/vendor/gsap.min.js" defer></script>
-<script src="/vendor/ScrollTrigger.min.js" defer></script>
-<script src="/vendor/ScrollSmoother.min.js" defer></script>
-<script type="module" src="/frozen.js"></script>
-<script type="module" src="/motion.js"></script>
-<script type="module" src="/pick.js"></script>
-<script type="module" src="/home.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TaTyShot">
 <meta property="og:title" content="TaTyShot: a free screenshot tool for Windows">
@@ -41,7 +30,15 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="pl_PL">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TaTyShot","alternateName":"ТаТиШот","description":"A screenshot tool for Windows: select part of the screen, mark it up, hide what others shouldn't see, then copy, save, email or pin it, record it as a video, or record a step-by-step guide.","url":"https://tatyshot.github.io/","inLanguage":"en","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","downloadUrl":"https://apps.microsoft.com/detail/9NHB6DM76DQT","screenshot":"https://tatyshot.github.io/img/01-annotate-en-1920.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Oleksa Pavliuk"},"image":"https://tatyshot.github.io/apple-touch-icon.png","featureList":["Screenshots of a window, a part of it or any area","Annotation: arrows, boxes, numbered steps, highlighter, text","Hide private data: emails, phone and card numbers, IBANs, keys, faces","Copy text from a screenshot (offline OCR, English, Ukrainian, Polish and German)","Pin screenshots on top","Screen recording to MP4","Step-by-step guides from your clicks","Command line and MCP server for AI agents"],"sameAs":["https://apps.microsoft.com/detail/9NHB6DM76DQT","https://github.com/tatyshot"]}</script>
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script src="/boot.js"></script>
+<link rel="stylesheet" href="/css/cards.css">
+<script src="/js/gsap-ScrollTrigger-ScrollSmoother.js" defer></script>
+<script type="module" src="/js/frozen-motion-pick-reveal-cards-home.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TaTyShot","alternateName":"ТаТиШот","description":"A screenshot tool for Windows: select part of the screen, mark it up, hide what others shouldn't see, then copy, save, email or pin it, record it as a video, or record a step-by-step guide.","url":"https://tatyshot.github.io/","inLanguage":"en","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","downloadUrl":"https://apps.microsoft.com/detail/9NHB6DM76DQT","screenshot":"https://tatyshot.github.io/img/01-annotate-en-1920.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Oleksa Pavliuk"},"image":"https://tatyshot.github.io/apple-touch-icon.png","featureList":["Screenshots of a window, a part of it or any area","Scrolling screenshots of a whole page, chat or list","Annotation: arrows, boxes, highlighter, text, ruler, angle","Hide private data: emails, phone and card numbers, IBANs, keys, faces","Copy text from a screenshot (offline OCR)","Pin screenshots on top","Screen recording to MP4","Step-by-step guides with numbered steps, recorded from your clicks","Command line and MCP server for AI agents"],"sameAs":["https://apps.microsoft.com/detail/9NHB6DM76DQT","https://github.com/tatyshot"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ТаТиШот","alternateName":["TaTyShot","tatyshot.github.io"],"url":"https://tatyshot.github.io/"}</script>
 </head>
 <body>
@@ -52,8 +49,19 @@
 <nav class="nav" aria-label="Site">
 <a href="#start">How it works</a>
 <details class="pick drop">
-<summary>Uses<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="langs">
+<summary>Features<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="langs wide">
+<p>Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
+<p>Uses</p>
 <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
 <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
 <a href="/hide-private-data-in-screenshots/">Hide private data in screenshots</a>
@@ -69,6 +77,16 @@
 <a href="#start">How it works</a>
 <a href="/help/">Help</a>
 <a href="/changelog/">What’s new</a>
+<p>Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
 <p>Uses</p>
 <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
 <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
@@ -94,17 +112,6 @@
 </nav>
 <a class="get" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en">Get it free</a>
 </header>
-<nav class="rail" aria-label="Chapters">
-<ol>
-<li><a href="#start"><span>01</span> Freeze</a></li>
-<li><a href="#mark"><span>02</span> Mark</a></li>
-<li><a href="#hide"><span>03</span> Hide</a></li>
-<li><a href="#pin"><span>04</span> Pin</a></li>
-<li><a href="#record"><span>05</span> Record</a></li>
-<li><a href="#guide"><span>06</span> Guide</a></li>
-<li><a href="#send"><span>07</span> Send</a></li>
-</ol>
-</nav>
 <main id="main">
 <section class="hero" aria-labelledby="hero-title">
 <img class="frozen" src="/img/01-annotate-en-960.webp" srcset="/img/01-annotate-en-960.webp 960w, /img/01-annotate-en-1920.webp 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="A mountain-trips web page with one trip card boxed, its date marked, an arrow and a text label, all drawn in TaTyShot.">
@@ -126,7 +133,7 @@
 <section class="chapter dark" id="start" aria-labelledby="start-title">
 <div class="body">
 <div class="head">
-<p class="eyebrow">01 · Freeze</p>
+<p class="eyebrow">How it works</p>
 <h2 id="start-title">Your first screenshot, in three moves.</h2>
 </div>
 <ol class="moves">
@@ -155,176 +162,68 @@
 <p>Mark it up if you like, then Ctrl+C copies it. Paste it into a chat, a ticket or an email.</p>
 </li>
 </ol>
-<div class="split">
-<div class="text">
-<h3>Click just the part you need.</h3>
-<p>Point at a window and the panel, card or field under the pointer lights up, with its size. The mouse wheel goes to a bigger or smaller part; a click takes it.</p>
-<p><a href="/snipping-tool-alternative/">Why use it instead of the Snipping Tool</a></p>
-</div>
-<figure class="shot">
-<img src="/img/10-parts-en-960.webp" srcset="/img/10-parts-en-960.webp 960w, /img/10-parts-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A mountain-trips page with one trip card lit up, ready for a click, and its size beside it.">
-</figure>
-</div>
 </div>
 </section>
-<section class="chapter light" id="mark" aria-labelledby="mark-title">
+<section class="chapter light" id="features" aria-labelledby="features-title">
 <div class="body">
 <div class="head">
-<p class="eyebrow">02 · Mark</p>
-<h2 id="mark-title">Number the steps for a colleague.</h2>
-<p class="lead">Annotate screenshots with arrows, boxes, numbered steps, a highlighter and text, in eight colors and five sizes. Changed your mind? Move, turn, recolor or undo. A ruler in pixels and an angle in degrees measure right on the frozen screen.</p>
+<p class="eyebrow">Features</p>
+<h2 id="features-title">More than a screenshot.</h2>
 </div>
-<div class="stack">
-<img class="back" src="/img/04-measure-960.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="A floor plan measured with two rulers and an angle.">
-<figure class="front">
-<img src="/img/05-steps-en-960.webp" srcset="/img/05-steps-en-960.webp 960w, /img/05-steps-en-1920.webp 1920w" sizes="(min-width: 64rem) 55vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A settings page with numbered steps, an underline and the color palette open.">
-</figure>
+<svg class="sprite" aria-hidden="true"><symbol id="i-grip" viewBox="0 0 24 24"><path d="M4 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M18 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></symbol><symbol id="i-select" viewBox="0 0 24 24"><path d="M7.904 17.563a1.2 1.2 0 0 0 2.228 .308l2.09 -3.093l4.907 4.907a1.067 1.067 0 0 0 1.509 0l1.047 -1.047a1.067 1.067 0 0 0 0 -1.509l-4.907 -4.907l3.113 -2.09a1.2 1.2 0 0 0 -.309 -2.228l-13.582 -3.904l3.904 13.563" /></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4 M13.5 6.5l4 4" /></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M17 7l-10 10 M8 7l9 0l0 9" /></symbol><symbol id="i-rect" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /></symbol><symbol id="i-ruler" viewBox="0 0 24 24"><path d="M19.875 12c.621 0 1.125 .512 1.125 1.143v5.714c0 .631 -.504 1.143 -1.125 1.143h-15.875a1 1 0 0 1 -1 -1v-5.857c0 -.631 .504 -1.143 1.125 -1.143h15.75 M9 12v2 M6 12v3 M12 12v3 M18 12v3 M15 12v2 M3 3v4 M3 5h18 M21 3v4" /></symbol><symbol id="i-pixelate" viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12 M10 8v8 M14 8v8 M8 10h8 M8 14h8" /></symbol><symbol id="i-text" viewBox="0 0 24 24"><path d="M4 20l3 0 M14 20l7 0 M6.9 15l6.9 0 M10.2 6.3l5.8 13.7 M5 20l6 -16l2 0l7 16" /></symbol><symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14l-4 -4l4 -4 M5 10h11a4 4 0 1 1 0 8h-1" /></symbol><symbol id="i-redo" viewBox="0 0 24 24"><path d="M15 14l4 -4l-4 -4 M19 10h-11a4 4 0 1 0 0 8h1" /></symbol><symbol id="i-copy" viewBox="0 0 24 24"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666 M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></symbol><symbol id="i-save" viewBox="0 0 24 24"><path d="M6 4h10l4 4v10a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2 M10 14a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M14 4l0 4l-6 0l0 -4" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10 M3 7l9 6l9 -6" /></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M15 4.5l-4 4l-4 1.5l-1.5 1.5l7 7l1.5 -1.5l1.5 -4l4 -4 M9 15l-4.5 4.5 M14.5 4l5.5 5.5" /></symbol><symbol id="i-video" viewBox="0 0 24 24"><path d="M15 10l4.553 -2.276a1 1 0 0 1 1.447 .894v6.764a1 1 0 0 1 -1.447 .894l-4.553 -2.276v-4 M3 8a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6l-12 12 M6 6l12 12" /></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M5 7h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2 M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /></symbol><symbol id="i-scroll" viewBox="0 0 24 24"><path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2 M8 8h8 M8 12h5 M8 16h8" /></symbol><symbol id="i-guide" viewBox="0 0 24 24"><path d="M11 6h9 M11 12h9 M12 18h8 M4 16a2 2 0 1 1 4 0c0 .591 -.5 1 -1 1.5l-3 2.5h4 M6 10v-6l-2 2" /></symbol><symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25 M7.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M11.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M15.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z M9 12l2 2 4-4" /></symbol><symbol id="i-ocr" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 011-1h3 M16 4h3a1 1 0 011 1v3 M20 16v3a1 1 0 01-1 1h-3 M8 20H5a1 1 0 01-1-1v-3 M8.5 9h7 M12 9v7" /></symbol></svg>
+<div class="cards-row">
+<a class="card-link" href="/snap-to-windows/"><span class="view"><svg class="thumb t-snap" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-snap-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28407a"/><stop offset="1" stop-color="#131c38"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-snap-sky)"/>
+<mask id="t-snap-lit"><rect width="320" height="200" fill="#fff"/><rect class="zone" x="107" y="66" width="68" height="106" fill="#000"/></mask>
+<rect x="21" y="18" width="246" height="170" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="18" y="14" width="246" height="170" rx="7" fill="#f7f9fc"/><path d="M18 21a7 7 0 0 1 7-7h232a7 7 0 0 1 7 7v9H18z" fill="#31465f"/><rect x="30" y="38" width="112" height="10" rx="3" fill="#1f2228"/><rect x="30" y="53" width="78" height="5" rx="2.5" fill="#98a1ae"/>
+<rect x="30" y="66" width="68" height="106" rx="4" fill="#fff"/><rect x="30" y="66" width="68" height="54" fill="#9fd0e6"/><path d="M30 103.8l14.96 -18.360000000000003l13.600000000000001 10.8l17.68 -17.28l21.76 20.52V120H30z" fill="#5a94b8"/><path d="M30 112.44l20.4 -10.8l23.12 8.64l24.48 -9.719999999999999V120H30z" fill="#2f5f7c"/><rect x="38" y="128" width="44" height="5" rx="2.5" fill="#5e6672"/><rect x="38" y="139" width="30" height="5" rx="2.5" fill="#5e6672"/><rect x="64" y="152" width="26" height="12" rx="3" fill="#e8590c"/><rect x="107" y="66" width="68" height="106" rx="4" fill="#fff"/><rect x="107" y="66" width="68" height="54" fill="#ffc07a"/><path d="M107 103.8l14.96 -18.360000000000003l13.600000000000001 10.8l17.68 -17.28l21.76 20.52V120H107z" fill="#c9748a"/><path d="M107 112.44l20.4 -10.8l23.12 8.64l24.48 -9.719999999999999V120H107z" fill="#63406f"/><rect x="115" y="128" width="44" height="5" rx="2.5" fill="#5e6672"/><rect x="115" y="139" width="30" height="5" rx="2.5" fill="#5e6672"/><rect x="141" y="152" width="26" height="12" rx="3" fill="#e8590c"/><rect x="184" y="66" width="68" height="106" rx="4" fill="#fff"/><rect x="184" y="66" width="68" height="54" fill="#bfe3c4"/><path d="M184 103.8l14.96 -18.360000000000003l13.600000000000001 10.8l17.68 -17.28l21.76 20.52V120H184z" fill="#6fae7c"/><path d="M184 112.44l20.4 -10.8l23.12 8.64l24.48 -9.719999999999999V120H184z" fill="#2f6b4a"/><rect x="192" y="128" width="44" height="5" rx="2.5" fill="#5e6672"/><rect x="192" y="139" width="30" height="5" rx="2.5" fill="#5e6672"/><rect x="218" y="152" width="26" height="12" rx="3" fill="#e8590c"/>
+<rect width="320" height="200" fill="#05070d" fill-opacity=".55" mask="url(#t-snap-lit)"/><rect class="zone" x="107" y="66" width="68" height="106" fill="none" stroke="#4f97ec" stroke-width="2.5" stroke-dasharray="7 4"/>
+<g class="tools"><g transform="translate(284 12) scale(0.43)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M.5 .5H41.5V370.5H.5ZM.5 22H41.5M.5 329H41.5" fill="#1f2228" stroke="#2b7fe0" stroke-width="1"/><path d="M9 64.5H33M9 209.5H33M9 286.5H33" stroke="#2b7fe0" stroke-opacity=".5" stroke-width="1"/><use href="#i-grip" x="11" y="1" width="20" height="20" stroke="#eef1f4"/>
+<use href="#i-select" x="11" y="33" width="20" height="20" stroke="#eef1f4"/><use href="#i-pen" x="11" y="76" width="20" height="20" stroke="#eef1f4"/><use href="#i-rect" x="11" y="110" width="20" height="20" stroke="#eef1f4"/><use href="#i-arrow" x="11" y="144" width="20" height="20" stroke="#eef1f4"/><use href="#i-text" x="11" y="178" width="20" height="20" stroke="#eef1f4"/><use href="#i-ruler" x="11" y="221" width="20" height="20" stroke="#eef1f4"/><use href="#i-pixelate" x="11" y="255" width="20" height="20" stroke="#eef1f4"/><use href="#i-palette" x="11" y="298" width="20" height="20" stroke="#eef1f4"/><use href="#i-shield" x="11" y="340" width="20" height="20" stroke="#eef1f4"/><path d="M35 94v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 128v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 239v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 273v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M14 321H28" stroke="#d7263d" stroke-width="3"/></g></g><rect data-part="" x="18" y="14" width="246" height="170" fill="transparent"/><rect data-part="" x="26" y="34" width="122" height="28" fill="transparent"/><rect data-part="" x="30" y="66" width="68" height="106" fill="transparent"/><rect data-part="" x="30" y="66" width="68" height="54" fill="transparent"/><rect data-part="" x="64" y="152" width="26" height="12" fill="transparent"/><rect data-part="" x="107" y="66" width="68" height="106" fill="transparent"/><rect data-part="" x="107" y="66" width="68" height="54" fill="transparent"/><rect data-part="" x="141" y="152" width="26" height="12" fill="transparent"/><rect data-part="" x="184" y="66" width="68" height="106" fill="transparent"/><rect data-part="" x="184" y="66" width="68" height="54" fill="transparent"/><rect data-part="" x="218" y="152" width="26" height="12" fill="transparent"/>
+<circle class="click" cx="146" cy="136" r="14" fill="none" stroke="#ffd700" stroke-width="3.5" opacity="0"/><g class="hand"><path class="ptr" transform="translate(146 136)" d="M0 0V23L5.8 18L9.5 26.5L13.3 24.8L9.5 16.6H16.6Z" fill="#fff" stroke="#14161c" stroke-width="1.6" stroke-linejoin="round"/></g></svg><span class="try" aria-hidden="true">Point at a part</span></span><svg class="icon" aria-hidden="true"><use href="#i-select"/></svg><b>Snap to windows and their parts</b><span class="line">Point at a panel, a card or a field, and one click takes exactly that.</span></a>
+<a class="card-link" href="/annotate-screenshots/"><span class="view"><svg class="thumb t-annotate" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-annotate-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b2f6e"/><stop offset="1" stop-color="#1a1638"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-annotate-sky)"/>
+<rect x="21" y="18" width="246" height="170" fill="#05070d" fill-opacity=".28"/><rect x="18" y="14" width="246" height="170" fill="#ffc07a"/><path d="M18 133l54.12 -57.800000000000004l49.2 34l63.96 -54.4l78.72 64.6V184H18z" fill="#c9748a"/><path d="M18 160.2l73.8 -34l83.64 27.2l88.56 -30.599999999999998V184H18z" fill="#63406f"/><circle cx="178" cy="52" r="15" fill="#fff3c9"/><rect class="edge" x="18" y="14" width="246" height="170" fill="none" stroke="#2b7fe0" stroke-width="2.5" stroke-dasharray="7 4"/>
+<g fill="none" stroke="#e5243b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path class="ring" d="M196 27C168 10 141 34 146 59C151 88 206 90 212 58C216 35 196 22 172 27" pathLength="100" stroke-dasharray="100"/><path class="shaft" d="M82 138C98 122 116 104 136 84" pathLength="100" stroke-dasharray="100"/><path class="tip" d="M114 85L136 84L136 105"/></g>
+<polyline class="ink" points="" fill="none" stroke="#ffd700" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g class="tools"><g transform="translate(284 12) scale(0.43)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M.5 .5H41.5V370.5H.5ZM.5 22H41.5M.5 329H41.5" fill="#1f2228" stroke="#2b7fe0" stroke-width="1"/><path d="M9 64.5H33M9 209.5H33M9 286.5H33" stroke="#2b7fe0" stroke-opacity=".5" stroke-width="1"/><use href="#i-grip" x="11" y="1" width="20" height="20" stroke="#eef1f4"/>
+<use href="#i-select" x="11" y="33" width="20" height="20" stroke="#eef1f4"/><use href="#i-pen" x="11" y="76" width="20" height="20" stroke="#eef1f4"/><g class="on-pen"><rect x="5" y="70" width="32" height="32" rx="2" fill="#ffd700"/><use href="#i-pen" x="11" y="76" width="20" height="20" stroke="#1f2228"/></g><use href="#i-rect" x="11" y="110" width="20" height="20" stroke="#eef1f4"/><use href="#i-arrow" x="11" y="144" width="20" height="20" stroke="#eef1f4"/><use href="#i-text" x="11" y="178" width="20" height="20" stroke="#eef1f4"/><use href="#i-ruler" x="11" y="221" width="20" height="20" stroke="#eef1f4"/><use href="#i-pixelate" x="11" y="255" width="20" height="20" stroke="#eef1f4"/><use href="#i-palette" x="11" y="298" width="20" height="20" stroke="#eef1f4"/><use href="#i-shield" x="11" y="340" width="20" height="20" stroke="#eef1f4"/><path d="M35 94v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 128v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 239v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 273v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M14 321H28" stroke="#d7263d" stroke-width="3"/></g></g><g class="hand"><path class="ptr" transform="translate(138 86)" d="M0 0V23L5.8 18L9.5 26.5L13.3 24.8L9.5 16.6H16.6Z" fill="#fff" stroke="#14161c" stroke-width="1.6" stroke-linejoin="round"/></g></svg><span class="try" aria-hidden="true">Draw on it</span></span><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg><b>Annotate screenshots</b><span class="line">Arrows, boxes, text and a marker, right on the frozen screen.</span></a>
+<a class="card-link" href="/hide-private-data/"><span class="view"><svg class="thumb t-hide" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-hide-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f5c63"/><stop offset="1" stop-color="#0b2036"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-hide-sky)"/>
+<rect x="21" y="18" width="246" height="170" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="18" y="14" width="246" height="170" rx="7" fill="#f7f9fc"/><path d="M18 21a7 7 0 0 1 7-7h232a7 7 0 0 1 7 7v9H18z" fill="#cfd6e2"/><circle cx="44" cy="52" r="12" fill="#e8467c"/><rect x="64" y="45" width="86" height="5" rx="2.5" fill="#5e6672"/><rect x="64" y="55" width="54" height="5" rx="2.5" fill="#5e6672"/>
+<rect x="32" y="80" width="28" height="5" rx="2.5" fill="#98a1ae"/><text x="78" y="87" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#1f2228">olena@example.com</text><rect x="32" y="105" width="28" height="5" rx="2.5" fill="#98a1ae"/><text x="78" y="112" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#1f2228">+380 67 123 4567</text><rect x="32" y="130" width="28" height="5" rx="2.5" fill="#98a1ae"/><text x="78" y="137" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#1f2228">4242 4242 4242 4242</text><rect x="32" y="155" width="28" height="5" rx="2.5" fill="#98a1ae"/><text x="78" y="162" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#1f2228">key-9fK2xQ7bT4</text>
+<clipPath id="t-hide-done"><rect class="swept" x="0" y="0" width="320" height="200"/></clipPath><g clip-path="url(#t-hide-done)"><rect x="72" y="73" width="178" height="20" rx="3" fill="#f7f9fc" stroke="#d9a400" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="72" y="98" width="178" height="20" rx="3" fill="#f7f9fc" stroke="#d9a400" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="72" y="123" width="178" height="20" rx="3" fill="#f7f9fc" stroke="#d9a400" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="72" y="148" width="178" height="20" rx="3" fill="#f7f9fc" stroke="#d9a400" stroke-width="1.5" stroke-dasharray="5 3"/></g>
+<g class="line" opacity="0"><rect x="-26" y="30" width="26" height="154" fill="#ffd700" fill-opacity=".25"/><rect x="-1.5" y="30" width="3" height="154" fill="#ffd700"/></g><g class="tools"><g transform="translate(284 12) scale(0.43)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M.5 .5H41.5V370.5H.5ZM.5 22H41.5M.5 329H41.5" fill="#1f2228" stroke="#2b7fe0" stroke-width="1"/><path d="M9 64.5H33M9 209.5H33M9 286.5H33" stroke="#2b7fe0" stroke-opacity=".5" stroke-width="1"/><use href="#i-grip" x="11" y="1" width="20" height="20" stroke="#eef1f4"/>
+<use href="#i-select" x="11" y="33" width="20" height="20" stroke="#eef1f4"/><use href="#i-pen" x="11" y="76" width="20" height="20" stroke="#eef1f4"/><use href="#i-rect" x="11" y="110" width="20" height="20" stroke="#eef1f4"/><use href="#i-arrow" x="11" y="144" width="20" height="20" stroke="#eef1f4"/><use href="#i-text" x="11" y="178" width="20" height="20" stroke="#eef1f4"/><use href="#i-ruler" x="11" y="221" width="20" height="20" stroke="#eef1f4"/><use href="#i-pixelate" x="11" y="255" width="20" height="20" stroke="#eef1f4"/><use href="#i-palette" x="11" y="298" width="20" height="20" stroke="#eef1f4"/><use href="#i-shield" x="11" y="340" width="20" height="20" stroke="#eef1f4"/><g class="on-shield"><rect x="5" y="334" width="32" height="32" rx="2" fill="#ffd700"/><use href="#i-shield" x="11" y="340" width="20" height="20" stroke="#1f2228"/></g><path d="M35 94v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 128v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 239v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 273v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M14 321H28" stroke="#d7263d" stroke-width="3"/></g></g></svg><span class="try" aria-hidden="true">Sweep across it</span></span><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><b>Hide private data</b><span class="line">One key finds emails, phone and card numbers, keys and faces, and covers them.</span></a>
+<a class="card-link" href="/copy-text/"><span class="view"><svg class="thumb t-text" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-text-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7a5a2e"/><stop offset="1" stop-color="#2a1d14"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-text-sky)"/>
+<g transform="rotate(-4 88 100)"><rect x="17" y="30" width="146" height="134" rx="10" fill="#14161c"/><circle cx="38" cy="47" r="4" fill="#2f9e6e"/><circle cx="52" cy="47" r="4" fill="#2f9e6e"/><circle cx="66" cy="47" r="4" fill="#ffd700"/><rect x="28" y="62" width="124" height="90" rx="4" fill="#f6efdf"/>
+<text x="38" y="88" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="700" fill="#25211b">Wi-Fi</text><text x="38" y="114" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="700" fill="#25211b">Home 5G</text><text x="38" y="140" font-family="Georgia, Times New Roman, serif" font-size="18" font-weight="700" fill="#25211b">sunny-7421</text></g>
+<rect x="189" y="38" width="116" height="122" rx="6" fill="#05070d" fill-opacity=".28"/><rect x="186" y="34" width="116" height="122" rx="6" fill="#fff"/><path d="M186 40a6 6 0 0 1 6-6h104a6 6 0 0 1 6 6v10H186z" fill="#ffe27a"/>
+<clipPath id="t-text-read"><rect class="read" x="20" y="50" width="282" height="106"/></clipPath><g clip-path="url(#t-text-read)"><text class="w1" x="196" y="84" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1f2228">Wi-Fi</text><text class="w2" x="196" y="110" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1f2228">Home 5G</text><text class="w3" x="196" y="136" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1f2228">sunny-7421</text></g>
+<rect class="area" x="20" y="58" width="142" height="104" fill="#2b7fe0" fill-opacity=".18" stroke="#2b7fe0" stroke-width="2.5" stroke-dasharray="7 4"/><g class="acts"><g transform="translate(20 170) scale(0.39)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M.5 .5H466.16666666666663V41.5H.5ZM22 .5V41.5" fill="#1f2228" stroke="#2b7fe0" stroke-width="1"/><path d="M166.5 9V33M347.16666666666663 9V33M424.16666666666663 9V33" stroke="#2b7fe0" stroke-opacity=".5" stroke-width="1"/><g transform="rotate(90 11 21)"><use href="#i-grip" x="1" y="11" width="20" height="20" stroke="#eef1f4"/></g><rect x="27" y="5" width="32" height="32" rx="2" fill="#ffd700"/><use href="#i-camera" x="33" y="11" width="20" height="20" stroke="#1f2228"/><use href="#i-video" x="67" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-guide" x="101" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-scroll" x="135" y="11" width="20" height="20" stroke="#eef1f4"/>
+<use href="#i-copy" x="179.66666666666663" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-ocr" x="213.66666666666663" y="11" width="20" height="20" stroke="#eef1f4"/><g class="on-ocr"><rect x="207.66666666666663" y="5" width="32" height="32" rx="2" fill="#ffd700"/><use href="#i-ocr" x="213.66666666666663" y="11" width="20" height="20" stroke="#1f2228"/></g><use href="#i-save" x="247.66666666666663" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-mail" x="281.66666666666663" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-pin" x="315.66666666666663" y="11" width="20" height="20" stroke="#6db3ff"/><use href="#i-undo" x="358.66666666666663" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-redo" x="392.66666666666663" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-x" x="435.66666666666663" y="11" width="20" height="20" stroke="#ff5f57"/></g></g><g class="hand"><path class="ptr" transform="translate(162 162)" d="M0 0V23L5.8 18L9.5 26.5L13.3 24.8L9.5 16.6H16.6Z" fill="#fff" stroke="#14161c" stroke-width="1.6" stroke-linejoin="round"/></g></svg><span class="try" aria-hidden="true">Select the words</span></span><svg class="icon" aria-hidden="true"><use href="#i-ocr"/></svg><b>Copy text from a picture</b><span class="line">Select a photo or an error message and paste its words.</span></a>
+<a class="card-link" href="/pin-screenshots/"><span class="view"><svg class="thumb t-pin" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-pin-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d5f8a"/><stop offset="1" stop-color="#101b3a"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-pin-sky)"/>
+<rect x="19" y="30" width="190" height="140" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="16" y="26" width="190" height="140" rx="7" fill="#f7f9fc"/><path d="M16 33a7 7 0 0 1 7-7h176a7 7 0 0 1 7 7v9H16z" fill="#cfd6e2"/><rect x="30" y="56" width="96" height="6" rx="3" fill="#cfd6e2"/><rect x="30" y="72" width="150" height="6" rx="3" fill="#cfd6e2"/><rect x="30" y="88" width="128" height="6" rx="3" fill="#cfd6e2"/><rect x="30" y="104" width="142" height="6" rx="3" fill="#cfd6e2"/><rect x="30" y="120" width="90" height="6" rx="3" fill="#cfd6e2"/><g class="under"><rect x="95" y="52" width="212" height="138" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="92" y="48" width="212" height="138" rx="7" fill="#f7f9fc"/><path d="M92 55a7 7 0 0 1 7-7h198a7 7 0 0 1 7 7v9H92z" fill="#31465f"/><rect x="108" y="78" width="84" height="6" rx="3" fill="#b8c1cf"/><rect x="108" y="96" width="110" height="6" rx="3" fill="#b8c1cf"/><rect x="108" y="114" width="96" height="6" rx="3" fill="#b8c1cf"/><rect x="108" y="132" width="120" height="6" rx="3" fill="#b8c1cf"/><rect x="108" y="150" width="72" height="6" rx="3" fill="#b8c1cf"/></g>
+<g class="pinned" transform="translate(192 62)"><rect x="3" y="4" width="104" height="78" fill="#05070d" fill-opacity=".35"/><rect x="0" y="0" width="104" height="78" fill="#bfe3c4"/><path d="M0 54.599999999999994l22.88 -26.520000000000003l20.8 15.600000000000001l27.04 -24.96l33.28 29.64V78H0z" fill="#6fae7c"/><path d="M0 67.08l31.2 -15.600000000000001l35.36 12.48l37.44 -14.04V78H0z" fill="#2f6b4a"/><rect class="edge" x="0" y="0" width="104" height="78" fill="none" stroke="#2b7fe0" stroke-width="2.5" stroke-dasharray="7 4"/><rect x="56" y="-17" width="48" height="15" rx="2" fill="#1f2228"/><path d="M62 -9.5h6M77 -9.5h6M80 -12.5v6M92 -12.5l6 6M98 -12.5l-6 6" stroke="#eef1f4" stroke-width="1.6" stroke-linecap="round"/></g><g class="hand"><path class="ptr" transform="translate(252 112)" d="M0 0V23L5.8 18L9.5 26.5L13.3 24.8L9.5 16.6H16.6Z" fill="#fff" stroke="#14161c" stroke-width="1.6" stroke-linejoin="round"/></g></svg><span class="try" aria-hidden="true">Move the pin</span></span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><b>Pin screenshots</b><span class="line">Keep a picture on top of every window while you work.</span></a>
+<a class="card-link" href="/screen-recording/"><span class="view"><svg class="thumb t-reel" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-reel-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8a2f4b"/><stop offset="1" stop-color="#231433"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-reel-sky)"/>
+<rect x="27" y="22" width="272" height="134" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="24" y="18" width="272" height="134" rx="7" fill="#f7f9fc"/><path d="M24 25a7 7 0 0 1 7-7h258a7 7 0 0 1 7 7v9H24z" fill="#cfd6e2"/><rect x="44" y="54" width="92" height="7" rx="3.5" fill="#5e6672"/><path d="M44 74H276" stroke="#e1e6ee" stroke-width="1.5"/><rect x="44" y="86" width="70" height="7" rx="3.5" fill="#5e6672"/><path d="M44 106H276" stroke="#e1e6ee" stroke-width="1.5"/><rect x="44" y="118" width="104" height="7" rx="3.5" fill="#5e6672"/><path d="M44 138H276" stroke="#e1e6ee" stroke-width="1.5"/><rect x="234" y="79" width="38" height="20" rx="10" fill="#a7b0bf"/><circle cx="244" cy="89" r="7.5" fill="#fff"/><rect x="234" y="111" width="38" height="20" rx="10" fill="#a7b0bf"/><circle cx="244" cy="121" r="7.5" fill="#fff"/>
+<rect x="234" y="47" width="38" height="20" rx="10" fill="#2f9e6e"/><rect class="off" x="234" y="47" width="38" height="20" rx="10" fill="#a7b0bf" opacity="0"/><circle class="knob" cx="262" cy="57" r="7.5" fill="#fff"/>
+<ellipse class="mark" cx="253" cy="57" rx="31" ry="20" fill="none" stroke="#e5243b" stroke-width="5" pathLength="100" stroke-dasharray="100"/><rect x="22" y="16" width="276" height="138" fill="none" stroke="#d7263d" stroke-width="3.5"/>
+<circle class="click" cx="253" cy="57" r="15" fill="none" stroke="#ffd700" stroke-width="3.5" opacity="0"/><rect x="22" y="162" width="276" height="26" fill="#1f2228" stroke="#2b7fe0"/><rect x="33" y="170" width="10" height="10" rx="1.5" fill="#e5243b"/><rect x="56" y="173" width="200" height="4" rx="2" fill="#4a505c"/><rect class="run" x="56" y="173" width="200" height="4" rx="2" fill="#ffd700"/><path d="M272 170v10M279 170v10" stroke="#eef1f4" stroke-width="3" stroke-linecap="round"/><g class="hand"><path class="ptr" transform="translate(284 72)" d="M0 0V23L5.8 18L9.5 26.5L13.3 24.8L9.5 16.6H16.6Z" fill="#fff" stroke="#14161c" stroke-width="1.6" stroke-linejoin="round"/></g></svg><span class="try" aria-hidden="true">Scrub it</span></span><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg><b>Screen recording</b><span class="line">A small MP4 of any area, with your clicks and drawings in it.</span></a>
+<a class="card-link" href="/scrolling-screenshot/"><span class="view"><svg class="thumb t-scroll" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-scroll-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2b4a3f"/><stop offset="1" stop-color="#0c1a24"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-scroll-sky)"/>
+<defs><g id="t-scroll-page"><rect width="150" height="424" fill="#f7f9fc"/><circle cx="14" cy="14" r="7" fill="#c9748a"/><rect x="27" y="8" width="62" height="4" rx="2" fill="#5e6672"/><rect x="27" y="17" width="40" height="4" rx="2" fill="#5e6672"/><rect x="6" y="28" width="138" height="62" fill="#ffc07a"/><path d="M6 71.4l30.36 -21.080000000000002l27.6 12.4l35.88 -19.84l44.160000000000004 23.56V90H6z" fill="#c9748a"/><path d="M6 81.32l41.4 -12.4l46.92 9.92l49.68 -11.16V90H6z" fill="#63406f"/><circle cx="14" cy="120" r="7" fill="#5a94b8"/><rect x="27" y="114" width="62" height="4" rx="2" fill="#5e6672"/><rect x="27" y="123" width="40" height="4" rx="2" fill="#5e6672"/><rect x="6" y="134" width="138" height="62" fill="#9fd0e6"/><path d="M6 177.4l30.36 -21.080000000000002l27.6 12.4l35.88 -19.84l44.160000000000004 23.56V196H6z" fill="#5a94b8"/><path d="M6 187.32l41.4 -12.4l46.92 9.92l49.68 -11.16V196H6z" fill="#2f5f7c"/><circle cx="14" cy="226" r="7" fill="#6fae7c"/><rect x="27" y="220" width="62" height="4" rx="2" fill="#5e6672"/><rect x="27" y="229" width="40" height="4" rx="2" fill="#5e6672"/><rect x="6" y="240" width="138" height="62" fill="#bfe3c4"/><path d="M6 283.4l30.36 -21.080000000000002l27.6 12.4l35.88 -19.84l44.160000000000004 23.56V302H6z" fill="#6fae7c"/><path d="M6 293.32l41.4 -12.4l46.92 9.92l49.68 -11.16V302H6z" fill="#2f6b4a"/><circle cx="14" cy="332" r="7" fill="#4f3f74"/><rect x="27" y="326" width="62" height="4" rx="2" fill="#5e6672"/><rect x="27" y="335" width="40" height="4" rx="2" fill="#5e6672"/><rect x="6" y="346" width="138" height="62" fill="#7c6a9c"/><path d="M6 389.4l30.36 -21.080000000000002l27.6 12.4l35.88 -19.84l44.160000000000004 23.56V408H6z" fill="#4f3f74"/><path d="M6 399.32l41.4 -12.4l46.92 9.92l49.68 -11.16V408H6z" fill="#2e2549"/></g><clipPath id="t-scroll-pane"><rect x="18" y="30" width="150" height="134"/></clipPath><clipPath id="t-scroll-got"><rect class="got" x="222" y="14" width="62" height="172"/></clipPath></defs>
+<rect x="21" y="18" width="150" height="150" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="18" y="14" width="150" height="150" rx="7" fill="#f7f9fc"/><path d="M18 21a7 7 0 0 1 7-7h136a7 7 0 0 1 7 7v9H18z" fill="#31465f"/><g clip-path="url(#t-scroll-pane)"><g transform="translate(18 30)"><g class="roll" transform="translate(0 -290)"><use href="#t-scroll-page"/></g></g></g><rect class="edge" x="18" y="30" width="150" height="134" fill="none" stroke="#ffd700" stroke-width="2.5" stroke-dasharray="7 4"/><g class="tools"><g transform="translate(172 30) scale(0.36)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M.5 .5H41.5V370.5H.5ZM.5 22H41.5M.5 329H41.5" fill="#1f2228" stroke="#2b7fe0" stroke-width="1"/><path d="M9 64.5H33M9 209.5H33M9 286.5H33" stroke="#2b7fe0" stroke-opacity=".5" stroke-width="1"/><use href="#i-grip" x="11" y="1" width="20" height="20" stroke="#eef1f4"/>
+<use href="#i-select" x="11" y="33" width="20" height="20" stroke="#eef1f4"/><use href="#i-pen" x="11" y="76" width="20" height="20" stroke="#eef1f4"/><use href="#i-rect" x="11" y="110" width="20" height="20" stroke="#eef1f4"/><use href="#i-arrow" x="11" y="144" width="20" height="20" stroke="#eef1f4"/><use href="#i-text" x="11" y="178" width="20" height="20" stroke="#eef1f4"/><use href="#i-ruler" x="11" y="221" width="20" height="20" stroke="#eef1f4"/><use href="#i-pixelate" x="11" y="255" width="20" height="20" stroke="#eef1f4"/><use href="#i-palette" x="11" y="298" width="20" height="20" stroke="#eef1f4"/><use href="#i-shield" x="11" y="340" width="20" height="20" stroke="#eef1f4"/><path d="M35 94v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 128v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 239v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M35 273v6h-6z" fill="#eef1f4" fill-opacity=".8"/><path d="M14 321H28" stroke="#d7263d" stroke-width="3"/></g></g><g class="acts"><g transform="translate(18 168) scale(0.36)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M.5 .5H466.1666666666667V41.5H.5ZM22 .5V41.5" fill="#1f2228" stroke="#2b7fe0" stroke-width="1"/><path d="M166.5 9V33M347.1666666666667 9V33M424.1666666666667 9V33" stroke="#2b7fe0" stroke-opacity=".5" stroke-width="1"/><g transform="rotate(90 11 21)"><use href="#i-grip" x="1" y="11" width="20" height="20" stroke="#eef1f4"/></g><rect x="27" y="5" width="32" height="32" rx="2" fill="#ffd700"/><use href="#i-camera" x="33" y="11" width="20" height="20" stroke="#1f2228"/><use href="#i-video" x="67" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-guide" x="101" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-scroll" x="135" y="11" width="20" height="20" stroke="#eef1f4"/><g class="on-scroll"><rect x="129" y="5" width="32" height="32" rx="2" fill="#ffd700"/><use href="#i-scroll" x="135" y="11" width="20" height="20" stroke="#1f2228"/></g>
+<use href="#i-copy" x="179.66666666666669" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-ocr" x="213.66666666666669" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-save" x="247.66666666666669" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-mail" x="281.6666666666667" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-pin" x="315.6666666666667" y="11" width="20" height="20" stroke="#6db3ff"/><use href="#i-undo" x="358.6666666666667" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-redo" x="392.6666666666667" y="11" width="20" height="20" stroke="#eef1f4"/><use href="#i-x" x="435.6666666666667" y="11" width="20" height="20" stroke="#ff5f57"/></g></g>
+<g clip-path="url(#t-scroll-got)"><g transform="translate(222 14) scale(.405)"><use href="#t-scroll-page"/></g></g><rect x="222" y="14" width="61" height="172" fill="none" stroke="#eef1f4" stroke-opacity=".35" stroke-dasharray="4 4"/></svg><span class="try" aria-hidden="true">Slide down the page</span></span><svg class="icon" aria-hidden="true"><use href="#i-scroll"/></svg><b>Scroll capture</b><span class="line">A whole page, chat or list as one tall picture.</span></a>
+<a class="card-link" href="/step-by-step-guides/"><span class="view"><svg class="thumb t-guide" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-guide-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35408a"/><stop offset="1" stop-color="#15152f"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-guide-sky)"/>
+<rect x="17" y="18" width="144" height="172" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="14" y="14" width="144" height="172" rx="7" fill="#f7f9fc"/><path d="M14 21a7 7 0 0 1 7-7h130a7 7 0 0 1 7 7v9H14z" fill="#31465f"/><rect x="28" y="59" width="56" height="6" rx="3" fill="#5e6672"/><rect x="28" y="98" width="40" height="6" rx="3" fill="#5e6672"/><rect x="112" y="54" width="32" height="16" rx="8" fill="#2f9e6e"/><circle cx="136" cy="62" r="6" fill="#fff"/><rect x="90" y="92" width="52" height="18" rx="4" fill="#fff" stroke="#a7b0bf" stroke-width="1.5"/><rect x="100" y="98.5" width="32" height="5" rx="2.5" fill="#1f2228"/><rect x="68" y="143" width="68" height="22" rx="5" fill="#e8467c"/><rect x="84" y="151.5" width="36" height="5" rx="2.5" fill="#fff"/>
+<g class="s1"><rect x="177" y="17" width="128" height="52" rx="6" fill="#05070d" fill-opacity=".28"/><rect x="174" y="14" width="128" height="52" rx="6" fill="#fff"/><circle cx="188" cy="27" r="8.5" fill="#1f6fd1"/><text x="188" y="31" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fff">1</text><rect x="202" y="24" width="66" height="6" rx="3" fill="#1f2228"/><rect x="182" y="39" width="112" height="22" rx="3" fill="#eef1f8"/><g transform="translate(262 50) scale(.62)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#2f9e6e"/><circle cx="8" cy="0" r="6" fill="#fff"/></g><ellipse cx="262" cy="50" rx="16" ry="10" fill="none" stroke="#e5243b" stroke-width="2.5"/></g><g class="s2"><rect x="177" y="76" width="128" height="52" rx="6" fill="#05070d" fill-opacity=".28"/><rect x="174" y="73" width="128" height="52" rx="6" fill="#fff"/><circle cx="188" cy="86" r="8.5" fill="#1f6fd1"/><text x="188" y="90" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fff">2</text><rect x="202" y="83" width="48" height="6" rx="3" fill="#1f2228"/><rect x="182" y="98" width="112" height="22" rx="3" fill="#eef1f8"/><g transform="translate(262 109) scale(.62)"><rect x="-26" y="-9" width="52" height="18" rx="4" fill="#fff" stroke="#a7b0bf" stroke-width="1.5"/><rect x="-16" y="-2.5" width="32" height="5" rx="2.5" fill="#1f2228"/></g><ellipse cx="262" cy="109" rx="22" ry="10" fill="none" stroke="#e5243b" stroke-width="2.5"/></g><g class="s3"><rect x="177" y="135" width="128" height="52" rx="6" fill="#05070d" fill-opacity=".28"/><rect x="174" y="132" width="128" height="52" rx="6" fill="#fff"/><circle cx="188" cy="145" r="8.5" fill="#1f6fd1"/><text x="188" y="149" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fff">3</text><rect x="202" y="142" width="74" height="6" rx="3" fill="#1f2228"/><rect x="182" y="157" width="112" height="22" rx="3" fill="#eef1f8"/><g transform="translate(262 168) scale(.62)"><rect x="-34" y="-11" width="68" height="22" rx="5" fill="#e8467c"/><rect x="-18" y="-2.5" width="36" height="5" rx="2.5" fill="#fff"/></g><ellipse cx="262" cy="168" rx="27" ry="10" fill="none" stroke="#e5243b" stroke-width="2.5"/></g>
+<circle class="c1" cx="128" cy="62" r="16" fill="none" stroke="#ffd700" stroke-width="3.5" opacity="0"/><circle class="c2" cx="116" cy="101" r="16" fill="none" stroke="#ffd700" stroke-width="3.5" opacity="0"/><circle class="c3" cx="102" cy="154" r="16" fill="none" stroke="#ffd700" stroke-width="3.5" opacity="0"/><g class="hand"><path class="ptr" transform="translate(102 154)" d="M0 0V23L5.8 18L9.5 26.5L13.3 24.8L9.5 16.6H16.6Z" fill="#fff" stroke="#14161c" stroke-width="1.6" stroke-linejoin="round"/></g></svg><span class="try" aria-hidden="true">Slide through the steps</span></span><svg class="icon" aria-hidden="true"><use href="#i-guide"/></svg><b>Step-by-step guides</b><span class="line">Do the task once. Every click becomes a numbered step with a picture.</span></a>
+<a class="card-link" href="/ai-agents/"><span class="view"><svg class="thumb t-agent" viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><linearGradient id="t-agent-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1f2c5c"/><stop offset="1" stop-color="#0b1022"/></linearGradient></defs><rect width="320" height="200" fill="url(#t-agent-sky)"/>
+<rect x="12" y="14" width="138" height="172" rx="7" fill="#0b0f1b" stroke="#31384a"/><g fill="#6d7582"><circle cx="24" cy="25" r="3"/><circle cx="34" cy="25" r="3"/><circle cx="44" cy="25" r="3"/></g>
+<text class="a1" x="22" y="50" font-family="Cascadia Mono, Consolas, ui-monospace, monospace" font-size="9.5" fill="#ffd700">&gt; Send the report and</text><text class="a2" x="33" y="65" font-family="Cascadia Mono, Consolas, ui-monospace, monospace" font-size="9.5" fill="#ffd700">record a guide for</text><text class="a3" x="33" y="80" font-family="Cascadia Mono, Consolas, ui-monospace, monospace" font-size="9.5" fill="#ffd700">the team.</text>
+<text class="d1" x="22" y="106" font-family="Cascadia Mono, Consolas, ui-monospace, monospace" font-size="9.5" fill="#c9d2e0"><tspan fill="#4fc98e">✓</tspan> Open Orders</text><text class="d2" x="22" y="123" font-family="Cascadia Mono, Consolas, ui-monospace, monospace" font-size="9.5" fill="#c9d2e0"><tspan fill="#4fc98e">✓</tspan> Click Export</text><text class="d3" x="22" y="140" font-family="Cascadia Mono, Consolas, ui-monospace, monospace" font-size="9.5" fill="#c9d2e0"><tspan fill="#4fc98e">✓</tspan> Open Mail</text><text class="d4" x="22" y="157" font-family="Cascadia Mono, Consolas, ui-monospace, monospace" font-size="9.5" fill="#c9d2e0"><tspan fill="#4fc98e">✓</tspan> Click Send</text>
+<g class="app1"><rect x="165" y="26" width="112" height="92" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="162" y="22" width="112" height="92" rx="7" fill="#f7f9fc"/><path d="M162 29a7 7 0 0 1 7-7h98a7 7 0 0 1 7 7v9H162z" fill="#2f9e6e"/><rect x="174" y="50" width="70" height="6" rx="3" fill="#cfd6e2"/><rect x="174" y="64" width="84" height="6" rx="3" fill="#cfd6e2"/><rect x="174" y="78" width="58" height="6" rx="3" fill="#cfd6e2"/><rect x="174" y="92" width="76" height="6" rx="3" fill="#cfd6e2"/></g><g class="app2"><rect x="199" y="76" width="112" height="100" rx="7" fill="#05070d" fill-opacity=".28"/><rect x="196" y="72" width="112" height="100" rx="7" fill="#f7f9fc"/><path d="M196 79a7 7 0 0 1 7-7h98a7 7 0 0 1 7 7v9H196z" fill="#1f6fd1"/><rect x="208" y="100" width="60" height="6" rx="3" fill="#cfd6e2"/><rect x="208" y="114" width="84" height="6" rx="3" fill="#cfd6e2"/><rect x="208" y="128" width="72" height="6" rx="3" fill="#cfd6e2"/><rect x="262" y="148" width="36" height="15" rx="4" fill="#1f6fd1"/></g>
+<g class="page"><rect x="169" y="20" width="138" height="170" rx="6" fill="#05070d" fill-opacity=".4"/><rect x="166" y="16" width="138" height="170" rx="6" fill="#fff"/><rect x="178" y="28" width="86" height="8" rx="3" fill="#1f2228"/><g class="s1"><rect x="178" y="46" width="54" height="60" rx="4" fill="#eef1f8"/><circle cx="189" cy="57" r="8.5" fill="#1f6fd1"/><text x="189" y="61" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fff">1</text><rect x="201" y="54.5" width="24" height="5" rx="2.5" fill="#5e6672"/><rect x="183" y="70" width="44" height="31" rx="2" fill="#fff"/><rect x="200" y="84" width="20" height="9" rx="2" fill="#2f9e6e"/><ellipse cx="210" cy="88.5" rx="15" ry="9" fill="none" stroke="#e5243b" stroke-width="2"/></g><g class="s2"><rect x="238" y="46" width="54" height="60" rx="4" fill="#eef1f8"/><circle cx="249" cy="57" r="8.5" fill="#1f6fd1"/><text x="249" y="61" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fff">2</text><rect x="261" y="54.5" width="24" height="5" rx="2.5" fill="#5e6672"/><rect x="243" y="70" width="44" height="31" rx="2" fill="#fff"/><rect x="260" y="84" width="20" height="9" rx="2" fill="#2f9e6e"/><ellipse cx="270" cy="88.5" rx="15" ry="9" fill="none" stroke="#e5243b" stroke-width="2"/></g><g class="s3"><rect x="178" y="114" width="54" height="60" rx="4" fill="#eef1f8"/><circle cx="189" cy="125" r="8.5" fill="#1f6fd1"/><text x="189" y="129" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fff">3</text><rect x="201" y="122.5" width="24" height="5" rx="2.5" fill="#5e6672"/><rect x="183" y="138" width="44" height="31" rx="2" fill="#fff"/><rect x="200" y="152" width="20" height="9" rx="2" fill="#1f6fd1"/><ellipse cx="210" cy="156.5" rx="15" ry="9" fill="none" stroke="#e5243b" stroke-width="2"/></g><g class="s4"><rect x="238" y="114" width="54" height="60" rx="4" fill="#eef1f8"/><circle cx="249" cy="125" r="8.5" fill="#1f6fd1"/><text x="249" y="129" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fff">4</text><rect x="261" y="122.5" width="24" height="5" rx="2.5" fill="#5e6672"/><rect x="243" y="138" width="44" height="31" rx="2" fill="#fff"/><rect x="260" y="152" width="20" height="9" rx="2" fill="#1f6fd1"/><ellipse cx="270" cy="156.5" rx="15" ry="9" fill="none" stroke="#e5243b" stroke-width="2"/></g></g></svg><span class="try" aria-hidden="true">Slide through the task</span></span><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg><b>For AI agents</b><span class="line">Ask an agent for a whole task, and get a guide of how it was done.</span></a>
 </div>
-</div>
-</section>
-<section class="chapter dark" id="hide" aria-labelledby="hide-title">
-<div class="body">
-<div class="head">
-<p class="eyebrow">03 · Hide</p>
-<h2 id="hide-title">Hide what others shouldn't see.</h2>
-<p class="lead">Pixelate or erase card numbers, emails and phone numbers in a screenshot before it leaves your PC.</p>
-</div>
-<figure class="shot">
-<img src="/img/02-hide-en-960.webp" srcset="/img/02-hide-en-960.webp 960w, /img/02-hide-en-1920.webp 1920w" sizes="(min-width: 64rem) 70vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A support chat with a card number and an email pixelated and a phone number erased.">
-</figure>
-<div class="split">
-<div class="text">
-<h3>Let it find what is private.</h3>
-<p>Ctrl+H looks for emails, phone and card numbers, IBANs, keys and faces, and covers them in everything you copy, save or send.</p>
-<p><a href="/hide-private-data-in-screenshots/">How to hide private data in a screenshot</a></p>
-</div>
-<figure class="shot scan">
-<img src="/img/06-shield-en-960.webp" srcset="/img/06-shield-en-960.webp 960w, /img/06-shield-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A customer record whose email, phone, card number, IBAN and key Hide private data has covered.">
-<span class="before" aria-hidden="true"><img src="/img/06-shield-before-en-960.webp" srcset="/img/06-shield-before-en-960.webp 960w, /img/06-shield-before-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt=""></span>
-</figure>
-</div>
-</div>
-</section>
-<section class="chapter light" id="pin" aria-labelledby="pin-title">
-<div class="body">
-<div class="head">
-<p class="eyebrow">04 · Pin</p>
-<h2 id="pin-title">Keep it on top while you work.</h2>
-<p class="lead">Pin screenshots always on top of every window, then zoom, move or crop each one. Right-click one to copy or save it.</p>
-</div>
-<div class="stack flip">
-<img class="back" src="/img/01-annotate-en-960.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="">
-<figure class="front">
-<span class="howto" aria-hidden="true">Drag to move · wheel or − + to zoom · Esc to close</span>
-<img src="/img/03-pin-960.webp" srcset="/img/03-pin-960.webp 960w, /img/03-pin-1920.webp 1920w" sizes="(min-width: 64rem) 55vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Two pinned screenshots over a dark dashboard, one of them annotated and zoomed in.">
-</figure>
-</div>
-</div>
-</section>
-<section class="chapter dark" id="record" aria-labelledby="record-title">
-<div class="body">
-<div class="head">
-<p class="eyebrow">05 · Record</p>
-<h2 id="record-title">Show it moving.</h2>
-<p class="lead">Record the screen, or any part of it, as a small MP4, with your clicks marked. Draw on it while it records and pause when you need to; the red frame and the bars stay out of the video.</p>
-</div>
-<div class="rec">
-<figure class="shot">
-<img src="/img/08-record-en-960.webp" srcset="/img/08-record-en-960.webp 960w, /img/08-record-en-1920.webp 1920w" sizes="(min-width: 64rem) 70vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A settings page framed in red while it is recorded, a toggle circled on the recording and the bar's clock with Pause.">
-<span class="recdot" aria-hidden="true">REC</span>
-</figure>
-<div class="timeline" aria-hidden="true"><span>00:00</span> <span class="track"><i></i></span> <span>00:24</span></div>
-<p class="facts">Ctrl+R on a frozen screen, or Record a video in the tray menu.</p>
-</div>
-</div>
-</section>
-<section class="chapter light" id="guide" aria-labelledby="guide-title">
-<div class="body">
-<div class="head">
-<p class="eyebrow">06 · Guide</p>
-<h2 id="guide-title">Turn your clicks into a guide.</h2>
-<p class="lead">Choose Record a guide and do the task, in any window. Every click becomes a numbered step: a picture of the window, the spot ringed, and a line naming what you clicked. Rewrite, move or delete steps, then save it as one web page or as Markdown with pictures. <a href="/steps-recorder-alternative/">A Steps Recorder alternative</a>.</p>
-</div>
-<div class="deck">
-<figure class="step s1">
-<figcaption><b>1</b> Click the Daily digest check box</figcaption>
-<div class="pic"><img src="/img/guide-1-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="A Notifications settings card, at its Daily digest switch."></div>
-</figure>
-<figure class="step s2">
-<figcaption><b>2</b> Click 09:00</figcaption>
-<div class="pic"><img src="/img/guide-2-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Send it at time."><span class="ring"></span></div>
-</figure>
-<figure class="step s3">
-<figcaption><b>3</b> Click Email</figcaption>
-<div class="pic"><img src="/img/guide-3-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Also tell me on choices."><span class="ring"></span></div>
-</figure>
-<figure class="step s4">
-<figcaption><b>4</b> Click the Save changes button</figcaption>
-<div class="pic"><img src="/img/guide-4-en.webp" width="720" height="405" loading="lazy" decoding="async" alt="The same card, at its Save changes button."><span class="ring"></span></div>
-</figure>
-</div>
-<p class="agents">AI agents can record one too, of what they do: add <code>tatyshot --mcp</code> as an <a href="/screenshot-mcp-server/">MCP server</a>.</p>
-</div>
-</section>
-<section class="chapter dark" id="send" aria-labelledby="send-title">
-<div class="body">
-<div class="head">
-<p class="eyebrow">07 · Send</p>
-<h2 id="send-title">Copy, paste, done.</h2>
-<p class="lead">Ctrl+C copies it, and Ctrl+V puts it in Telegram, Slack, Discord, Teams, a ticket or an email. Ctrl+S saves it to your folder, named after the app you captured. Email attaches it to a new mail in your own mail program, and Ctrl+T pins it on top.</p>
-</div>
-<div class="split">
-<div class="text">
-<h3>Copy the words out of a picture.</h3>
-<p>In English, Ukrainian, Polish and German, offline: select a photo of a notice or a screenshot of an error, and paste its text anywhere.</p>
-<p><a href="/copy-text-from-screenshot/">How to copy text from a screenshot</a></p>
-</div>
-<figure class="shot">
-<img src="/img/07-text-en-960.webp" srcset="/img/07-text-en-960.webp 960w, /img/07-text-en-1920.webp 1920w" sizes="(min-width: 56rem) 45vw, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A photo of a printed notice selected in a chat, with the pointer on Copy text.">
-</figure>
-</div>
-<div class="everything">
-<h3>Everything it does</h3>
-<div class="features">
-<div>
-<h4>Capture</h4>
-<ul>
-<li>One key, and the screen freezes</li>
-<li>Click a window or a part of it, or drag an area, even across monitors</li>
-<li>Record an area as a small, silent MP4 video, with your clicks shown</li>
-<li>Turn your clicks into a step-by-step guide, saved as a web page or Markdown</li>
-</ul>
-</div>
-<div>
-<h4>Mark up</h4>
-<ul>
-<li>Draw arrows, boxes and labels, or use a highlighter</li>
-<li>Changed your mind? Move, turn, recolor or undo</li>
-<li>Measure with a ruler and a protractor, right on screen</li>
-</ul>
-</div>
-<div>
-<h4>Send</h4>
-<ul>
-<li>Paste into a chat, save or email in one click</li>
-<li>Pin screenshots on top of every window</li>
-<li>Files name themselves after the app you captured</li>
-<li>Copy the text out of a picture, in English, Ukrainian, Polish and German, offline</li>
-</ul>
-</div>
-<div>
-<h4>Privacy and more</h4>
-<ul>
-<li>Hide card numbers under pixels, erase the rest</li>
-<li>Hide private data: emails, phone and card numbers, keys and faces, found and covered for you</li>
-<li>Find an old screenshot by the words in it (history, off until you turn it on)</li>
-<li>For AI agents: a command line and an MCP server</li>
-<li>No sign-up, no ads</li>
-</ul>
-</div>
-</div>
-<p class="more"><a href="/help/">Every tool and shortcut, in Help</a></p>
-</div>
+<p class="more"><a href="/help/">Every tool and shortcut on one page, in Help</a></p>
 </div>
 </section>
 <section class="closing" id="get" aria-labelledby="get-title">
@@ -344,7 +243,7 @@
 <footer class="wrap foot">
 <div class="signoff">
 <p class="key">Press <span><kbd>PRTSCR</kbd>,</span> then paste.</p>
-<p>Free on the <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en">Microsoft Store</a>, for Windows 10&nbsp;and&nbsp;11.</p>
+<p>Free, for Windows 10&nbsp;and&nbsp;11.</p>
 </div>
 <nav aria-labelledby="foot-app-en">
 <p id="foot-app-en">TaTyShot</p>
@@ -353,6 +252,18 @@
 <a href="/privacy/">Privacy policy</a>
 <a href="/licenses/">Licences</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
+</nav>
+<nav aria-labelledby="foot-features-en">
+<p id="foot-features-en">Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
 </nav>
 <nav aria-labelledby="foot-uses-en">
 <p id="foot-uses-en">Uses</p>

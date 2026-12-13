@@ -14,10 +14,24 @@
 <link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/">
 <link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/hide-private-data-in-screenshots/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/hide-private-data-in-screenshots/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TaTyShot">
+<meta property="og:title" content="Hide private data in screenshots, offline | TaTyShot">
+<meta property="og:description" content="Pixelate emails, phone and card numbers, IBANs, keys and faces in a screenshot before you send it. Ctrl+H finds them for you, offline. Free for Windows.">
+<meta property="og:url" content="https://tatyshot.github.io/hide-private-data-in-screenshots/">
+<meta property="og:image" content="https://tatyshot.github.io/img/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A web page marked up in TaTyShot: one card boxed, its date marked, an arrow and a label.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
-<script type="module" src="/pick.js"></script>
+<script type="module" src="/js/pick-reveal.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TaTyShot","item":"https://tatyshot.github.io/"},{"@type":"ListItem","position":2,"name":"Hide private data in screenshots","item":"https://tatyshot.github.io/hide-private-data-in-screenshots/"}]}</script>
 </head>
 <body>
@@ -28,8 +42,19 @@
 <nav class="nav" aria-label="Site">
 <a href="/#start">How it works</a>
 <details class="pick drop">
-<summary>Uses<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="langs">
+<summary>Features<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="langs wide">
+<p>Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
+<p>Uses</p>
 <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
 <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
 <a href="/hide-private-data-in-screenshots/" aria-current="page">Hide private data in screenshots</a>
@@ -45,6 +70,16 @@
 <a href="/#start">How it works</a>
 <a href="/help/">Help</a>
 <a href="/changelog/">What’s new</a>
+<p>Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
 <p>Uses</p>
 <a href="/steps-recorder-alternative/">Steps Recorder alternative</a>
 <a href="/snipping-tool-alternative/">Snipping Tool alternative</a>
@@ -74,26 +109,27 @@
 <main id="main" class="wrap policy hide-private-data-in-screenshots">
 <h1>Hide private data in a screenshot before you send it</h1>
 <p class="lead">A screenshot of a support chat or a customer record carries more than you meant to share. TaTyShot finds what is private and covers it, on your PC, before the picture goes anywhere.</p>
-<h2>Let it find what is private: Ctrl+H</h2>
-<p>On a frozen screen, <kbd>Ctrl+H</kbd> or the shield in the side bar hides emails, phone and card numbers, IBANs, keys and faces. It reads the picture on your PC, and what it hides stays hidden in everything you copy, save, pin or send. Settings choose what counts as private, and words you always want hidden can be added there. It can miss something, so look the picture over first.</p>
-<figure><img src="/img/06-shield-en-960.webp" srcset="/img/06-shield-en-960.webp 960w, /img/06-shield-en-1920.webp 1920w" sizes="(min-width: 46rem) 46rem, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A customer record whose email, phone, card number, IBAN and key Hide private data has covered."></figure>
-<h2>Or hide it by hand</h2>
+<h2>How do I hide private data automatically?</h2>
+<p>Press <kbd>Ctrl+H</kbd> on a frozen screen, or click the shield in the side bar. It hides emails, phone and card numbers, IBANs, keys and faces. It reads the picture on your PC, and what it hides stays hidden in everything you copy, save, pin or send. Settings choose what counts as private, and words you always want hidden can be added there. It can miss something, so look the picture over first.</p>
+<figure><img src="/img/06-shield-en-960.webp" srcset="/img/06-shield-en-960.webp 960w, /img/06-shield-en-1920.webp 1920w" sizes="(min-width: 46rem) 46rem, 100vw" width="1920" height="1080" decoding="async" alt="A customer record whose email, phone, card number, IBAN and key Hide private data has covered."></figure>
+<h2>How do I hide it by hand?</h2>
 <ul>
 <li><strong>Pixelate</strong> scrambles text for good.</li>
 <li><strong>Erase</strong> paints over with the colour around, so the spot looks empty.</li>
 <li>With Erase, <kbd>Ctrl</kbd>+click a word to hide it everywhere in the selection.</li>
 </ul>
 <figure><img src="/img/02-hide-en-960.webp" srcset="/img/02-hide-en-960.webp 960w, /img/02-hide-en-1920.webp 1920w" sizes="(min-width: 46rem) 46rem, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="A support chat with a card number and an email pixelated and a phone number erased."></figure>
-<h2>Nothing leaves your PC</h2>
-<p>Finding and hiding happen offline. TaTyShot has no account, no telemetry and no analytics, and sends your screenshots nowhere on its own. <a href="/privacy/">Read the privacy policy</a>.</p>
-<h2>Guides and AI agents too</h2>
-<p>The pictures of a <a href="/steps-recorder-alternative/">step-by-step guide</a> and what an <a href="/screenshot-mcp-server/">AI agent</a> captures have private data hidden as well, unless you or the agent turn it off.</p>
-<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en">Get it from the Microsoft Store</a> <a class="button" href="/">See everything it does</a></p>
+<h2>Is my screenshot uploaded anywhere?</h2>
+<p>No, finding and hiding happen offline. TaTyShot has no account, no telemetry and no analytics, and sends your screenshots nowhere on its own. <a href="/privacy/">Read the privacy policy</a>.</p>
+<h2>Does it work in guides and for AI agents?</h2>
+<p>Yes. The pictures of a <a href="/steps-recorder-alternative/">step-by-step guide</a> and what an <a href="/screenshot-mcp-server/">AI agent</a> captures have private data hidden as well, unless you or the agent turn it off.</p>
+<p>Step by step, with an animation: <a href="/hide-private-data/">Hide private data</a></p>
+<p class="actions"><a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en"><picture><source media="(prefers-color-scheme: dark)" srcset="/img/store-en-light.svg"><img src="/img/store-en-dark.svg" width="161" height="44" loading="lazy" alt="Download from the Microsoft Store"></picture></a> <a class="button" href="/">See everything it does</a></p>
 </main>
 <footer class="wrap foot">
 <div class="signoff">
 <p class="key">Press <span><kbd>PRTSCR</kbd>,</span> then paste.</p>
-<p>Free on the <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-en">Microsoft Store</a>, for Windows 10&nbsp;and&nbsp;11.</p>
+<p>Free, for Windows 10&nbsp;and&nbsp;11.</p>
 </div>
 <nav aria-labelledby="foot-app-en">
 <p id="foot-app-en">TaTyShot</p>
@@ -102,6 +138,18 @@
 <a href="/privacy/">Privacy policy</a>
 <a href="/licenses/">Licences</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
+</nav>
+<nav aria-labelledby="foot-features-en">
+<p id="foot-features-en">Features</p>
+<a href="/snap-to-windows/">Snap to windows and their parts</a>
+<a href="/annotate-screenshots/">Annotate screenshots</a>
+<a href="/hide-private-data/">Hide private data</a>
+<a href="/copy-text/">Copy text from a picture</a>
+<a href="/pin-screenshots/">Pin screenshots</a>
+<a href="/screen-recording/">Screen recording</a>
+<a href="/scrolling-screenshot/">Scroll capture</a>
+<a href="/step-by-step-guides/">Step-by-step guides</a>
+<a href="/ai-agents/">For AI agents</a>
 </nav>
 <nav aria-labelledby="foot-uses-en">
 <p id="foot-uses-en">Uses</p>

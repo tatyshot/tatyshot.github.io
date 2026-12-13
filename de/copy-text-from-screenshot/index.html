@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Text aus Screenshots kopieren (OCR, offline) | TaTyShot</title>
-<meta name="description" content="Text aus jedem Bildschirmbereich kopieren: Fehlermeldungen, Fotos, Videostandbilder. Offline-OCR auf Deutsch, Englisch, Polnisch, Ukrainisch. Kostenlos.">
+<meta name="description" content="Text aus jedem Bildschirmbereich kopieren: Fehlermeldungen, Fotos, Videostandbilder. Offline-OCR auf Ihrem PC, nichts wird hochgeladen. Kostenlos.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://tatyshot.github.io/de/copy-text-from-screenshot/">
 <link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/">
@@ -14,10 +14,24 @@
 <link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/">
 <link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/copy-text-from-screenshot/">
 <link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/copy-text-from-screenshot/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TaTyShot">
+<meta property="og:title" content="Text aus Screenshots kopieren (OCR, offline) | TaTyShot">
+<meta property="og:description" content="Text aus jedem Bildschirmbereich kopieren: Fehlermeldungen, Fotos, Videostandbilder. Offline-OCR auf Ihrem PC, nichts wird hochgeladen. Kostenlos.">
+<meta property="og:url" content="https://tatyshot.github.io/de/copy-text-from-screenshot/">
+<meta property="og:image" content="https://tatyshot.github.io/img/share-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eine in TaTyShot markierte Webseite: eine Karte umrahmt, ihr Datum markiert, ein Pfeil und eine Beschriftung.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
-<script type="module" src="/pick.js"></script>
+<script type="module" src="/js/pick-reveal.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TaTyShot","item":"https://tatyshot.github.io/de/"},{"@type":"ListItem","position":2,"name":"Text aus Screenshots kopieren","item":"https://tatyshot.github.io/de/copy-text-from-screenshot/"}]}</script>
 </head>
 <body>
@@ -28,8 +42,19 @@
 <nav class="nav" aria-label="Website">
 <a href="/de/#start">So funktioniert’s</a>
 <details class="pick drop">
-<summary>Anwendungsfälle<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="langs">
+<summary>Funktionen<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="langs wide">
+<p>Funktionen</p>
+<a href="/de/snap-to-windows/">Fenster und Fensterteile</a>
+<a href="/de/annotate-screenshots/">Screenshots markieren</a>
+<a href="/de/hide-private-data/">Private Daten verbergen</a>
+<a href="/de/copy-text/">Text aus einem Bild</a>
+<a href="/de/pin-screenshots/">Screenshots anheften</a>
+<a href="/de/screen-recording/">Bildschirmaufnahme</a>
+<a href="/de/scrolling-screenshot/">Scrollaufnahme</a>
+<a href="/de/step-by-step-guides/">Schritt-für-Schritt-Anleitungen</a>
+<a href="/de/ai-agents/">Für KI-Agenten</a>
+<p>Anwendungsfälle</p>
 <a href="/de/steps-recorder-alternative/">Alternative zur Schrittaufzeichnung</a>
 <a href="/de/snipping-tool-alternative/">Snipping-Tool-Alternative</a>
 <a href="/de/hide-private-data-in-screenshots/">Private Daten in Screenshots verbergen</a>
@@ -45,6 +70,16 @@
 <a href="/de/#start">So funktioniert’s</a>
 <a href="/de/help/">Hilfe</a>
 <a href="/de/changelog/">Neuerungen</a>
+<p>Funktionen</p>
+<a href="/de/snap-to-windows/">Fenster und Fensterteile</a>
+<a href="/de/annotate-screenshots/">Screenshots markieren</a>
+<a href="/de/hide-private-data/">Private Daten verbergen</a>
+<a href="/de/copy-text/">Text aus einem Bild</a>
+<a href="/de/pin-screenshots/">Screenshots anheften</a>
+<a href="/de/screen-recording/">Bildschirmaufnahme</a>
+<a href="/de/scrolling-screenshot/">Scrollaufnahme</a>
+<a href="/de/step-by-step-guides/">Schritt-für-Schritt-Anleitungen</a>
+<a href="/de/ai-agents/">Für KI-Agenten</a>
 <p>Anwendungsfälle</p>
 <a href="/de/steps-recorder-alternative/">Alternative zur Schrittaufzeichnung</a>
 <a href="/de/snipping-tool-alternative/">Snipping-Tool-Alternative</a>
@@ -81,19 +116,20 @@
 <li>Drücken Sie <kbd>Strg+Umschalt+C</kbd> oder klicken Sie mit der rechten Maustaste und wählen Sie „Text kopieren“.</li>
 <li>Fügen Sie ihn irgendwo ein.</li>
 </ol>
-<figure><img src="/img/07-text-en-960.webp" srcset="/img/07-text-en-960.webp 960w, /img/07-text-en-1920.webp 1920w" sizes="(min-width: 46rem) 46rem, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Das Foto eines gedruckten Aushangs, im Chat ausgewählt, der Zeiger auf „Text kopieren“."></figure>
-<h2>Auf Ihrem PC, ohne Internet</h2>
-<p>Die Texterkennung (OCR) läuft auf Ihrem PC, ohne Internet, und nichts wird hochgeladen. Sie liest lateinische und kyrillische Schrift, Umlaute und ß eingeschlossen, auf Deutsch, Englisch, Polnisch und Ukrainisch, aus Screenshots wie aus Fotos.</p>
-<h2>Einen alten Screenshot über seine Wörter finden</h2>
-<p>Schalten Sie in den Einstellungen den Verlauf ein, und TaTyShot speichert Ihre letzten 200 Screenshots, auffindbar über jedes Wort darin. Er ist aus, bis Sie ihn einschalten.</p>
-<h2>Aus einem Skript</h2>
-<p><code>tatyshot --shot --ocr</code> nimmt auf und gibt den Text aus, und KI-Agenten lesen den Bildschirm über <code>read_text</code> des <a href="/de/screenshot-mcp-server/">MCP-Servers</a>.</p>
-<p class="actions"><a class="button primary" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-de">Vom Microsoft Store herunterladen</a> <a class="button" href="/de/">Alles, was es kann</a></p>
+<figure><img src="/img/07-text-de-960.webp" srcset="/img/07-text-de-960.webp 960w, /img/07-text-de-1920.webp 1920w" sizes="(min-width: 46rem) 46rem, 100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Das Foto eines gedruckten Aushangs, im Chat ausgewählt, der Zeiger auf „Text kopieren“."></figure>
+<h2>Funktioniert das ohne Internet?</h2>
+<p>Ja. Die Texterkennung (OCR) läuft auf Ihrem PC, und nichts wird hochgeladen. Sie liest Screenshots ebenso wie Fotos.</p>
+<h2>Kann ich einen alten Screenshot über seine Wörter finden?</h2>
+<p>Ja, mit eingeschaltetem Verlauf. Schalten Sie ihn in den Einstellungen ein, und TaTyShot speichert Ihre letzten 200 Screenshots, auffindbar über jedes Wort darin. Bis dahin ist er aus.</p>
+<h2>Kann ein Skript den Text vom Bildschirm lesen?</h2>
+<p>Ja: <code>tatyshot --shot --ocr</code> nimmt auf und gibt den Text aus, und KI-Agenten lesen den Bildschirm über <code>read_text</code> des <a href="/de/screenshot-mcp-server/">MCP-Servers</a>.</p>
+<p>Schritt für Schritt, mit Animation: <a href="/de/copy-text/">Text aus einem Bild</a></p>
+<p class="actions"><a class="badge" href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-de"><picture><source media="(prefers-color-scheme: dark)" srcset="/img/store-de-light.svg"><img src="/img/store-de-dark.svg" width="183" height="44" loading="lazy" alt="Vom Microsoft Store herunterladen"></picture></a> <a class="button" href="/de/">Alles, was es kann</a></p>
 </main>
 <footer class="wrap foot">
 <div class="signoff">
 <p class="key"><span><kbd>DRUCK</kbd> drücken,</span> dann einfügen.</p>
-<p>Kostenlos im <a href="https://apps.microsoft.com/detail/9NHB6DM76DQT?mode=direct&amp;cid=site-de">Microsoft Store</a>, für Windows 10&nbsp;und&nbsp;11.</p>
+<p>Kostenlos, für Windows 10&nbsp;und&nbsp;11.</p>
 </div>
 <nav aria-labelledby="foot-app-de">
 <p id="foot-app-de">TaTyShot</p>
@@ -102,6 +138,18 @@
 <a href="/de/privacy/">Datenschutzerklärung</a>
 <a href="/de/licenses/">Lizenzen</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Problem melden</a>
+</nav>
+<nav aria-labelledby="foot-features-de">
+<p id="foot-features-de">Funktionen</p>
+<a href="/de/snap-to-windows/">Fenster und Fensterteile</a>
+<a href="/de/annotate-screenshots/">Screenshots markieren</a>
+<a href="/de/hide-private-data/">Private Daten verbergen</a>
+<a href="/de/copy-text/">Text aus einem Bild</a>
+<a href="/de/pin-screenshots/">Screenshots anheften</a>
+<a href="/de/screen-recording/">Bildschirmaufnahme</a>
+<a href="/de/scrolling-screenshot/">Scrollaufnahme</a>
+<a href="/de/step-by-step-guides/">Schritt-für-Schritt-Anleitungen</a>
+<a href="/de/ai-agents/">Für KI-Agenten</a>
 </nav>
 <nav aria-labelledby="foot-uses-de">
 <p id="foot-uses-de">Anwendungsfälle</p>
