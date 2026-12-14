@@ -143,11 +143,13 @@
 <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -12 M14 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -12"></path></symbol>
 <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13 -8l-13 -8"></path></symbol>
 <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25 M7.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M11.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M15.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></symbol>
+<symbol id="i-apps" viewBox="0 0 24 24"><path d="M4 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M4 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M14 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M14 7l6 0 M17 4l0 6"></path></symbol>
 <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z M9 12l2 2 4-4"></path></symbol>
 <symbol id="i-ocr" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 011-1h3 M16 4h3a1 1 0 011 1v3 M20 16v3a1 1 0 01-1 1h-3 M8 20H5a1 1 0 01-1-1v-3 M8.5 9h7 M12 9v7"></path></symbol>
 </svg>
 <nav class="contents" aria-label="Contents">
 <a href="#shot">Taking a screenshot</a>
+<a href="#layouts">Minimal, Dynamic, Full</a>
 <a href="#send">Sending it on</a>
 <a href="#video">Recording a video</a>
 <a href="#scroll">Scroll capture</a>
@@ -170,11 +172,20 @@
 <li>Press the hotkey again to capture the screen as it is now, toolbars included.</li>
 </ul>
 </section>
+<section id="layouts" class="card guide">
+<h2 class="card-title">Minimal, Dynamic, Full</h2>
+<ul>
+<li>Settings, under Capture, sets how many buttons stand around the picture. Shortcuts work in all three, and a right-click on the picture has every action.</li>
+<li>Minimal has Box, Arrow, Text, Copy and Save. All buttons, beside Close, shows the rest for this picture.</li>
+<li>Dynamic starts with Photo, Video, Guide and Capture scroll. The tools and Copy, Save, Email and Pin come with a selection, Colour with a tool, Undo and Redo with the first mark.</li>
+<li>Full has every button from the start. With nothing selected, a tool draws on the whole screen; in the other two, press Ctrl+A first.</li>
+</ul>
+</section>
 <section id="send" class="card guide">
 <h2 class="card-title">Sending it on</h2>
 <ul class="icons">
 <li><svg><use href="#i-copy"></use></svg><span><kbd>Ctrl+C</kbd> or <kbd>Enter</kbd> copies it, ready to paste.</span></li>
-<li><svg><use href="#i-ocr"></use></svg><span><kbd>Ctrl+Shift+C</kbd> copies the text in the picture.</span></li>
+<li><svg><use href="#i-ocr"></use></svg><span><kbd>Ctrl+Shift+C</kbd> copies the text in the picture, on Windows 11.</span></li>
 <li><svg><use href="#i-save"></use></svg><span><kbd>Ctrl+S</kbd> saves it to your folder; <kbd>Ctrl+Shift+S</kbd> asks where.</span></li>
 <li><svg><use href="#i-mail"></use></svg><span>Email attaches it to a new mail in your mail program.</span></li>
 <li><svg><use href="#i-pin"></use></svg><span><kbd>Ctrl+T</kbd> pins it on top of every window.</span></li>
@@ -189,7 +200,7 @@
 <li><svg><use href="#i-pause"></use></svg><span>The bottom bar shows the time and has Pause and Stop. Your hotkey, a click on the tray icon or Stop recording in its menu also stops it.</span></li>
 <li><svg><use href="#i-pen"></use></svg><span>While it records, the drawing tools still work and what you draw is in the video; the pointer hands the mouse back to the app.</span></li>
 </ul>
-<p class="mt-3 text-sm text-fg-dim">Before the first recording, Windows may ask whether ТаТиШот may turn off the yellow border it draws round the screen. After a No the border stays, until you allow it in Windows Settings › Privacy &amp; security › Screenshot borders.</p>
+<p class="mt-3 text-sm text-fg-dim">Before the first recording, Windows 11 may ask whether ТаТиШот may turn off the yellow border it draws round the screen. After a No the border stays, until you allow it in Windows Settings › Privacy &amp; security › Screenshot borders. On Windows 10 it always shows.</p>
 </section>
 <section id="scroll" class="card guide">
 <h2 class="card-title">Scroll capture</h2>
@@ -209,7 +220,7 @@
 <li><svg><use href="#i-ellipse"></use></svg><span>Do the task, in any window. Every click becomes a numbered step: a picture of the window you clicked, the spot ringed, and a line naming what you clicked. A run of typing is one step, and shortcuts such as <kbd>Ctrl+S</kbd> are steps too.</span></li>
 <li><svg><use href="#i-pause"></use></svg><span>A small panel at the top of the screen counts the steps. It pauses, deletes the last step or stops; your hotkey or the tray icon stops it too.</span></li>
 <li><svg><use href="#i-save"></use></svg><span>Then the editor shows every step: rewrite its line, move it or delete it, and save the guide to your folder as one web page or as Markdown with pictures. Closing the editor saves it as a web page.</span></li>
-<li><svg><use href="#i-shield"></use></svg><span>Its lines never hold what you typed, but its pictures show the screen as it was. Private data is hidden in them unless you turn that off in settings, so look the guide over before you share it.</span></li>
+<li><svg><use href="#i-shield"></use></svg><span>Its lines never hold what you typed, but its pictures show the screen as it was. On Windows 11, private data is hidden in them unless you turn that off in settings. Look the guide over before you share it.</span></li>
 </ul>
 <p class="mt-3 text-sm text-fg-dim">Clicks in apps run as administrator may be missed.</p>
 </section>
@@ -230,11 +241,11 @@
 <li><svg><use href="#i-redact"></use></svg><span>Erase: paints over with the colour around</span></li>
 </ul>
 <ul class="mt-4">
-<li>The bars are there from the start. With nothing selected, a tool draws on the whole screen, and Copy, Save, Email and Pin take the window lit under the pointer, or all of it.</li>
+<li>With nothing selected, Copy, Save, Email and Pin take the window lit under the pointer, or the whole screen.</li>
 <li>Tools of a kind share a button with a triangle in its corner, and the button shows the one you used last. Click it to use that tool. To pick another, hover over it, or hold it on a touch screen. From the keyboard, <kbd>Enter</kbd> opens it.</li>
 <li>Drag either bar by its three-dot handle. Near the selection it sticks to its edges, and both go back to them when the selection changes.</li>
-<li>Scroll over the picture, or press <kbd>[</kbd> and <kbd>]</kbd>, to change the size. Right-click a tool, or hold one without a triangle, to choose from its sizes; each tool keeps its own. The coloured dot picks the colour.</li>
-<li>With Select, drag a mark to move it, a corner to resize it, or the gold circle to rotate it. Scroll sizes its line, the colour dot recolours it, and <kbd>Delete</kbd> removes it. Pixelate and Erase do not rotate; Ruler and Angle only move and delete.</li>
+<li>Scroll over the picture, or press <kbd>[</kbd> and <kbd>]</kbd>, to change the size. Right-click a tool, or hold one without a triangle, to choose from its sizes; each tool keeps its own. The palette picks the colour.</li>
+<li>With Select, drag a mark to move it, a corner to resize it, or the gold circle to rotate it. Scroll sizes its line, the palette recolours it, and <kbd>Delete</kbd> removes it. Pixelate and Erase do not rotate; Ruler and Angle only move and delete.</li>
 <li>In text, the gold circle rotates it and the gold corner resizes the block.</li>
 <li><kbd>Shift</kbd> makes squares and circles, and keeps lines, arrows, the ruler and the angle to 15° steps. <kbd>Ctrl</kbd> or <kbd>Alt</kbd> draws a rectangle or ellipse from its centre.</li>
 <li><kbd>Ctrl+Z</kbd> undoes, <kbd>Ctrl+Y</kbd> redoes. In text, <kbd>Enter</kbd> finishes and <kbd>Shift+Enter</kbd> starts a new line.</li>
@@ -246,6 +257,7 @@
 <li><kbd>Ctrl+H</kbd>, or the shield in the side bar, hides private data: emails, phone and card numbers, keys and faces. Settings chooses what counts as private.</li>
 <li>What it hides stays hidden in what you copy, save, pin or send. It can miss something, so look the picture over first.</li>
 <li>With the Erase tool, <kbd>Ctrl</kbd>+click a word to hide it everywhere in the selection.</li>
+<li>Reading text and hiding private data need Windows 11.</li>
 </ul>
 </section>
 <section id="pins" class="card guide">
@@ -289,6 +301,7 @@
 <a href="/changelog/">What’s new</a>
 <a href="/privacy/">Privacy policy</a>
 <a href="/licenses/">Licences</a>
+<a href="/font/">Font: Fixel</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
 </nav>
 <nav aria-labelledby="foot-features-en">

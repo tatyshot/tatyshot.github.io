@@ -117,13 +117,13 @@
 <ul>
 <li><code>capture</code>: der ganze Bildschirm, ein Monitor, ein Fenster (auch hinter anderen) oder ein Bereich, mit oder ohne Zeiger.</li>
 <li><code>select_area</code>: Sie wählen einen Bereich aus und drücken die Eingabetaste; der Agent bekommt das Bild.</li>
-<li><code>read_text</code>: der Text auf dem Bildschirm, einem Monitor, in einem Fenster oder Bereich, offline gelesen.</li>
+<li><code>read_text</code>: der Text auf dem Bildschirm, einem Monitor, in einem Fenster oder Bereich, offline gelesen (Windows 11).</li>
 <li><code>last_screenshot</code>: Ihr neuester Screenshot.</li>
 <li><code>search_history</code>: Ihr Screenshot-Verlauf, durchsucht nach Wörtern darin, wenn Sie den Verlauf eingeschaltet haben.</li>
 <li><code>start_guide</code>, <code>guide_step</code>, <code>guide_note</code>, <code>finish_guide</code>: eine Schritt-für-Schritt-Anleitung dessen, was der Agent tut, gespeichert als eine Webseite oder Markdown.</li>
 </ul>
 <h2>Sieht der Agent meine privaten Daten?</h2>
-<p>Standardmäßig nicht. In dem, was ein Agent aufnimmt, sind E-Mail-Adressen, Telefon- und Kartennummern, Schlüssel, Token und Gesichter verborgen, sofern er nicht ausdrücklich anders fragt. Während ein Agent eine Anleitung aufnimmt, zeigt Ihnen ein roter Rahmen, was aufgenommen wird.</p>
+<p>Standardmäßig nicht. In dem, was ein Agent aufnimmt, sind E-Mail-Adressen, Telefon- und Kartennummern, Schlüssel, Token und Gesichter verborgen, sofern er nicht ausdrücklich anders fragt. Unter Windows 10 lassen sie sich nicht finden, daher muss der Agent das Bild ausdrücklich unverändert anfordern. Während ein Agent eine Anleitung aufnimmt, zeigt Ihnen ein roter Rahmen, was aufgenommen wird.</p>
 <h2>Wie mache ich einen Screenshot über die Befehlszeile?</h2>
 <pre><code>tatyshot --shot [--region x,y,w,h | --monitor N | --window [title]] [--cursor] [--ocr] [--redact] [--scroll] [--out f.png]
 tatyshot --select [--redact] [--out f.png]
@@ -143,6 +143,7 @@ tatyshot --last</code></pre>
 <a href="/de/changelog/">Neuerungen</a>
 <a href="/de/privacy/">Datenschutzerklärung</a>
 <a href="/de/licenses/">Lizenzen</a>
+<a href="/de/font/">Schrift: Fixel</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Problem melden</a>
 </nav>
 <nav aria-labelledby="foot-features-de">

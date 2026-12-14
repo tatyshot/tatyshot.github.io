@@ -117,13 +117,13 @@
 <ul>
 <li><code>capture</code>: cały ekran, jeden monitor, jedno okno (nawet za innymi) lub obszar, ze wskaźnikiem lub bez.</li>
 <li><code>select_area</code>: zaznaczasz obszar i naciskasz Enter; agent dostaje obraz.</li>
-<li><code>read_text</code>: tekst na ekranie, monitorze, w oknie lub obszarze, odczytany offline.</li>
+<li><code>read_text</code>: tekst na ekranie, monitorze, w oknie lub obszarze, odczytany offline (Windows 11).</li>
 <li><code>last_screenshot</code>: najnowszy zrobiony zrzut ekranu.</li>
 <li><code>search_history</code>: historia zrzutów, przeszukiwana po słowach na nich, jeśli historia jest włączona.</li>
 <li><code>start_guide</code>, <code>guide_step</code>, <code>guide_note</code>, <code>finish_guide</code>: instrukcja krok po kroku tego, co robi agent, zapisana jako jedna strona internetowa lub Markdown.</li>
 </ul>
 <h2>Czy agent widzi moje dane prywatne?</h2>
-<p>Domyślnie nie. W tym, co uchwyci agent, adresy e-mail, numery telefonów i kart, klucze, tokeny i twarze są ukryte, chyba że poprosi inaczej. Gdy agent nagrywa instrukcję, czerwona ramka pokazuje, co jest nagrywane.</p>
+<p>Domyślnie nie. W tym, co uchwyci agent, adresy e-mail, numery telefonów i kart, klucze, tokeny i twarze są ukryte, chyba że poprosi inaczej. W Windows 10 nie da się ich znaleźć, więc agent musi wprost poprosić o obraz bez zmian. Gdy agent nagrywa instrukcję, czerwona ramka pokazuje, co jest nagrywane.</p>
 <h2>Jak zrobić zrzut ekranu z wiersza poleceń?</h2>
 <pre><code>tatyshot --shot [--region x,y,w,h | --monitor N | --window [title]] [--cursor] [--ocr] [--redact] [--scroll] [--out f.png]
 tatyshot --select [--redact] [--out f.png]
@@ -143,6 +143,7 @@ tatyshot --last</code></pre>
 <a href="/pl/changelog/">Co nowego</a>
 <a href="/pl/privacy/">Polityka prywatności</a>
 <a href="/pl/licenses/">Licencje</a>
+<a href="/pl/font/">Czcionka: Fixel</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Zgłoś problem</a>
 </nav>
 <nav aria-labelledby="foot-features-pl">

@@ -1,1 +1,1 @@
-{let e=performance.getEntriesByName(new URL(`/style.css`,location.href).href)[0];e&&e.transferSize<1e3&&document.documentElement.classList.add(`again`)}
+{let e=performance.getEntriesByName(new URL(`/style.css`,location.href).href)[0];e&&e.transferSize<1e3&&document.documentElement.classList.add(`again`)}matchMedia(`(pointer: coarse)`).matches&&!/Windows/.test(navigator.userAgent)&&(navigator.share||navigator.clipboard)&&document.documentElement.classList.add(`phone`);

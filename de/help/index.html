@@ -143,11 +143,13 @@
 <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -12 M14 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -12"></path></symbol>
 <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13 -8l-13 -8"></path></symbol>
 <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25 M7.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M11.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M15.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></symbol>
+<symbol id="i-apps" viewBox="0 0 24 24"><path d="M4 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M4 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M14 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M14 7l6 0 M17 4l0 6"></path></symbol>
 <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z M9 12l2 2 4-4"></path></symbol>
 <symbol id="i-ocr" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 011-1h3 M16 4h3a1 1 0 011 1v3 M20 16v3a1 1 0 01-1 1h-3 M8 20H5a1 1 0 01-1-1v-3 M8.5 9h7 M12 9v7"></path></symbol>
 </svg>
 <nav class="contents" aria-label="Inhalt">
 <a href="#shot">Einen Screenshot aufnehmen</a>
+<a href="#layouts">Minimal, Dynamisch, Vollständig</a>
 <a href="#send">Weitergeben</a>
 <a href="#video">Ein Video aufnehmen</a>
 <a href="#scroll">Scrollaufnahme</a>
@@ -170,11 +172,20 @@
 <li>Drücken Sie das Tastenkürzel erneut, um den Bildschirm so aufzunehmen, wie er jetzt ist, samt Leisten.</li>
 </ul>
 </section>
+<section id="layouts" class="card guide">
+<h2 class="card-title">Minimal, Dynamisch, Vollständig</h2>
+<ul>
+<li>Wie viele Schaltflächen um das Bild stehen, legen Sie in den Einstellungen fest. Tastenkürzel funktionieren in allen drei Varianten, und ein Rechtsklick auf das Bild zeigt alle Aktionen.</li>
+<li>„Minimal“ zeigt Rahmen, Pfeil, Text, Kopieren und Speichern. „Alle Schaltflächen“ neben „Schließen“ zeigt den Rest für dieses Bild.</li>
+<li>„Dynamisch“ beginnt mit Foto, Video, Anleitung und „Scrollen aufnehmen“. Die Werkzeuge sowie Kopieren, Speichern, E-Mail und Anheften erscheinen mit einer Auswahl, die Farbe mit einem Werkzeug, Rückgängig und Wiederholen mit der ersten Markierung.</li>
+<li>„Vollständig“ zeigt von Anfang an alles. Ist nichts ausgewählt, zeichnet ein Werkzeug auf dem ganzen Bildschirm; in den beiden anderen drücken Sie zuerst Strg+A.</li>
+</ul>
+</section>
 <section id="send" class="card guide">
 <h2 class="card-title">Weitergeben</h2>
 <ul class="icons">
 <li><svg><use href="#i-copy"></use></svg><span><kbd>Strg+C</kbd> oder <kbd>Eingabe</kbd> kopiert es, bereit zum Einfügen.</span></li>
-<li><svg><use href="#i-ocr"></use></svg><span><kbd>Strg+Umschalt+C</kbd> kopiert den Text im Bild.</span></li>
+<li><svg><use href="#i-ocr"></use></svg><span><kbd>Strg+Umschalt+C</kbd> kopiert den Text im Bild, unter Windows 11.</span></li>
 <li><svg><use href="#i-save"></use></svg><span><kbd>Strg+S</kbd> speichert es in Ihrem Ordner; <kbd>Strg+Umschalt+S</kbd> fragt, wohin.</span></li>
 <li><svg><use href="#i-mail"></use></svg><span>E-Mail hängt es an eine neue Nachricht in Ihrem E-Mail-Programm an.</span></li>
 <li><svg><use href="#i-pin"></use></svg><span><kbd>Strg+T</kbd> heftet es über allen Fenstern an.</span></li>
@@ -189,7 +200,7 @@
 <li><svg><use href="#i-pause"></use></svg><span>Die untere Leiste zeigt die Zeit und hat „Pause“ und „Beenden“. Auch Ihr Tastenkürzel, ein Klick auf das Symbol im Infobereich oder „Aufnahme beenden“ in seinem Menü beendet sie.</span></li>
 <li><svg><use href="#i-pen"></use></svg><span>Während der Aufnahme funktionieren die Zeichenwerkzeuge weiter, und was Sie zeichnen, ist im Video; der Zeiger gibt die Maus an die App zurück.</span></li>
 </ul>
-<p class="mt-3 text-sm text-fg-dim">Vor der ersten Aufnahme fragt Windows möglicherweise, ob ТаТиШот den gelben Rahmen ausschalten darf, den Windows um den Bildschirm zeichnet. Nach einem Nein bleibt der Rahmen, bis Sie es in den Windows-Einstellungen unter Datenschutz &amp; Sicherheit › Screenshotrahmen erlauben.</p>
+<p class="mt-3 text-sm text-fg-dim">Vor der ersten Aufnahme fragt Windows 11 möglicherweise, ob ТаТиШот den gelben Rahmen ausschalten darf, den Windows um den Bildschirm zeichnet. Nach einem Nein bleibt der Rahmen, bis Sie es in den Windows-Einstellungen unter Datenschutz &amp; Sicherheit › Screenshotrahmen erlauben. Unter Windows 10 ist er immer zu sehen.</p>
 </section>
 <section id="scroll" class="card guide">
 <h2 class="card-title">Scrollaufnahme</h2>
@@ -209,7 +220,7 @@
 <li><svg><use href="#i-ellipse"></use></svg><span>Erledigen Sie die Aufgabe in einem beliebigen Fenster. Jeder Klick wird ein nummerierter Schritt: ein Bild des angeklickten Fensters mit eingekreister Stelle und eine Zeile, die benennt, was Sie angeklickt haben. Eine zusammenhängende Texteingabe ist ein Schritt, und Tastenkürzel wie <kbd>Strg+S</kbd> sind ebenfalls Schritte.</span></li>
 <li><svg><use href="#i-pause"></use></svg><span>Eine kleine Leiste oben am Bildschirm zählt die Schritte. Mit ihr pausieren Sie die Aufnahme, löschen den letzten Schritt oder beenden die Aufnahme; beenden können Sie sie auch mit Ihrem Tastenkürzel oder über das Symbol im Infobereich.</span></li>
 <li><svg><use href="#i-save"></use></svg><span>Danach zeigt der Editor jeden Schritt: Schreiben Sie seine Zeile um, verschieben oder löschen Sie ihn und speichern Sie die Anleitung in Ihrem Ordner als eine Webseite oder als Markdown mit Bildern. Beim Schließen des Editors wird sie als Webseite gespeichert.</span></li>
-<li><svg><use href="#i-shield"></use></svg><span>Ihre Zeilen enthalten nie, was Sie eingegeben haben, aber ihre Bilder zeigen den Bildschirm, wie er war. Private Daten sind darin verborgen, sofern Sie das nicht in den Einstellungen ausschalten; sehen Sie sich die Anleitung also an, bevor Sie sie teilen.</span></li>
+<li><svg><use href="#i-shield"></use></svg><span>Ihre Zeilen enthalten nie, was Sie eingegeben haben, aber ihre Bilder zeigen den Bildschirm, wie er war. Unter Windows 11 sind private Daten darin verborgen, sofern Sie das nicht in den Einstellungen ausschalten. Sehen Sie sich die Anleitung an, bevor Sie sie teilen.</span></li>
 </ul>
 <p class="mt-3 text-sm text-fg-dim">Klicks in Apps, die als Administrator ausgeführt werden, werden möglicherweise nicht erfasst.</p>
 </section>
@@ -230,11 +241,11 @@
 <li><svg><use href="#i-redact"></use></svg><span>Radieren: übermalt mit der Farbe der Umgebung</span></li>
 </ul>
 <ul class="mt-4">
-<li>Die Leisten sind von Anfang an da. Ist nichts ausgewählt, zeichnet ein Werkzeug auf dem ganzen Bildschirm, und Kopieren, Speichern, E-Mail und Anheften nehmen das unter dem Zeiger hervorgehobene Fenster oder den ganzen Bildschirm.</li>
+<li>Ist nichts ausgewählt, nehmen Kopieren, Speichern, E-Mail und Anheften das unter dem Zeiger hervorgehobene Fenster oder den ganzen Bildschirm.</li>
 <li>Ähnliche Werkzeuge teilen sich eine Schaltfläche mit einem Dreieck in der Ecke, und die Schaltfläche zeigt das zuletzt benutzte. Klicken Sie darauf, um dieses Werkzeug zu verwenden. Für ein anderes zeigen Sie darauf oder halten Sie sie auf einem Touchscreen gedrückt. Über die Tastatur öffnet <kbd>Eingabe</kbd> sie.</li>
 <li>Ziehen Sie jede Leiste an ihrem Griff mit drei Punkten. In der Nähe der Auswahl haftet sie an deren Rändern, und beide kehren dorthin zurück, wenn sich die Auswahl ändert.</li>
-<li>Scrollen Sie über dem Bild oder drücken Sie <kbd>[</kbd> und <kbd>]</kbd>, um die Größe zu ändern. Klicken Sie mit der rechten Maustaste auf ein Werkzeug oder halten Sie eines ohne Dreieck gedrückt, um eine Größe zu wählen; jedes Werkzeug behält seine eigene. Der farbige Punkt wählt die Farbe.</li>
-<li>Mit „Auswählen“ ziehen Sie eine Markierung, um sie zu verschieben, eine Ecke, um die Größe zu ändern, oder den goldenen Kreis, um sie zu drehen. Scrollen ändert die Linienstärke, der Farbpunkt die Farbe, und <kbd>Entf</kbd> entfernt sie. Verpixeln und Radieren lassen sich nicht drehen; Lineal und Winkel nur verschieben und löschen.</li>
+<li>Scrollen Sie über dem Bild oder drücken Sie <kbd>[</kbd> und <kbd>]</kbd>, um die Größe zu ändern. Klicken Sie mit der rechten Maustaste auf ein Werkzeug oder halten Sie eines ohne Dreieck gedrückt, um eine Größe zu wählen; jedes Werkzeug behält seine eigene. Die Palette wählt die Farbe.</li>
+<li>Mit „Auswählen“ ziehen Sie eine Markierung, um sie zu verschieben, eine Ecke, um die Größe zu ändern, oder den goldenen Kreis, um sie zu drehen. Scrollen ändert die Linienstärke, die Palette die Farbe, und <kbd>Entf</kbd> entfernt sie. Verpixeln und Radieren lassen sich nicht drehen; Lineal und Winkel nur verschieben und löschen.</li>
 <li>Bei Text dreht der goldene Kreis den Block, und die goldene Ecke ändert seine Größe.</li>
 <li><kbd>Umschalt</kbd> macht Quadrate und Kreise und hält Linien, Pfeile, Lineal und Winkel in 15°-Schritten. <kbd>Strg</kbd> oder <kbd>Alt</kbd> zeichnet ein Rechteck oder eine Ellipse von der Mitte aus.</li>
 <li><kbd>Strg+Z</kbd> macht rückgängig, <kbd>Strg+Y</kbd> wiederholt. Im Text beendet <kbd>Eingabe</kbd> die Eingabe, und <kbd>Umschalt+Eingabe</kbd> beginnt eine neue Zeile.</li>
@@ -246,6 +257,7 @@
 <li><kbd>Strg+H</kbd>oder der Schild in der Seitenleiste verbirgt private Daten: E-Mail-Adressen, Telefon- und Kartennummern, Schlüssel und Gesichter. In den Einstellungen wählen Sie, was als privat gilt.</li>
 <li>Was er verbirgt, bleibt in allem verborgen, was Sie kopieren, speichern, anheften oder senden. Er kann etwas übersehen, also sehen Sie sich das Bild vorher an.</li>
 <li>Mit dem Werkzeug „Radieren“ und <kbd>Strg</kbd>+Klick auf ein Wort verbergen Sie es überall in der Auswahl.</li>
+<li>Text lesen und private Daten verbergen geht nur unter Windows 11.</li>
 </ul>
 </section>
 <section id="pins" class="card guide">
@@ -289,6 +301,7 @@
 <a href="/de/changelog/">Neuerungen</a>
 <a href="/de/privacy/">Datenschutzerklärung</a>
 <a href="/de/licenses/">Lizenzen</a>
+<a href="/de/font/">Schrift: Fixel</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Problem melden</a>
 </nav>
 <nav aria-labelledby="foot-features-de">

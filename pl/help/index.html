@@ -143,11 +143,13 @@
 <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -12 M14 6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -12"></path></symbol>
 <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13 -8l-13 -8"></path></symbol>
 <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25 M7.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M11.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M15.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></symbol>
+<symbol id="i-apps" viewBox="0 0 24 24"><path d="M4 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M4 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M14 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4 M14 7l6 0 M17 4l0 6"></path></symbol>
 <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z M9 12l2 2 4-4"></path></symbol>
 <symbol id="i-ocr" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 011-1h3 M16 4h3a1 1 0 011 1v3 M20 16v3a1 1 0 01-1 1h-3 M8 20H5a1 1 0 01-1-1v-3 M8.5 9h7 M12 9v7"></path></symbol>
 </svg>
 <nav class="contents" aria-label="Spis treści">
 <a href="#shot">Robienie zrzutu ekranu</a>
+<a href="#layouts">Minimalny, dynamiczny, pełny</a>
 <a href="#send">Co dalej</a>
 <a href="#video">Nagrywanie wideo</a>
 <a href="#scroll">Przewijane zrzuty</a>
@@ -170,11 +172,20 @@
 <li>Naciśnij skrót klawiaturowy ponownie, aby uchwycić ekran taki, jaki jest teraz, razem z paskami.</li>
 </ul>
 </section>
+<section id="layouts" class="card guide">
+<h2 class="card-title">Minimalny, dynamiczny, pełny</h2>
+<ul>
+<li>W ustawieniach wybierasz, ile przycisków stoi wokół obrazu. Skróty działają we wszystkich trzech układach, a kliknięcie obrazu prawym przyciskiem pokazuje wszystkie działania.</li>
+<li>Minimalny ma ramkę, strzałkę, tekst, kopiowanie i zapis. „Wszystkie przyciski” obok „Zamknij” pokazuje resztę dla tego obrazu.</li>
+<li>Dynamiczny zaczyna od trybów Zdjęcie, Wideo i Instrukcja oraz od „Przewijany zrzut”. Narzędzia, kopiowanie, zapis, e-mail i przypinanie pojawiają się z zaznaczeniem, kolor z narzędziem, a „Cofnij” i „Ponów” z pierwszym oznaczeniem.</li>
+<li>Pełny pokazuje wszystko od początku. Gdy nic nie jest zaznaczone, narzędzie rysuje na całym ekranie; w dwóch pozostałych najpierw naciśnij Ctrl+A.</li>
+</ul>
+</section>
 <section id="send" class="card guide">
 <h2 class="card-title">Co dalej</h2>
 <ul class="icons">
 <li><svg><use href="#i-copy"></use></svg><span><kbd>Ctrl+C</kbd> lub <kbd>Enter</kbd> kopiuje go, gotowy do wklejenia.</span></li>
-<li><svg><use href="#i-ocr"></use></svg><span><kbd>Ctrl+Shift+C</kbd> kopiuje tekst z obrazu.</span></li>
+<li><svg><use href="#i-ocr"></use></svg><span><kbd>Ctrl+Shift+C</kbd> kopiuje tekst z obrazu, w systemie Windows 11.</span></li>
 <li><svg><use href="#i-save"></use></svg><span><kbd>Ctrl+S</kbd> zapisuje go w folderze zrzutów; <kbd>Ctrl+Shift+S</kbd> pyta, gdzie.</span></li>
 <li><svg><use href="#i-mail"></use></svg><span>E-mail dołącza go do nowej wiadomości w programie pocztowym.</span></li>
 <li><svg><use href="#i-pin"></use></svg><span><kbd>Ctrl+T</kbd> przypina go nad wszystkimi oknami.</span></li>
@@ -189,7 +200,7 @@
 <li><svg><use href="#i-pause"></use></svg><span>Dolny pasek pokazuje czas i ma przyciski „Wstrzymaj” i „Zatrzymaj”. Nagrywanie zatrzymasz też skrótem klawiaturowym, kliknięciem ikony w zasobniku lub poleceniem „Zatrzymaj nagrywanie” w jej menu.</span></li>
 <li><svg><use href="#i-pen"></use></svg><span>Podczas nagrywania narzędzia rysowania nadal działają, a to, co narysujesz, trafia do wideo; narzędzie „Wskaźnik” oddaje sterowanie myszą aplikacji.</span></li>
 </ul>
-<p class="mt-3 text-sm text-fg-dim">Przed pierwszym nagraniem system Windows może zapytać, czy aplikacja ТаТиШот może wyłączyć żółtą ramkę, którą system rysuje wokół ekranu. Po odpowiedzi „Nie” ramka zostaje, dopóki nie zezwolisz na to w Ustawieniach, w sekcji Prywatność i zabezpieczenia, w opcji obramowania zrzutów ekranu.</p>
+<p class="mt-3 text-sm text-fg-dim">Przed pierwszym nagraniem system Windows 11 może zapytać, czy aplikacja ТаТиШот może wyłączyć żółtą ramkę, którą system rysuje wokół ekranu. Po odpowiedzi „Nie” ramka zostaje, dopóki nie zezwolisz na to w Ustawieniach, w sekcji Prywatność i zabezpieczenia, w opcji obramowania zrzutów ekranu. W systemie Windows 10 ramka jest zawsze widoczna.</p>
 </section>
 <section id="scroll" class="card guide">
 <h2 class="card-title">Przewijane zrzuty</h2>
@@ -209,7 +220,7 @@
 <li><svg><use href="#i-ellipse"></use></svg><span>Wykonaj zadanie w dowolnym oknie. Każde kliknięcie staje się ponumerowanym krokiem: zrzutem klikniętego okna z obrysowanym miejscem i wierszem, który nazywa, co kliknięto. Ciąg pisania to jeden krok, a skróty takie jak <kbd>Ctrl+S</kbd> też są krokami.</span></li>
 <li><svg><use href="#i-pause"></use></svg><span>Mały panel u góry ekranu liczy kroki. Pozwala wstrzymać nagrywanie, usunąć ostatni krok lub zakończyć nagrywanie; zatrzymasz je też skrótem klawiaturowym lub ikoną w zasobniku.</span></li>
 <li><svg><use href="#i-save"></use></svg><span>Potem edytor pokazuje wszystkie kroki: przeredaguj wiersz, przesuń lub usuń krok i zapisz instrukcję w swoim folderze jako jedną stronę internetową albo jako Markdown z obrazami. Zamknięcie edytora zapisuje ją jako stronę internetową.</span></li>
-<li><svg><use href="#i-shield"></use></svg><span>Jej wiersze nigdy nie zawierają tego, co wpisano, ale zrzuty pokazują ekran taki, jaki był. Dane prywatne są na nich ukryte, chyba że wyłączysz to w ustawieniach, więc przejrzyj instrukcję, zanim ją udostępnisz.</span></li>
+<li><svg><use href="#i-shield"></use></svg><span>Jej wiersze nigdy nie zawierają tego, co wpisano, ale zrzuty pokazują ekran taki, jaki był. W systemie Windows 11 dane prywatne są na nich ukryte, chyba że wyłączysz to w ustawieniach. Przejrzyj instrukcję, zanim ją udostępnisz.</span></li>
 </ul>
 <p class="mt-3 text-sm text-fg-dim">Kliknięcia w aplikacjach uruchomionych jako administrator mogą nie zostać zarejestrowane.</p>
 </section>
@@ -230,11 +241,11 @@
 <li><svg><use href="#i-redact"></use></svg><span>Gumka: zamalowuje kolorem otoczenia</span></li>
 </ul>
 <ul class="mt-4">
-<li>Paski są widoczne od początku. Gdy nic nie jest zaznaczone, narzędzie rysuje na całym ekranie, a przyciski Kopiuj, Zapisz, E-mail i Przypnij obejmują okno podświetlone pod wskaźnikiem albo cały ekran.</li>
+<li>Gdy nic nie jest zaznaczone, kopiowanie, zapis, e-mail i przypinanie obejmują okno podświetlone pod wskaźnikiem albo cały ekran.</li>
 <li>Narzędzia tego samego rodzaju mają wspólny przycisk z trójkątem w rogu, który pokazuje ostatnio użyte. Kliknij go, aby użyć tego narzędzia. Aby wybrać inne, najedź na niego wskaźnikiem albo przytrzymaj go na ekranie dotykowym. Z klawiatury <kbd>Enter</kbd> go otwiera.</li>
 <li>Przeciągaj każdy pasek za uchwyt z trzema kropkami. W pobliżu zaznaczenia przykleja się do jego krawędzi, a gdy zaznaczenie się zmienia, oba do nich wracają.</li>
-<li>Przewiń nad obrazem albo naciśnij <kbd>[</kbd> i <kbd>]</kbd>, aby zmienić rozmiar. Kliknij narzędzie prawym przyciskiem albo przytrzymaj narzędzie bez trójkąta, aby wybrać jeden z jego rozmiarów; każde narzędzie pamięta własny. Kolorowa kropka wybiera kolor.</li>
-<li>W trybie zaznaczania przeciągnij oznaczenie, aby je przesunąć, narożnik — aby zmienić rozmiar, złote kółko — aby obrócić. Przewijanie zmienia grubość, kolorowa kropka — kolor, a <kbd>Delete</kbd> je usuwa. Oznaczeń Pikselizacja i Gumka nie da się obracać; Linijkę i Kąt można tylko przesuwać i usuwać.</li>
+<li>Przewiń nad obrazem albo naciśnij <kbd>[</kbd> i <kbd>]</kbd>, aby zmienić rozmiar. Kliknij narzędzie prawym przyciskiem albo przytrzymaj narzędzie bez trójkąta, aby wybrać jeden z jego rozmiarów; każde narzędzie pamięta własny. Paleta wybiera kolor.</li>
+<li>W trybie zaznaczania przeciągnij oznaczenie, aby je przesunąć, narożnik — aby zmienić rozmiar, złote kółko — aby obrócić. Przewijanie zmienia grubość, paleta — kolor, a <kbd>Delete</kbd> je usuwa. Oznaczeń Pikselizacja i Gumka nie da się obracać; Linijkę i Kąt można tylko przesuwać i usuwać.</li>
 <li>Przy tekście złote kółko obraca blok, a złoty narożnik zmienia jego rozmiar.</li>
 <li><kbd>Shift</kbd> rysuje kwadraty i koła oraz obraca linie, strzałki, linijkę i kąt skokowo co 15°. <kbd>Ctrl</kbd> lub <kbd>Alt</kbd> rysuje prostokąt lub elipsę od środka.</li>
 <li><kbd>Ctrl+Z</kbd> cofa, <kbd>Ctrl+Y</kbd> ponawia. W tekście <kbd>Enter</kbd> kończy, a <kbd>Shift+Enter</kbd> zaczyna nowy wiersz.</li>
@@ -246,6 +257,7 @@
 <li><kbd>Ctrl+H</kbd>albo tarcza na pasku bocznym ukrywa dane prywatne: adresy e-mail, numery telefonów i kart, klucze i twarze. Co uznawać za prywatne, wybierasz w ustawieniach.</li>
 <li>To, co ukryje, pozostaje ukryte we wszystkim, co kopiujesz, zapisujesz, przypinasz lub wysyłasz. Może coś przeoczyć, więc najpierw przejrzyj obraz.</li>
 <li>W narzędziu Gumka <kbd>Ctrl</kbd>+kliknięcie słowa ukrywa je wszędzie w zaznaczeniu.</li>
+<li>Odczytywanie tekstu i ukrywanie danych prywatnych wymaga systemu Windows 11.</li>
 </ul>
 </section>
 <section id="pins" class="card guide">
@@ -289,6 +301,7 @@
 <a href="/pl/changelog/">Co nowego</a>
 <a href="/pl/privacy/">Polityka prywatności</a>
 <a href="/pl/licenses/">Licencje</a>
+<a href="/pl/font/">Czcionka: Fixel</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Zgłoś problem</a>
 </nav>
 <nav aria-labelledby="foot-features-pl">

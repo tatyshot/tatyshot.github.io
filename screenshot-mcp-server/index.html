@@ -117,13 +117,13 @@
 <ul>
 <li><code>capture</code>: the whole screen, one monitor, one window (even behind others) or a region, with or without the pointer.</li>
 <li><code>select_area</code>: you select an area and press Enter; the agent gets the picture.</li>
-<li><code>read_text</code>: the text on the screen, a monitor, a window or a region, read offline.</li>
+<li><code>read_text</code>: the text on the screen, a monitor, a window or a region, read offline (Windows 11).</li>
 <li><code>last_screenshot</code>: the newest screenshot you took.</li>
 <li><code>search_history</code>: your screenshot history, searched by words in it, when you turned history on.</li>
 <li><code>start_guide</code>, <code>guide_step</code>, <code>guide_note</code>, <code>finish_guide</code>: a step-by-step guide of what the agent does, saved as one web page or Markdown.</li>
 </ul>
 <h2>Does the agent see my private data?</h2>
-<p>Not by default. What an agent captures has emails, phone and card numbers, keys, tokens and faces hidden, unless it asks otherwise. While an agent records a guide, a red frame shows you what is being recorded.</p>
+<p>Not by default. What an agent captures has emails, phone and card numbers, keys, tokens and faces hidden, unless it asks otherwise. On Windows 10 they cannot be found, so the agent has to ask for the picture as it is. While an agent records a guide, a red frame shows you what is being recorded.</p>
 <h2>How do I take a screenshot from the command line?</h2>
 <pre><code>tatyshot --shot [--region x,y,w,h | --monitor N | --window [title]] [--cursor] [--ocr] [--redact] [--scroll] [--out f.png]
 tatyshot --select [--redact] [--out f.png]
@@ -143,6 +143,7 @@ tatyshot --last</code></pre>
 <a href="/changelog/">What’s new</a>
 <a href="/privacy/">Privacy policy</a>
 <a href="/licenses/">Licences</a>
+<a href="/font/">Font: Fixel</a>
 <a href="https://github.com/tatyshot/tatyshot.github.io/issues">Report a problem</a>
 </nav>
 <nav aria-labelledby="foot-features-en">
