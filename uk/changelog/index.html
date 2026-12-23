@@ -109,6 +109,56 @@
 <main id="main" class="wrap policy changelog">
 <h1>Що нового в ТаТиШот</h1>
 <p class="lead">Записи наведено англійською.</p>
+<h2 id="v0-79-0">0.79.0</h2>
+<p class="date"><time datetime="2026-12-23">23 грудня 2026 р.</time></p>
+<h3>Нове</h3>
+<ul>
+<li>Pick a colour: press C, choose it from the right-click menu or the tray menu, or press its button beside Snap, and a loupe shows the pixels under the pointer with their colour. Tab switches between HEX, RGB and HSL, and a click or Enter copies it.</li>
+<li>Copy text reads QR codes too: what each one holds comes after the text, and when one holds a web address, the notice that says the text is copied opens it with a click. Never by itself.</li>
+<li>Scan QR codes, beside Pick a colour (Q, the right-click menu, the tray menu), turns the pointer into a sight that scrolling sizes: a QR code in it is framed in gold with what it holds, and a click opens its web address or copies anything else. Enter copies every code on the screen. Also on Windows 10, where text is not read. A pin's menu has Copy QR code.</li>
+<li>Capture scroll shows the picture so far, small, beside the area as it grows, on whichever side has room (in the area's corner when neither has).</li>
+<li>Capture scroll by hand: Ctrl+Shift+L, Shift+click on Capture scroll, or its row in the right-click menu, and you scroll the page yourself, up or down, each view joining the picture as it shows. A flick too far loses the place, and the pill says to scroll back a little. The pill's switch, Autoscroll | By hand, takes the page down to its end for you from where it is, as Capture scroll does, or leaves it to you, Capture scroll's own run included; once you have scrolled by hand, Autoscroll puts what never joins (a scene that changes in place) under the picture as it is and goes on. Stop, shown once taking has begun, or Esc ends it with the picture taken.</li>
+</ul>
+<ul>
+<li>Get started, a page on the website: the first steps, and the three layouts to choose from, each set in the app by its button. The first time ТаТиШот starts, a small notice by the clock says how to take a screenshot and offers this page and the tour, in place of the Welcome window. Take the tour is in the tray menu too.</li>
+</ul>
+<h3>Покращення</h3>
+<ul>
+<li>Help opens on the website, in the app's language, from the tray menu and from Settings. The app no longer carries its own copy.</li>
+<li>Settings is a window of ТаТиШот's own, no longer a web page: its pages are listed at the left (General, Screenshots, Saving, Privacy, History, About), each showing all it holds, with no &quot;More&quot; to open. It takes far less memory while open. Its drop-downs and a history row's menu are Windows' own, a screen reader names every control, Ctrl+wheel or Ctrl+plus and minus make it larger, and it follows Windows' light, dark and high-contrast themes and text size.</li>
+<li>A step guide's recording panel and its editor are ТаТиШот's own windows too. The panel is a small dark bar with the last step's words, and it leaves the app you work in at the front when you press its buttons; Alt+Tab reaches it for the keyboard. The editor lists the steps with their pictures at the left and shows the chosen one large, with its line to rewrite under it.</li>
+<li>ТаТиШот draws the frozen screen itself, not in a web view. While it waits for the hotkey it takes a few MB instead of about 120, so Free memory when idle has nothing to give back and is gone from Settings, and a capture after a long pause shows at once, not after up to 2 seconds.</li>
+<li>With Numbered step picked, the badge a click would place follows the pointer, showing the next number.</li>
+<li>A spotlight's hole keeps square corners, so it has no sizes to pick.</li>
+<li>A magnifier's spot stays one size and its lines one width, whatever the lens's size: a bigger lens enlarges more, so Alt+wheel no longer zooms.</li>
+<li>Numbered step, Spotlight and Magnifier share one group in the side bar with Ruler and Angle.</li>
+<li>A double click with Magnifier sets the lens on the detail itself, instead of leaving it to follow the pointer.</li>
+<li>Magnifier has a clearer icon: a magnifying glass over a part of the picture.</li>
+<li>Esc with Magnifier or Numbered step picked puts the tool down, taking away the lens or badge under the pointer; one more Esc closes.</li>
+<li>A pin's Save keeps WebP when that is your format, instead of writing a PNG: lossless, so a little larger than the overlay's own.</li>
+<li>Capture scroll joins pages that come to rest between two pixels, as those with ScrollSmoother-style smooth scrolling do, and pages with a button floating over part of them, such as a chat or gift button.</li>
+</ul>
+<h3>Виправлення</h3>
+<ul>
+<li>A pin shows its picture while you drag it, also with Windows' &quot;Show window contents while dragging&quot; off, where only an outline moved until you let go.</li>
+<li>The tray menu, a pin's menu and the notices are in your language from the start, not in English until the screen capture is first ready; and changing the language in Settings no longer starts the screen capture in the background to translate the tray.</li>
+<li>Capture scroll no longer stops answering, its pill, Esc and all, when it ends on a page that kept still in most of its columns, as a mostly blank one does; and should a run ever fail, the screen comes back with a message.</li>
+<li>Capture scroll keeps the page's right edge on a page whose pinned titles change as it scrolls. They passed for a scrollbar, and the picture came out 16 to 48 pixels narrower than the area.</li>
+<li>Capture scroll no longer cuts off the ends of a short page's lines. Where only a few lines reached the right edge, they passed for a sidebar that stays beside the page.</li>
+<li>The Share sheet, opened by Email and closed, gives the keyboard back: Ctrl+C and the other keys work again, in that capture and in the next. Only Esc did.</li>
+<li>Capture scroll, on a page scrolled back up under rows pinned beneath its header (as VS Code pins the folders you are in), no longer puts those rows in the picture as page, nor leaves out the rows they hid.</li>
+<li>Capture scroll takes a page whole when its browser had only just opened it. The browser did not yet say what scrolls there, so the page was turned by the wheel, and its end could be missing.</li>
+<li>Capture scroll no longer leaves a few rows out of a picture with a smooth gradient that fills the area.</li>
+<li>Capture scroll gets past a page's opening picture that fades or lags as the page scrolls and is taller than the area, where it ended at the first view.</li>
+<li>With Windows' display scale above 100 %, the parts of a window (a web page, a panel, a list) light up under the pointer again, and Ctrl+L takes the page under it with nothing selected. Only whole windows and the boxes seen in the picture did.</li>
+<li>The hotkey, pressed while the Share sheet is open, gives a capture that answers the mouse.</li>
+<li>Capture scroll goes on in older apps that move only by whole notches of the wheel, where a step of less than a notch moved nothing and the run ended as if at the page's end.</li>
+<li>A quick drag ends where you let go, not a little short of it, when the mouse's last move goes unreported.</li>
+<li>A step guide no longer misses the click that closes a window when one of ТаТиШот's own, such as Settings, is behind it.</li>
+<li>The tip on Guide says that every click on the screen becomes a step, as it does, and not only a click in the area.</li>
+<li>A drawing tool picked while Record scroll records holds the scrolling until you are back to Pointer. The page stood still under it, and the recording ended as if the page had.</li>
+<li>A magnifier over something hidden (by Hide private data, Pixelate or Erase) shows it hidden in its lens too. It showed what was under the cover, enlarged, and so did the copy.</li>
+</ul>
 <h2 id="v0-78-1">0.78.1</h2>
 <p class="date"><time datetime="2026-12-16">16 грудня 2026 р.</time></p>
 <h3>Покращення</h3>
