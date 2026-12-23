@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tatyshot.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/"/>
@@ -37,8 +37,44 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/"/>
   </url>
   <url>
+    <loc>https://tatyshot.github.io/start/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/start/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/start/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/start/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/start/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/start/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/uk/start/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/start/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/start/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/start/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/start/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/start/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/de/start/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/start/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/start/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/start/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/start/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/start/"/>
+  </url>
+  <url>
+    <loc>https://tatyshot.github.io/pl/start/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/start/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/start/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/start/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tatyshot.github.io/pl/start/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tatyshot.github.io/start/"/>
+  </url>
+  <url>
     <loc>https://tatyshot.github.io/help/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/"/>
@@ -47,7 +83,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/help/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/"/>
@@ -56,7 +92,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/help/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/"/>
@@ -65,7 +101,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/help/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/help/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/help/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/help/"/>
@@ -74,7 +110,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/privacy/"/>
@@ -83,7 +119,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/privacy/"/>
@@ -92,7 +128,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/privacy/"/>
@@ -101,7 +137,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/privacy/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/privacy/"/>
@@ -110,7 +146,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/licenses/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/licenses/"/>
@@ -119,7 +155,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/licenses/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/licenses/"/>
@@ -128,7 +164,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/licenses/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/licenses/"/>
@@ -137,7 +173,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/licenses/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/licenses/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/licenses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/licenses/"/>
@@ -146,7 +182,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/font/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/font/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/font/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/font/"/>
@@ -155,7 +191,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/font/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/font/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/font/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/font/"/>
@@ -164,7 +200,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/font/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/font/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/font/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/font/"/>
@@ -173,7 +209,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/font/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/font/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/font/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/font/"/>
@@ -182,7 +218,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/snap-to-windows/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snap-to-windows/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snap-to-windows/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snap-to-windows/"/>
@@ -191,7 +227,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/snap-to-windows/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snap-to-windows/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snap-to-windows/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snap-to-windows/"/>
@@ -200,7 +236,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/snap-to-windows/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snap-to-windows/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snap-to-windows/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snap-to-windows/"/>
@@ -209,7 +245,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/snap-to-windows/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snap-to-windows/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snap-to-windows/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snap-to-windows/"/>
@@ -218,7 +254,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/annotate-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/annotate-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/annotate-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/annotate-screenshots/"/>
@@ -227,7 +263,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/annotate-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/annotate-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/annotate-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/annotate-screenshots/"/>
@@ -236,7 +272,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/annotate-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/annotate-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/annotate-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/annotate-screenshots/"/>
@@ -245,7 +281,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/annotate-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/annotate-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/annotate-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/annotate-screenshots/"/>
@@ -254,7 +290,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/hide-private-data/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data/"/>
@@ -263,7 +299,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/hide-private-data/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data/"/>
@@ -272,7 +308,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/hide-private-data/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data/"/>
@@ -281,7 +317,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/hide-private-data/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data/"/>
@@ -290,7 +326,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/copy-text/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text/"/>
@@ -299,7 +335,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/copy-text/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text/"/>
@@ -308,7 +344,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/copy-text/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text/"/>
@@ -317,7 +353,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/copy-text/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text/"/>
@@ -326,7 +362,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pin-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/pin-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/pin-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/pin-screenshots/"/>
@@ -335,7 +371,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/pin-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/pin-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/pin-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/pin-screenshots/"/>
@@ -344,7 +380,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/pin-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/pin-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/pin-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/pin-screenshots/"/>
@@ -353,7 +389,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/pin-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/pin-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/pin-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/pin-screenshots/"/>
@@ -362,7 +398,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/screen-recording/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screen-recording/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screen-recording/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screen-recording/"/>
@@ -371,7 +407,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/screen-recording/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screen-recording/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screen-recording/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screen-recording/"/>
@@ -380,7 +416,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/screen-recording/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screen-recording/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screen-recording/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screen-recording/"/>
@@ -389,7 +425,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/screen-recording/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screen-recording/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screen-recording/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screen-recording/"/>
@@ -398,7 +434,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/scrolling-screenshot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/scrolling-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/scrolling-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/scrolling-screenshot/"/>
@@ -407,7 +443,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/scrolling-screenshot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/scrolling-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/scrolling-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/scrolling-screenshot/"/>
@@ -416,7 +452,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/scrolling-screenshot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/scrolling-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/scrolling-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/scrolling-screenshot/"/>
@@ -425,7 +461,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/scrolling-screenshot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/scrolling-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/scrolling-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/scrolling-screenshot/"/>
@@ -434,7 +470,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/step-by-step-guides/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/step-by-step-guides/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/step-by-step-guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/step-by-step-guides/"/>
@@ -443,7 +479,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/step-by-step-guides/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/step-by-step-guides/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/step-by-step-guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/step-by-step-guides/"/>
@@ -452,7 +488,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/step-by-step-guides/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/step-by-step-guides/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/step-by-step-guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/step-by-step-guides/"/>
@@ -461,7 +497,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/step-by-step-guides/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/step-by-step-guides/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/step-by-step-guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/step-by-step-guides/"/>
@@ -470,7 +506,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/ai-agents/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/ai-agents/"/>
@@ -479,7 +515,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/ai-agents/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/ai-agents/"/>
@@ -488,7 +524,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/ai-agents/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/ai-agents/"/>
@@ -497,7 +533,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/ai-agents/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/ai-agents/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/ai-agents/"/>
@@ -506,7 +542,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/steps-recorder-alternative/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/"/>
@@ -515,7 +551,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/steps-recorder-alternative/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/"/>
@@ -524,7 +560,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/steps-recorder-alternative/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/"/>
@@ -533,7 +569,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/steps-recorder-alternative/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/steps-recorder-alternative/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/steps-recorder-alternative/"/>
@@ -542,7 +578,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/snipping-tool-alternative/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snipping-tool-alternative/"/>
@@ -551,7 +587,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/snipping-tool-alternative/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snipping-tool-alternative/"/>
@@ -560,7 +596,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/snipping-tool-alternative/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snipping-tool-alternative/"/>
@@ -569,7 +605,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/snipping-tool-alternative/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/snipping-tool-alternative/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/snipping-tool-alternative/"/>
@@ -578,7 +614,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/hide-private-data-in-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/"/>
@@ -587,7 +623,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/hide-private-data-in-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/"/>
@@ -596,7 +632,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/hide-private-data-in-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/"/>
@@ -605,7 +641,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/hide-private-data-in-screenshots/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/hide-private-data-in-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/hide-private-data-in-screenshots/"/>
@@ -614,7 +650,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/copy-text-from-screenshot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/"/>
@@ -623,7 +659,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/copy-text-from-screenshot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/"/>
@@ -632,7 +668,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/copy-text-from-screenshot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/"/>
@@ -641,7 +677,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/copy-text-from-screenshot/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/copy-text-from-screenshot/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/copy-text-from-screenshot/"/>
@@ -650,7 +686,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/screenshot-mcp-server/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/"/>
@@ -659,7 +695,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/screenshot-mcp-server/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/"/>
@@ -668,7 +704,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/screenshot-mcp-server/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/"/>
@@ -677,7 +713,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/screenshot-mcp-server/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/screenshot-mcp-server/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/screenshot-mcp-server/"/>
@@ -686,7 +722,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/changelog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/"/>
@@ -695,7 +731,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/uk/changelog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/"/>
@@ -704,7 +740,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/de/changelog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/"/>
@@ -713,7 +749,7 @@
   </url>
   <url>
     <loc>https://tatyshot.github.io/pl/changelog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tatyshot.github.io/changelog/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://tatyshot.github.io/uk/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tatyshot.github.io/de/changelog/"/>

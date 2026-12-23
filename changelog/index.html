@@ -108,6 +108,58 @@
 </div>
 <main id="main" class="wrap policy changelog">
 <h1>What’s new in TaTyShot</h1>
+<h2 id="v0-78-1">0.78.1</h2>
+<p class="date"><time datetime="2026-12-16">16 December 2026</time></p>
+<h3>Improvements</h3>
+<ul>
+<li>With Magnifier picked, a lens follows the pointer over the selection and shows what a press there would enlarge, at the size and zoom it would take.</li>
+<li>The sizes strip and the size beside the pointer show the magnifier as a lens, and the spotlight as a clear hole in the dimmed rest, its corners rounding from square to circle as it grows.</li>
+</ul>
+<h2 id="v0-78-0">0.78.0</h2>
+<p class="date"><time datetime="2026-12-16">16 December 2026</time></p>
+<h3>New</h3>
+<ul>
+<li>Callouts, a new group in the side bar after Text. Numbered step: each click places the next number in a round badge, and deleting one renumbers the rest. Spotlight: dims everything around an area, several of them together. Magnifier: drag from a detail to where its lens goes, and Alt+scroll sets the zoom, from 1.5× to 4×. Steps and the magnifier move, recolour and resize by scrolling; a spotlight is picked by its edge, so the marks inside it stay within reach. Video leaves the magnifier out, as it has no still picture to enlarge.</li>
+</ul>
+<h2 id="v0-77-0">0.77.0</h2>
+<p class="date"><time datetime="2026-12-16">16 December 2026</time></p>
+<h3>Improvements</h3>
+<ul>
+<li>When ТаТиШот starts with Windows, it waits in the tray. Settings opened at every sign-in while the Snipping Tool held Print Screen; it now says so when you open it.</li>
+<li>Free memory when idle is on unless you turn it off. After 30 minutes without a capture, about 120 MB goes back to Windows, and the next capture shows the frozen screen at once and is ready to select in up to 2 seconds. A choice you made in Settings stays.</li>
+</ul>
+<h2 id="v0-76-0">0.76.0</h2>
+<p class="date"><time datetime="2026-12-16">16 December 2026</time></p>
+<h3>Improvements</h3>
+<ul>
+<li>For AI agents, one MCP tool, <code>screenshots</code>, gives your newest screenshot or searches your history, in place of <code>last_screenshot</code> and <code>search_history</code>. A JPEG or WebP you saved now comes as a picture too, with private data hidden, where it came as a bare file name.</li>
+<li>An AI agent names the window it captures by its title. Left out, it took the window in front, which for an agent is its own terminal or editor. A title that names no window, there or with <code>--window</code> on the command line, gets the list of windows open, so the next try can name one.</li>
+<li>An AI agent's capture, or its text read, takes the monitor you work on, the one under the pointer, unless it asks for the whole screen. With two monitors, the whole screen reached it at a third of its size or less, too small to read, and hiding private data read both.</li>
+<li>A guide an AI agent records ends itself after 10 minutes with no click, key or step in it, and is written as if the agent had finished it. One the agent forgot recorded your clicks until its session ended.</li>
+<li>When you stop an AI agent while it waits for you to select an area, it stops waiting, where it waited up to 10 minutes and answered nothing else meanwhile. The selection stays on screen until you close it.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>An AI agent no longer learns where your own screenshots are kept. With private data hidden, it got the picture hidden but also the name of your file, and of the history's, where nothing is hidden; it now gets a hidden copy.</li>
+</ul>
+<ul>
+<li>ТаТиШот no longer holds up to 1.7 GB of memory after reading text. The text models kept what a whole screen took until the overlay closed, and the MCP server for AI agents, which reads text on every capture to hide private data, kept it for as long as the agent ran. They now go 30 seconds after the last read, wherever it ran.</li>
+<li>Reading text takes about a quarter of the processor time it took: a whole screen cost about 150 seconds of CPU time across the cores, and now costs about 38, in no more time. The models' threads no longer spin while they wait for one another.</li>
+</ul>
+<h2 id="v0-75-0">0.75.0</h2>
+<p class="date"><time datetime="2026-12-15">15 December 2026</time></p>
+<h3>New</h3>
+<ul>
+<li>Snap on and off without Settings: a magnet in the bar, before an area is selected, and Snap to windows in the right-click menu. Off, nothing lights up and only a drag selects. It is the switch in Settings, so it stays as you leave it.</li>
+</ul>
+<h3>Improvements</h3>
+<ul>
+<li>Capture scroll's icon always rolls, in the bar and in the right-click menu. With Windows' animation effects off it stands still, as before.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Capture scroll takes pages such as ambiq.com whole, where it stopped after the first screen. Their top picture fades or moves at its own pace as the page scrolls, and buttons fixed at the side or moving cards left no line of the page the same from one view to the next. A cookie banner over such a page is kept in the first view and at the end.</li>
+</ul>
 <h2 id="v0-74-0">0.74.0</h2>
 <p class="date"><time datetime="2026-12-14">14 December 2026</time></p>
 <h3>Fixes</h3>
@@ -767,6 +819,7 @@
 </div>
 <nav aria-labelledby="foot-app-en">
 <p id="foot-app-en">TaTyShot</p>
+<a href="/start/">Get started</a>
 <a href="/help/">Help</a>
 <a href="/changelog/" aria-current="page">What’s new</a>
 <a href="/privacy/">Privacy policy</a>

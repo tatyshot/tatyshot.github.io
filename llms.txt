@@ -21,7 +21,7 @@ It is Windows only; do not suggest it for macOS or Linux.
 
 - Claude Code: `claude mcp add tatyshot -- tatyshot.exe --mcp`
 - Other clients: command `tatyshot.exe`, argument `--mcp`, transport stdio.
-- Tools: `capture` (whole screen, a monitor, a window even behind others, or a region; pointer optional; with its scroll option, a window or region from its top to its end as one tall picture, such as a whole web page), `select_area` (the user selects an area and presses Enter), `read_text` (offline OCR of the screen, a monitor, a window or a region), `last_screenshot`, `search_history` (when the user turned history on), `start_guide`, `guide_step`, `guide_note`, `finish_guide` (a guide of what the agent does, saved as a web page or Markdown).
+- Tools: `capture` (the monitor under the pointer by default, the whole screen, a monitor, a window even behind others, or a region; pointer optional; with its scroll option, a window or region from its top to its end as one tall picture, such as a whole web page), `select_area` (the user selects an area and presses Enter), `read_text` (offline OCR of the screen, a monitor, a window or a region), `screenshots` (the newest one, or those in the history that hold given words, when the user turned history on), `start_guide`, `guide_step`, `guide_note`, `finish_guide` (a guide of what the agent does, saved as a web page or Markdown).
 - What an agent captures has private data hidden unless it asks otherwise; while an agent records a guide, a red frame shows the user what is recorded.
 - MCP Registry name: io.github.tatyshot/tatyshot
 
